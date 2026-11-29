@@ -17,7 +17,7 @@
     "History",
     "War"
    ],
-   "imdbRating": "6.6",
+   "imdbRating": "6.7",
    "released": null,
    "writer": [
     "Peter Berg",
@@ -227,104 +227,111 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt13111078.jpg"
   },
   {
-   "name": "Rogue Heroes",
-   "cast": [
-    "Connor Swindells",
-    "Jack O'Connell",
-    "Alfie Allen"
+   "name": "The Wall",
+   "trailers": [
+    {
+     "source": "OZbjGKtR8QQ",
+     "type": "Trailer"
+    }
    ],
-   "country": "United Kingdom",
-   "description": "A narrativa dramatizada de como a maior unidade de Forças Especiais do mundo, o SAS, foi formada em circunstâncias extraordinárias nos dias mais sombrios da Segunda Guerra Mundial.",
+   "year": "2017",
+   "runtime": "90 min",
    "genre": [
     "Action",
     "Drama",
     "Thriller"
    ],
-   "imdbRating": "8.2",
-   "released": "2022-10-30T00:00:00.000Z",
-   "year": "2022–2025",
-   "director": null,
+   "released": "2017-05-18T00:00:00.000Z",
+   "director": [
+    "Doug Liman"
+   ],
    "writer": [
-    "Steven Knight"
+    "Dwain Worrell"
    ],
-   "status": "Continuing",
-   "background": "https://images.metahub.space/background/medium/tt10405370/img",
-   "logo": "https://images.metahub.space/logo/medium/tt10405370/img",
-   "runtime": "58 min",
-   "trailers": [
-    {
-     "source": "gTWqFccBsgg",
-     "type": "Trailer"
-    }
+   "cast": [
+    "Aaron Taylor-Johnson",
+    "John Cena",
+    "Laith Nakli"
    ],
-   "awards": "Nominated for 1 BAFTA Award2 wins & 9 nominations total",
-   "id": "tt10405370",
+   "imdbRating": "6.2",
+   "description": "Two American soldiers are pinned down in the Iraqi desert by a lethal sniper with only a crumbling wall between them.",
+   "country": "United States",
+   "awards": "2 nominations total",
+   "dvdRelease": "2017-07-10T00:00:00.000Z",
+   "background": "https://images.metahub.space/background/medium/tt4218696/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4218696/img",
+   "id": "tt4218696",
    "genres": [
+    "Action",
     "Drama",
-    "War & Politics",
-    "Action & Adventure"
+    "Thriller"
    ],
-   "releaseInfo": "2022",
+   "releaseInfo": "2017",
    "trailerStreams": [
     {
-     "title": "Rogue Heroes",
-     "ytId": "gTWqFccBsgg"
+     "title": "The Wall",
+     "ytId": "OZbjGKtR8QQ"
     }
    ],
    "links": [
     {
-     "name": "8.2",
+     "name": "6.2",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt10405370"
+     "url": "https://imdb.com/title/tt4218696"
     },
     {
-     "name": "Rogue Heroes",
+     "name": "The Wall",
      "category": "share",
-     "url": "https://www.strem.io/s/series/rogue-heroes-10405370"
+     "url": "https://www.strem.io/s/movie/the-wall-4218696"
     },
     {
      "name": "Action",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Action"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
     },
     {
      "name": "Drama",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
     },
     {
      "name": "Thriller",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Thriller"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Thriller"
     },
     {
-     "name": "Connor Swindells",
+     "name": "Aaron Taylor-Johnson",
      "category": "Cast",
-     "url": "stremio:///search?search=Connor%20Swindells"
+     "url": "stremio:///search?search=Aaron%20Taylor-Johnson"
     },
     {
-     "name": "Jack O'Connell",
+     "name": "John Cena",
      "category": "Cast",
-     "url": "stremio:///search?search=Jack%20O'Connell"
+     "url": "stremio:///search?search=John%20Cena"
     },
     {
-     "name": "Alfie Allen",
+     "name": "Laith Nakli",
      "category": "Cast",
-     "url": "stremio:///search?search=Alfie%20Allen"
+     "url": "stremio:///search?search=Laith%20Nakli"
     },
     {
-     "name": "Steven Knight",
+     "name": "Dwain Worrell",
      "category": "Writers",
-     "url": "stremio:///search?search=Steven%20Knight"
+     "url": "stremio:///search?search=Dwain%20Worrell"
+    },
+    {
+     "name": "Doug Liman",
+     "category": "Directors",
+     "url": "stremio:///search?search=Doug%20Liman"
     }
    ],
    "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
+    "defaultVideoId": "tt4218696",
+    "hasScheduledVideos": false
    },
-   "type": "series",
+   "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt10405370.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt4218696.jpg"
   },
   {
    "name": "Shogun",
@@ -499,111 +506,104 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37433759.jpg"
   },
   {
-   "name": "The Wall",
-   "trailers": [
-    {
-     "source": "OZbjGKtR8QQ",
-     "type": "Trailer"
-    }
-   ],
-   "year": "2017",
-   "runtime": "90 min",
+   "name": "SEAL Team",
+   "year": "2017–2024",
    "genre": [
     "Action",
     "Drama",
-    "Thriller"
+    "War"
    ],
-   "released": "2017-05-18T00:00:00.000Z",
-   "director": [
-    "Doug Liman"
-   ],
+   "released": "2017-09-27T00:00:00.000Z",
    "writer": [
-    "Dwain Worrell"
+    "Benjamin Cavell"
    ],
    "cast": [
-    "Aaron Taylor-Johnson",
-    "John Cena",
-    "Laith Nakli"
+    "David Boreanaz",
+    "Neil Brown Jr.",
+    "A.J. Buckley"
    ],
-   "imdbRating": "6.2",
-   "description": "Two American soldiers are pinned down in the Iraqi desert by a lethal sniper with only a crumbling wall between them.",
+   "imdbRating": "7.9",
+   "description": "SEAL TEAM é um novo drama militar que segue as vidas profissionais e pessoais da unidade de elite da Marinha, enquanto estes treinam, delineiam estratégias e executam as missões mais perigosas e exigentes que o país lhes pode pedir. Jason Hayes é o líder respeitado e intenso da equipa Tier One, cuja vida familiar sofreu as consequências de uma vida intensa no cumprimento do dever. A sua equipa inclui o confidente, Ray, o operador mais antigo com quem ele partilha uma estenografia complexa, e Sonny, um soldado leal e excepcional com um passado complicado que ainda combate tendências autodestrutivas.",
    "country": "United States",
-   "awards": "2 nominations total",
-   "dvdRelease": "2017-07-10T00:00:00.000Z",
-   "background": "https://images.metahub.space/background/medium/tt4218696/img",
-   "logo": "https://images.metahub.space/logo/medium/tt4218696/img",
-   "id": "tt4218696",
+   "director": [],
+   "status": "Ended",
+   "runtime": "45 min",
+   "background": "https://images.metahub.space/background/medium/tt6473344/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6473344/img",
+   "awards": "Nominated for 2 Primetime Emmys. 3 nominations total",
+   "trailers": [
+    {
+     "source": "3k9o6y-wjMg",
+     "type": "Trailer"
+    }
+   ],
+   "id": "tt6473344",
    "genres": [
-    "Action",
+    "Action & Adventure",
     "Drama",
-    "Thriller"
+    "War & Politics"
    ],
    "releaseInfo": "2017",
    "trailerStreams": [
     {
-     "title": "The Wall",
-     "ytId": "OZbjGKtR8QQ"
+     "title": "SEAL Team",
+     "ytId": "3k9o6y-wjMg"
     }
    ],
    "links": [
     {
-     "name": "6.2",
+     "name": "7.9",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt4218696"
+     "url": "https://imdb.com/title/tt6473344"
     },
     {
-     "name": "The Wall",
+     "name": "SEAL Team",
      "category": "share",
-     "url": "https://www.strem.io/s/movie/the-wall-4218696"
+     "url": "https://www.strem.io/s/series/seal-team-6473344"
     },
     {
      "name": "Action",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Action"
     },
     {
      "name": "Drama",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
     },
     {
-     "name": "Thriller",
+     "name": "War",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Thriller"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=War"
     },
     {
-     "name": "Aaron Taylor-Johnson",
+     "name": "David Boreanaz",
      "category": "Cast",
-     "url": "stremio:///search?search=Aaron%20Taylor-Johnson"
+     "url": "stremio:///search?search=David%20Boreanaz"
     },
     {
-     "name": "John Cena",
+     "name": "Neil Brown Jr.",
      "category": "Cast",
-     "url": "stremio:///search?search=John%20Cena"
+     "url": "stremio:///search?search=Neil%20Brown%20Jr."
     },
     {
-     "name": "Laith Nakli",
+     "name": "A.J. Buckley",
      "category": "Cast",
-     "url": "stremio:///search?search=Laith%20Nakli"
+     "url": "stremio:///search?search=A.J.%20Buckley"
     },
     {
-     "name": "Dwain Worrell",
+     "name": "Benjamin Cavell",
      "category": "Writers",
-     "url": "stremio:///search?search=Dwain%20Worrell"
-    },
-    {
-     "name": "Doug Liman",
-     "category": "Directors",
-     "url": "stremio:///search?search=Doug%20Liman"
+     "url": "stremio:///search?search=Benjamin%20Cavell"
     }
    ],
    "behaviorHints": {
-    "defaultVideoId": "tt4218696",
-    "hasScheduledVideos": false
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
    },
-   "type": "movie",
+   "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt4218696.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt6473344.jpg"
   },
   {
    "name": "13 Hours",
@@ -727,60 +727,60 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt4172430.jpg"
   },
   {
-   "name": "SEAL Team",
-   "year": "2017–2024",
+   "name": "Rogue Heroes",
+   "cast": [
+    "Connor Swindells",
+    "Jack O'Connell",
+    "Alfie Allen"
+   ],
+   "country": "United Kingdom",
+   "description": "A narrativa dramatizada de como a maior unidade de Forças Especiais do mundo, o SAS, foi formada em circunstâncias extraordinárias nos dias mais sombrios da Segunda Guerra Mundial.",
    "genre": [
     "Action",
     "Drama",
-    "War"
+    "Thriller"
    ],
-   "released": "2017-09-27T00:00:00.000Z",
+   "imdbRating": "8.2",
+   "released": "2022-10-30T00:00:00.000Z",
+   "year": "2022–2025",
+   "director": null,
    "writer": [
-    "Benjamin Cavell"
+    "Steven Knight"
    ],
-   "cast": [
-    "David Boreanaz",
-    "Neil Brown Jr.",
-    "A.J. Buckley"
-   ],
-   "imdbRating": "7.9",
-   "description": "SEAL TEAM é um novo drama militar que segue as vidas profissionais e pessoais da unidade de elite da Marinha, enquanto estes treinam, delineiam estratégias e executam as missões mais perigosas e exigentes que o país lhes pode pedir. Jason Hayes é o líder respeitado e intenso da equipa Tier One, cuja vida familiar sofreu as consequências de uma vida intensa no cumprimento do dever. A sua equipa inclui o confidente, Ray, o operador mais antigo com quem ele partilha uma estenografia complexa, e Sonny, um soldado leal e excepcional com um passado complicado que ainda combate tendências autodestrutivas.",
-   "country": "United States",
-   "director": [],
-   "status": "Ended",
-   "runtime": "45 min",
-   "background": "https://images.metahub.space/background/medium/tt6473344/img",
-   "logo": "https://images.metahub.space/logo/medium/tt6473344/img",
-   "awards": "Nominated for 2 Primetime Emmys. 3 nominations total",
+   "status": "Continuing",
+   "background": "https://images.metahub.space/background/medium/tt10405370/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10405370/img",
+   "runtime": "58 min",
    "trailers": [
     {
-     "source": "3k9o6y-wjMg",
+     "source": "gTWqFccBsgg",
      "type": "Trailer"
     }
    ],
-   "id": "tt6473344",
+   "awards": "Nominated for 1 BAFTA Award2 wins & 9 nominations total",
+   "id": "tt10405370",
    "genres": [
-    "Action & Adventure",
     "Drama",
-    "War & Politics"
+    "War & Politics",
+    "Action & Adventure"
    ],
-   "releaseInfo": "2017",
+   "releaseInfo": "2022",
    "trailerStreams": [
     {
-     "title": "SEAL Team",
-     "ytId": "3k9o6y-wjMg"
+     "title": "Rogue Heroes",
+     "ytId": "gTWqFccBsgg"
     }
    ],
    "links": [
     {
-     "name": "7.9",
+     "name": "8.2",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt6473344"
+     "url": "https://imdb.com/title/tt10405370"
     },
     {
-     "name": "SEAL Team",
+     "name": "Rogue Heroes",
      "category": "share",
-     "url": "https://www.strem.io/s/series/seal-team-6473344"
+     "url": "https://www.strem.io/s/series/rogue-heroes-10405370"
     },
     {
      "name": "Action",
@@ -793,29 +793,29 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
     },
     {
-     "name": "War",
+     "name": "Thriller",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=War"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Thriller"
     },
     {
-     "name": "David Boreanaz",
+     "name": "Connor Swindells",
      "category": "Cast",
-     "url": "stremio:///search?search=David%20Boreanaz"
+     "url": "stremio:///search?search=Connor%20Swindells"
     },
     {
-     "name": "Neil Brown Jr.",
+     "name": "Jack O'Connell",
      "category": "Cast",
-     "url": "stremio:///search?search=Neil%20Brown%20Jr."
+     "url": "stremio:///search?search=Jack%20O'Connell"
     },
     {
-     "name": "A.J. Buckley",
+     "name": "Alfie Allen",
      "category": "Cast",
-     "url": "stremio:///search?search=A.J.%20Buckley"
+     "url": "stremio:///search?search=Alfie%20Allen"
     },
     {
-     "name": "Benjamin Cavell",
+     "name": "Steven Knight",
      "category": "Writers",
-     "url": "stremio:///search?search=Benjamin%20Cavell"
+     "url": "stremio:///search?search=Steven%20Knight"
     }
    ],
    "behaviorHints": {
@@ -824,64 +824,62 @@
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt6473344.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt10405370.jpg"
   },
   {
-   "name": "For All Mankind",
-   "cast": [
-    "Joel Kinnaman",
-    "Michael Dorman",
-    "Wrenn Schmidt"
-   ],
-   "country": "United States",
-   "description": "Imagine um mundo onde a corrida ao espaço nunca terminou. Esta emocionante abordagem “e se” destaca as vidas de alto risco dos astronautas da NASA e suas famílias.",
+   "name": "Das Boot",
+   "country": "Germany, Czech Republic",
+   "description": "Através de duas histórias paralelas, no alto mar e em terra, a série acompanha a inexperiente tripulação do submarino U-612 durante a campanha do Atlântico contra os Aliados e os acontecimentos na sua base em França, no porto de La Rochelle, onde Simone Strasser, cidadã alemã de origem francesa, questiona a sua lealdade e se envolve numa perigosa relação. Série inspirada no filme de Wolfgang Petersen, e baseada no livro de Lothar-Günther Buchheim.",
    "genre": [
     "Drama",
-    "Sci-Fi"
+    "War"
    ],
-   "imdbRating": "8.1",
-   "released": "2019-11-01T00:00:00.000Z",
-   "writer": [
-    "Ronald D. Moore",
-    "Ben Nedivi",
-    "Matt Wolpert"
+   "imdbRating": "7.6",
+   "released": "2019-06-17T00:00:00.000Z",
+   "year": "2018–2023",
+   "status": "Ended",
+   "cast": [
+    "Franz Dinda",
+    "Tom Wlaschiha",
+    "Rick Okon"
    ],
-   "year": "2019–2027",
-   "status": "Continuing",
    "director": [],
-   "background": "https://images.metahub.space/background/medium/tt7772588/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7772588/img",
-   "runtime": "59 min",
-   "awards": "Won 2 Primetime Emmys. 3 wins & 21 nominations total",
+   "writer": [
+    "Johannes W. Betz",
+    "Tony Saint"
+   ],
+   "background": "https://images.metahub.space/background/medium/tt5830254/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5830254/img",
+   "runtime": "53 min",
+   "awards": "12 wins & 17 nominations total",
    "trailers": [
     {
-     "source": "HZS9M52Bd_w",
+     "source": "yndRSqA69Kc",
      "type": "Trailer"
     }
    ],
-   "id": "tt7772588",
+   "id": "tt5830254",
    "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy",
-    "War & Politics"
+    "War & Politics",
+    "Drama"
    ],
-   "releaseInfo": "2019",
+   "releaseInfo": "2018",
    "trailerStreams": [
     {
-     "title": "For All Mankind",
-     "ytId": "HZS9M52Bd_w"
+     "title": "Das Boot",
+     "ytId": "yndRSqA69Kc"
     }
    ],
    "links": [
     {
-     "name": "8.1",
+     "name": "7.6",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt7772588"
+     "url": "https://imdb.com/title/tt5830254"
     },
     {
-     "name": "For All Mankind",
+     "name": "Das Boot",
      "category": "share",
-     "url": "https://www.strem.io/s/series/for-all-mankind-7772588"
+     "url": "https://www.strem.io/s/series/das-boot-5830254"
     },
     {
      "name": "Drama",
@@ -889,39 +887,34 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
     },
     {
-     "name": "Sci-Fi",
+     "name": "War",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Sci-Fi"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=War"
     },
     {
-     "name": "Joel Kinnaman",
+     "name": "Franz Dinda",
      "category": "Cast",
-     "url": "stremio:///search?search=Joel%20Kinnaman"
+     "url": "stremio:///search?search=Franz%20Dinda"
     },
     {
-     "name": "Michael Dorman",
+     "name": "Tom Wlaschiha",
      "category": "Cast",
-     "url": "stremio:///search?search=Michael%20Dorman"
+     "url": "stremio:///search?search=Tom%20Wlaschiha"
     },
     {
-     "name": "Wrenn Schmidt",
+     "name": "Rick Okon",
      "category": "Cast",
-     "url": "stremio:///search?search=Wrenn%20Schmidt"
+     "url": "stremio:///search?search=Rick%20Okon"
     },
     {
-     "name": "Ronald D. Moore",
+     "name": "Johannes W. Betz",
      "category": "Writers",
-     "url": "stremio:///search?search=Ronald%20D.%20Moore"
+     "url": "stremio:///search?search=Johannes%20W.%20Betz"
     },
     {
-     "name": "Ben Nedivi",
+     "name": "Tony Saint",
      "category": "Writers",
-     "url": "stremio:///search?search=Ben%20Nedivi"
-    },
-    {
-     "name": "Matt Wolpert",
-     "category": "Writers",
-     "url": "stremio:///search?search=Matt%20Wolpert"
+     "url": "stremio:///search?search=Tony%20Saint"
     }
    ],
    "behaviorHints": {
@@ -930,7 +923,7 @@
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt7772588.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt5830254.jpg"
   },
   {
    "awards": "Nominated for 1 Oscar. 41 wins & 20 nominations total",

@@ -395,138 +395,6 @@
    "imdbRating": "5.6"
   },
   {
-   "id": "tt32507501",
-   "name": "A Charlie Brown Thanksgiving",
-   "releaseInfo": "2021",
-   "language": "English",
-   "country": "United States",
-   "behaviorHints": {
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://images.metahub.space/poster/medium/tt32507501/img"
-  },
-  {
-   "name": "Ted Lasso",
-   "cast": [
-    "Jason Sudeikis",
-    "Hannah Waddingham",
-    "Jeremy Swift"
-   ],
-   "country": "United States, United Kingdom",
-   "description": "Ted Lasso, um treinador de futebol americano, muda-se para a Inglaterra quando é contratado para comandar uma equipa de futebol – apesarde não ter experiência. Com jogadores cínicos e uma cidade duvidosa, ele vai levá-los a ver o Ted Lasso Way?",
-   "genre": [
-    "Comedy",
-    "Drama",
-    "Sport"
-   ],
-   "imdbRating": "8.7",
-   "released": "2020-08-14T00:00:00.000Z",
-   "writer": [
-    "Jason Sudeikis",
-    "Brendan Hunt",
-    "Joe Kelly"
-   ],
-   "year": "2020–",
-   "status": "Continuing",
-   "director": [],
-   "background": "https://images.metahub.space/background/medium/tt10986410/img",
-   "logo": "https://images.metahub.space/logo/medium/tt10986410/img",
-   "runtime": "43 min",
-   "awards": "Won 13 Primetime Emmys. 75 wins & 213 nominations total",
-   "trailers": [
-    {
-     "source": "BwPcMIDFVKw",
-     "type": "Trailer"
-    },
-    {
-     "source": "3u7EIiohs6U",
-     "type": "Trailer"
-    }
-   ],
-   "id": "tt10986410",
-   "genres": [
-    "Drama",
-    "Comédia"
-   ],
-   "releaseInfo": "2020",
-   "trailerStreams": [
-    {
-     "title": "Ted Lasso",
-     "ytId": "BwPcMIDFVKw"
-    },
-    {
-     "title": "Ted Lasso",
-     "ytId": "3u7EIiohs6U"
-    }
-   ],
-   "links": [
-    {
-     "name": "8.7",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt10986410"
-    },
-    {
-     "name": "Ted Lasso",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/ted-lasso-10986410"
-    },
-    {
-     "name": "Comedy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Comedy"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
-    },
-    {
-     "name": "Sport",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Sport"
-    },
-    {
-     "name": "Jason Sudeikis",
-     "category": "Cast",
-     "url": "stremio:///search?search=Jason%20Sudeikis"
-    },
-    {
-     "name": "Hannah Waddingham",
-     "category": "Cast",
-     "url": "stremio:///search?search=Hannah%20Waddingham"
-    },
-    {
-     "name": "Jeremy Swift",
-     "category": "Cast",
-     "url": "stremio:///search?search=Jeremy%20Swift"
-    },
-    {
-     "name": "Jason Sudeikis",
-     "category": "Writers",
-     "url": "stremio:///search?search=Jason%20Sudeikis"
-    },
-    {
-     "name": "Brendan Hunt",
-     "category": "Writers",
-     "url": "stremio:///search?search=Brendan%20Hunt"
-    },
-    {
-     "name": "Joe Kelly",
-     "category": "Writers",
-     "url": "stremio:///search?search=Joe%20Kelly"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt10986410.jpg"
-  },
-  {
    "name": "F1: The Movie",
    "cast": [
     "Brad Pitt",
@@ -672,6 +540,258 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt16311594.jpg"
   },
   {
+   "name": "Ted Lasso",
+   "cast": [
+    "Jason Sudeikis",
+    "Hannah Waddingham",
+    "Jeremy Swift"
+   ],
+   "country": "United States, United Kingdom",
+   "description": "Ted Lasso, um treinador de futebol americano, muda-se para a Inglaterra quando é contratado para comandar uma equipa de futebol – apesarde não ter experiência. Com jogadores cínicos e uma cidade duvidosa, ele vai levá-los a ver o Ted Lasso Way?",
+   "genre": [
+    "Comedy",
+    "Drama",
+    "Sport"
+   ],
+   "imdbRating": "8.7",
+   "released": "2020-08-14T00:00:00.000Z",
+   "writer": [
+    "Jason Sudeikis",
+    "Brendan Hunt",
+    "Joe Kelly"
+   ],
+   "year": "2020–",
+   "status": "Continuing",
+   "director": [],
+   "background": "https://images.metahub.space/background/medium/tt10986410/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10986410/img",
+   "runtime": "43 min",
+   "awards": "Won 13 Primetime Emmys. 75 wins & 213 nominations total",
+   "trailers": [
+    {
+     "source": "BwPcMIDFVKw",
+     "type": "Trailer"
+    },
+    {
+     "source": "3u7EIiohs6U",
+     "type": "Trailer"
+    }
+   ],
+   "id": "tt10986410",
+   "genres": [
+    "Drama",
+    "Comédia"
+   ],
+   "releaseInfo": "2020",
+   "trailerStreams": [
+    {
+     "title": "Ted Lasso",
+     "ytId": "BwPcMIDFVKw"
+    },
+    {
+     "title": "Ted Lasso",
+     "ytId": "3u7EIiohs6U"
+    }
+   ],
+   "links": [
+    {
+     "name": "8.7",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt10986410"
+    },
+    {
+     "name": "Ted Lasso",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/ted-lasso-10986410"
+    },
+    {
+     "name": "Comedy",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Comedy"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
+    },
+    {
+     "name": "Sport",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Sport"
+    },
+    {
+     "name": "Jason Sudeikis",
+     "category": "Cast",
+     "url": "stremio:///search?search=Jason%20Sudeikis"
+    },
+    {
+     "name": "Hannah Waddingham",
+     "category": "Cast",
+     "url": "stremio:///search?search=Hannah%20Waddingham"
+    },
+    {
+     "name": "Jeremy Swift",
+     "category": "Cast",
+     "url": "stremio:///search?search=Jeremy%20Swift"
+    },
+    {
+     "name": "Jason Sudeikis",
+     "category": "Writers",
+     "url": "stremio:///search?search=Jason%20Sudeikis"
+    },
+    {
+     "name": "Brendan Hunt",
+     "category": "Writers",
+     "url": "stremio:///search?search=Brendan%20Hunt"
+    },
+    {
+     "name": "Joe Kelly",
+     "category": "Writers",
+     "url": "stremio:///search?search=Joe%20Kelly"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt10986410.jpg"
+  },
+  {
+   "id": "tt6262770",
+   "logo": "https://live.metahub.space/logo/medium/tt6262770/img",
+   "background": "https://live.metahub.space/background/medium/tt6262770/img",
+   "name": "Tenzing",
+   "description": "Um homem determinado vai numa missão de alto-risco e enfrenta probabilidades aparentemente impossíveis para realizar o seu sonho de ser o primeiro a chegar ao cume do Monte Evereste.",
+   "genres": [
+    "Drama",
+    "História"
+   ],
+   "releaseInfo": "2026",
+   "runtime": "126 min",
+   "trailers": [
+    {
+     "source": "KkYCY5YR12U",
+     "type": "Trailer"
+    }
+   ],
+   "cast": [
+    "Genden Phuntsok",
+    "Tom Hiddleston",
+    "Willem Dafoe"
+   ],
+   "credits_cast": [
+    {
+     "character": "Tenzing Norgay",
+     "name": "Genden Phuntsok",
+     "profile_path": "/2xsreNBuPpBZYJTlpuTapi2ZvP.jpg",
+     "id": 2091969
+    },
+    {
+     "character": "Sir Edmund Hillary",
+     "name": "Tom Hiddleston",
+     "profile_path": "/mclHxMm8aPlCPKptP67257F5GPo.jpg",
+     "id": 91606
+    },
+    {
+     "character": "Colonel John Hunt",
+     "name": "Willem Dafoe",
+     "profile_path": "/ui8e4sgZAwMPi3hzEO53jyBJF9B.jpg",
+     "id": 5293
+    },
+    {
+     "character": "Jill Henderson",
+     "name": "Caitríona Balfe",
+     "profile_path": "/lerCNTjO6FQIam2lF5SXHA4dY7H.jpg",
+     "id": 147056
+    },
+    {
+     "character": "Dawa Norgay",
+     "name": "Thinley Lhamo",
+     "profile_path": "/3GKt64WBoYR7qGPhRxtatfelGYd.jpg",
+     "id": 1945900
+    },
+    {
+     "character": "Young Tenzing",
+     "name": "Tenzing Dalha",
+     "profile_path": "/73C5LeD05D4ElTb4h8PY5zzBBdn.jpg",
+     "id": 2116932
+    }
+   ],
+   "credits_crew": [
+    {
+     "department": "Directing",
+     "job": "Director",
+     "name": "Jennifer Peedom",
+     "profile_path": "/dss8HFn8K3UA5GXT9YfjBASR9Ee.jpg",
+     "id": 114335
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Luke Davies",
+     "profile_path": null,
+     "id": 37268
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Iain Canning",
+     "profile_path": "/fZXdp3v9Df2ePyFseLYCKZKQ31x.jpg",
+     "id": 37276
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Emile Sherman",
+     "profile_path": "/sq1o0F5rvjzhE5JKleiBJc71SJ3.jpg",
+     "id": 37270
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Liz Watts",
+     "profile_path": "/9G3XEW8tNVhKxMwq4fvzP3eVxv8.jpg",
+     "id": 61625
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Jennifer Peedom",
+     "profile_path": "/dss8HFn8K3UA5GXT9YfjBASR9Ee.jpg",
+     "id": 114335
+    },
+    {
+     "department": "Writing",
+     "job": "Screenplay",
+     "name": "Luke Davies",
+     "profile_path": null,
+     "id": 37268
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Desray Armstrong",
+     "profile_path": "/bUtDWmARmR0M8T9ksKOOBsk532u.jpg",
+     "id": 1671910
+    }
+   ],
+   "director": [
+    "Jennifer Peedom"
+   ],
+   "imdbRating": "7.4",
+   "language": "English",
+   "country": "Australia, United States",
+   "behaviorHints": {
+    "defaultVideoId": "tt6262770",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt6262770.jpg"
+  },
+  {
    "name": "Slow Horses",
    "cast": [
     "Gary Oldman",
@@ -764,6 +884,199 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt5875444.jpg"
+  },
+  {
+   "awards": "1 win & 23 nominations total",
+   "cast": [
+    "Cillian Murphy",
+    "Rose Byrne",
+    "Chris Evans"
+   ],
+   "country": "United Kingdom, United States",
+   "description": "Daqui a cinquenta anos. O Sol está a morrer. E a humanidade está a morrer com ele. A nossa última esperança: uma nave espacial e uma equipa de oito homens e mulheres. Eles levam um aparelho que vai dar nova vida à estrela. Mas a certa altura da viagem, sem contacto rádio com a Terra, a sua missão começa a desenrolar-se. Há um acidente. Um erro fatal. E um sinal de emergência de outra nave espacial que desapareceu sete anos antes. Em breve a equipa não só estará a lutar pelas suas vidas como pela sua sanidade.",
+   "director": [
+    "Danny Boyle"
+   ],
+   "dvdRelease": "2013-03-01T00:00:00.000Z",
+   "genre": [
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "imdbRating": "7.2",
+   "name": "Sunshine",
+   "released": "2007-07-27T00:00:00.000Z",
+   "runtime": "108 min",
+   "trailers": [
+    {
+     "source": "Ig1BU6PUt0A",
+     "type": "Trailer"
+    }
+   ],
+   "writer": [
+    "Alex Garland"
+   ],
+   "year": "2007",
+   "background": "https://images.metahub.space/background/medium/tt0448134/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0448134/img",
+   "id": "tt0448134",
+   "genres": [
+    "Thriller",
+    "Ficção científica"
+   ],
+   "releaseInfo": "2007",
+   "trailerStreams": [
+    {
+     "title": "Sunshine",
+     "ytId": "Ig1BU6PUt0A"
+    }
+   ],
+   "links": [
+    {
+     "name": "7.2",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt0448134"
+    },
+    {
+     "name": "Sunshine",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/sunshine-0448134"
+    },
+    {
+     "name": "Sci-Fi",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Sci-Fi"
+    },
+    {
+     "name": "Thriller",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Thriller"
+    },
+    {
+     "name": "Cillian Murphy",
+     "category": "Cast",
+     "url": "stremio:///search?search=Cillian%20Murphy"
+    },
+    {
+     "name": "Rose Byrne",
+     "category": "Cast",
+     "url": "stremio:///search?search=Rose%20Byrne"
+    },
+    {
+     "name": "Chris Evans",
+     "category": "Cast",
+     "url": "stremio:///search?search=Chris%20Evans"
+    },
+    {
+     "name": "Alex Garland",
+     "category": "Writers",
+     "url": "stremio:///search?search=Alex%20Garland"
+    },
+    {
+     "name": "Danny Boyle",
+     "category": "Directors",
+     "url": "stremio:///search?search=Danny%20Boyle"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt0448134",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0448134.jpg"
+  },
+  {
+   "name": "Stick",
+   "cast": [
+    "Owen Wilson",
+    "Lilli Kay",
+    "Mariana Treviño"
+   ],
+   "country": "United States",
+   "description": "Pryce Cahill ia ser um dos melhores do golfe, mas um ataque a meio de um jogo estragou a sua carreira. Agora, numa fase complicada, vai guiar Santi, um jovem fenómeno com muito potencial, e talvez encontrar a salvação.",
+   "genre": [
+    "Comedy",
+    "Sport"
+   ],
+   "imdbRating": "7.3",
+   "released": "2025-06-04T00:00:00.000Z",
+   "writer": [
+    "Jason Keller"
+   ],
+   "year": "2025–",
+   "trailers": [
+    {
+     "source": "72oB_zVF_6o",
+     "type": "Trailer"
+    }
+   ],
+   "director": [],
+   "runtime": "33 min",
+   "status": "Continuing",
+   "background": "https://images.metahub.space/background/medium/tt31710249/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31710249/img",
+   "awards": "3 nominations total",
+   "id": "tt31710249",
+   "genres": [
+    "Comédia",
+    "Drama"
+   ],
+   "releaseInfo": "2025",
+   "trailerStreams": [
+    {
+     "title": "Stick",
+     "ytId": "72oB_zVF_6o"
+    }
+   ],
+   "links": [
+    {
+     "name": "7.2",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt31710249"
+    },
+    {
+     "name": "Stick",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/stick-31710249"
+    },
+    {
+     "name": "Comedy",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Comedy"
+    },
+    {
+     "name": "Sport",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Sport"
+    },
+    {
+     "name": "Owen Wilson",
+     "category": "Cast",
+     "url": "stremio:///search?search=Owen%20Wilson"
+    },
+    {
+     "name": "Lilli Kay",
+     "category": "Cast",
+     "url": "stremio:///search?search=Lilli%20Kay"
+    },
+    {
+     "name": "Mariana Treviño",
+     "category": "Cast",
+     "url": "stremio:///search?search=Mariana%20Trevi%C3%B1o"
+    },
+    {
+     "name": "Jason Keller",
+     "category": "Writers",
+     "url": "stremio:///search?search=Jason%20Keller"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31710249.jpg"
   },
   {
    "id": "tt15095848",
@@ -923,58 +1236,52 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt15095848.jpg"
   },
   {
-   "name": "Stick",
+   "name": "Brothers",
    "cast": [
-    "Owen Wilson",
-    "Lilli Kay",
-    "Mariana Treviño"
+    "Matthew McConaughey",
+    "Woody Harrelson",
+    "Jorie Blake Rosen"
    ],
    "country": "United States",
-   "description": "Pryce Cahill ia ser um dos melhores do golfe, mas um ataque a meio de um jogo estragou a sua carreira. Agora, numa fase complicada, vai guiar Santi, um jovem fenómeno com muito potencial, e talvez encontrar a salvação.",
+   "description": "Os atores de Hollywood Matthew McConaughey e Woody Harrelson são melhores amigos há anos, mas um segredo de família chocante sugere que podem ter uma ligação mais próxima.",
    "genre": [
-    "Comedy",
-    "Sport"
+    "Comedy"
    ],
-   "imdbRating": "7.3",
-   "released": "2025-06-04T00:00:00.000Z",
+   "imdbRating": "6.2",
+   "released": "2026-09-23T00:00:00.000Z",
    "writer": [
-    "Jason Keller"
+    "David West Read",
+    "Lee Eisenberg",
+    "Woody Harrelson"
    ],
-   "year": "2025–",
+   "year": "2026–",
+   "runtime": "27 min",
+   "status": "Continuing",
    "trailers": [
     {
-     "source": "72oB_zVF_6o",
+     "source": "fIKFnzIcfcA",
      "type": "Trailer"
     }
    ],
    "director": [],
-   "runtime": "33 min",
-   "status": "Continuing",
-   "background": "https://images.metahub.space/background/medium/tt31710249/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31710249/img",
-   "awards": "3 nominations total",
-   "id": "tt31710249",
+   "background": "https://images.metahub.space/background/medium/tt6773088/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6773088/img",
+   "id": "tt6773088",
    "genres": [
-    "Comédia",
-    "Drama"
+    "Comédia"
    ],
-   "releaseInfo": "2025",
+   "releaseInfo": "2026",
    "trailerStreams": [
     {
-     "title": "Stick",
-     "ytId": "72oB_zVF_6o"
+     "title": "Brothers",
+     "ytId": "fIKFnzIcfcA"
     }
    ],
    "links": [
     {
-     "name": "7.2",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt31710249"
-    },
-    {
-     "name": "Stick",
+     "name": "Brothers",
      "category": "share",
-     "url": "https://www.strem.io/s/series/stick-31710249"
+     "url": "https://www.strem.io/s/series/brothers-6773088"
     },
     {
      "name": "Comedy",
@@ -982,29 +1289,34 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Comedy"
     },
     {
-     "name": "Sport",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Sport"
-    },
-    {
-     "name": "Owen Wilson",
+     "name": "Matthew McConaughey",
      "category": "Cast",
-     "url": "stremio:///search?search=Owen%20Wilson"
+     "url": "stremio:///search?search=Matthew%20McConaughey"
     },
     {
-     "name": "Lilli Kay",
+     "name": "Woody Harrelson",
      "category": "Cast",
-     "url": "stremio:///search?search=Lilli%20Kay"
+     "url": "stremio:///search?search=Woody%20Harrelson"
     },
     {
-     "name": "Mariana Treviño",
+     "name": "Jorie Blake Rosen",
      "category": "Cast",
-     "url": "stremio:///search?search=Mariana%20Trevi%C3%B1o"
+     "url": "stremio:///search?search=Jorie%20Blake%20Rosen"
     },
     {
-     "name": "Jason Keller",
+     "name": "David West Read",
      "category": "Writers",
-     "url": "stremio:///search?search=Jason%20Keller"
+     "url": "stremio:///search?search=David%20West%20Read"
+    },
+    {
+     "name": "Lee Eisenberg",
+     "category": "Writers",
+     "url": "stremio:///search?search=Lee%20Eisenberg"
+    },
+    {
+     "name": "Woody Harrelson",
+     "category": "Writers",
+     "url": "stremio:///search?search=Woody%20Harrelson"
     }
    ],
    "behaviorHints": {
@@ -1013,107 +1325,128 @@
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31710249.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt6773088.jpg"
   },
   {
-   "awards": "1 win & 23 nominations total",
+   "name": "Wolfs",
    "cast": [
-    "Cillian Murphy",
-    "Rose Byrne",
-    "Chris Evans"
+    "George Clooney",
+    "Brad Pitt",
+    "Amy Ryan"
    ],
    "country": "United Kingdom, United States",
-   "description": "Daqui a cinquenta anos. O Sol está a morrer. E a humanidade está a morrer com ele. A nossa última esperança: uma nave espacial e uma equipa de oito homens e mulheres. Eles levam um aparelho que vai dar nova vida à estrela. Mas a certa altura da viagem, sem contacto rádio com a Terra, a sua missão começa a desenrolar-se. Há um acidente. Um erro fatal. E um sinal de emergência de outra nave espacial que desapareceu sete anos antes. Em breve a equipa não só estará a lutar pelas suas vidas como pela sua sanidade.",
+   "description": "Dois facilitadores rivais cruzam-se quando são ambos chamados a encobrir o deslize de uma importante nova-iorquina. Ao longo de uma noite explosiva, terão de pôr de lado as suas desavenças, além dos egos, para terminar o trabalho.",
    "director": [
-    "Danny Boyle"
+    "Jon Watts"
    ],
-   "dvdRelease": "2013-03-01T00:00:00.000Z",
    "genre": [
-    "Sci-Fi",
-    "Thriller"
+    "Action",
+    "Comedy",
+    "Crime"
    ],
-   "imdbRating": "7.2",
-   "name": "Sunshine",
-   "released": "2007-07-27T00:00:00.000Z",
+   "imdbRating": "6.5",
+   "released": "2024-09-27T00:00:00.000Z",
+   "writer": [
+    "Jon Watts"
+   ],
+   "year": "2024",
    "runtime": "108 min",
    "trailers": [
     {
-     "source": "Ig1BU6PUt0A",
+     "source": "5RSUcuGIiI0",
+     "type": "Trailer"
+    },
+    {
+     "source": "9hRQyb5cCA8",
+     "type": "Trailer"
+    },
+    {
+     "source": "GCtcgemcJBE",
      "type": "Trailer"
     }
    ],
-   "writer": [
-    "Alex Garland"
-   ],
-   "year": "2007",
-   "background": "https://images.metahub.space/background/medium/tt0448134/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0448134/img",
-   "id": "tt0448134",
+   "background": "https://images.metahub.space/background/medium/tt14257582/img",
+   "logo": "https://images.metahub.space/logo/medium/tt14257582/img",
+   "awards": "1 win & 4 nominations total",
+   "id": "tt14257582",
    "genres": [
-    "Thriller",
-    "Ficção científica"
+    "Crime",
+    "Comédia"
    ],
-   "releaseInfo": "2007",
+   "releaseInfo": "2024",
    "trailerStreams": [
     {
-     "title": "Sunshine",
-     "ytId": "Ig1BU6PUt0A"
+     "title": "Wolfs",
+     "ytId": "5RSUcuGIiI0"
+    },
+    {
+     "title": "Wolfs",
+     "ytId": "9hRQyb5cCA8"
+    },
+    {
+     "title": "Wolfs",
+     "ytId": "GCtcgemcJBE"
     }
    ],
    "links": [
     {
-     "name": "7.2",
+     "name": "6.5",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt0448134"
+     "url": "https://imdb.com/title/tt14257582"
     },
     {
-     "name": "Sunshine",
+     "name": "Wolfs",
      "category": "share",
-     "url": "https://www.strem.io/s/movie/sunshine-0448134"
+     "url": "https://www.strem.io/s/movie/wolfs-14257582"
     },
     {
-     "name": "Sci-Fi",
+     "name": "Action",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Sci-Fi"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
     },
     {
-     "name": "Thriller",
+     "name": "Comedy",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Thriller"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
     },
     {
-     "name": "Cillian Murphy",
+     "name": "Crime",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Crime"
+    },
+    {
+     "name": "George Clooney",
      "category": "Cast",
-     "url": "stremio:///search?search=Cillian%20Murphy"
+     "url": "stremio:///search?search=George%20Clooney"
     },
     {
-     "name": "Rose Byrne",
+     "name": "Brad Pitt",
      "category": "Cast",
-     "url": "stremio:///search?search=Rose%20Byrne"
+     "url": "stremio:///search?search=Brad%20Pitt"
     },
     {
-     "name": "Chris Evans",
+     "name": "Amy Ryan",
      "category": "Cast",
-     "url": "stremio:///search?search=Chris%20Evans"
+     "url": "stremio:///search?search=Amy%20Ryan"
     },
     {
-     "name": "Alex Garland",
+     "name": "Jon Watts",
      "category": "Writers",
-     "url": "stremio:///search?search=Alex%20Garland"
+     "url": "stremio:///search?search=Jon%20Watts"
     },
     {
-     "name": "Danny Boyle",
+     "name": "Jon Watts",
      "category": "Directors",
-     "url": "stremio:///search?search=Danny%20Boyle"
+     "url": "stremio:///search?search=Jon%20Watts"
     }
    ],
    "behaviorHints": {
-    "defaultVideoId": "tt0448134",
+    "defaultVideoId": "tt14257582",
     "hasScheduledVideos": false
    },
    "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0448134.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt14257582.jpg"
   },
   {
    "name": "Silo",
@@ -1213,231 +1546,6 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt14688458.jpg"
-  },
-  {
-   "id": "tt6262770",
-   "logo": "https://live.metahub.space/logo/medium/tt6262770/img",
-   "background": "https://live.metahub.space/background/medium/tt6262770/img",
-   "name": "Tenzing",
-   "description": "Um homem determinado vai numa missão de alto-risco e enfrenta probabilidades aparentemente impossíveis para realizar o seu sonho de ser o primeiro a chegar ao cume do Monte Evereste.",
-   "genres": [
-    "Drama",
-    "História"
-   ],
-   "releaseInfo": "2026",
-   "runtime": "126 min",
-   "trailers": [
-    {
-     "source": "KkYCY5YR12U",
-     "type": "Trailer"
-    }
-   ],
-   "cast": [
-    "Genden Phuntsok",
-    "Tom Hiddleston",
-    "Willem Dafoe"
-   ],
-   "credits_cast": [
-    {
-     "character": "Tenzing Norgay",
-     "name": "Genden Phuntsok",
-     "profile_path": "/2xsreNBuPpBZYJTlpuTapi2ZvP.jpg",
-     "id": 2091969
-    },
-    {
-     "character": "Sir Edmund Hillary",
-     "name": "Tom Hiddleston",
-     "profile_path": "/mclHxMm8aPlCPKptP67257F5GPo.jpg",
-     "id": 91606
-    },
-    {
-     "character": "Colonel John Hunt",
-     "name": "Willem Dafoe",
-     "profile_path": "/ui8e4sgZAwMPi3hzEO53jyBJF9B.jpg",
-     "id": 5293
-    },
-    {
-     "character": "Jill Henderson",
-     "name": "Caitríona Balfe",
-     "profile_path": "/lerCNTjO6FQIam2lF5SXHA4dY7H.jpg",
-     "id": 147056
-    },
-    {
-     "character": "Dawa Norgay",
-     "name": "Thinley Lhamo",
-     "profile_path": "/3GKt64WBoYR7qGPhRxtatfelGYd.jpg",
-     "id": 1945900
-    },
-    {
-     "character": "Young Tenzing",
-     "name": "Tenzing Dalha",
-     "profile_path": "/73C5LeD05D4ElTb4h8PY5zzBBdn.jpg",
-     "id": 2116932
-    }
-   ],
-   "credits_crew": [
-    {
-     "department": "Directing",
-     "job": "Director",
-     "name": "Jennifer Peedom",
-     "profile_path": "/dss8HFn8K3UA5GXT9YfjBASR9Ee.jpg",
-     "id": 114335
-    },
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "Luke Davies",
-     "profile_path": null,
-     "id": 37268
-    },
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "Iain Canning",
-     "profile_path": "/fZXdp3v9Df2ePyFseLYCKZKQ31x.jpg",
-     "id": 37276
-    },
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "Emile Sherman",
-     "profile_path": "/sq1o0F5rvjzhE5JKleiBJc71SJ3.jpg",
-     "id": 37270
-    },
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "Liz Watts",
-     "profile_path": "/9G3XEW8tNVhKxMwq4fvzP3eVxv8.jpg",
-     "id": 61625
-    },
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "Jennifer Peedom",
-     "profile_path": "/dss8HFn8K3UA5GXT9YfjBASR9Ee.jpg",
-     "id": 114335
-    },
-    {
-     "department": "Writing",
-     "job": "Screenplay",
-     "name": "Luke Davies",
-     "profile_path": null,
-     "id": 37268
-    },
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "Desray Armstrong",
-     "profile_path": "/bUtDWmARmR0M8T9ksKOOBsk532u.jpg",
-     "id": 1671910
-    }
-   ],
-   "director": [
-    "Jennifer Peedom"
-   ],
-   "imdbRating": "7.4",
-   "language": "English",
-   "country": "Australia, United States",
-   "behaviorHints": {
-    "defaultVideoId": "tt6262770",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt6262770.jpg"
-  },
-  {
-   "name": "Brothers",
-   "cast": [
-    "Matthew McConaughey",
-    "Woody Harrelson",
-    "Jorie Blake Rosen"
-   ],
-   "country": "United States",
-   "description": "Os atores de Hollywood Matthew McConaughey e Woody Harrelson são melhores amigos há anos, mas um segredo de família chocante sugere que podem ter uma ligação mais próxima.",
-   "genre": [
-    "Comedy"
-   ],
-   "imdbRating": "6.2",
-   "released": "2026-09-23T00:00:00.000Z",
-   "writer": [
-    "David West Read",
-    "Lee Eisenberg",
-    "Woody Harrelson"
-   ],
-   "year": "2026–",
-   "runtime": "27 min",
-   "status": "Continuing",
-   "trailers": [
-    {
-     "source": "fIKFnzIcfcA",
-     "type": "Trailer"
-    }
-   ],
-   "director": [],
-   "background": "https://images.metahub.space/background/medium/tt6773088/img",
-   "logo": "https://images.metahub.space/logo/medium/tt6773088/img",
-   "id": "tt6773088",
-   "genres": [
-    "Comédia"
-   ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "Brothers",
-     "ytId": "fIKFnzIcfcA"
-    }
-   ],
-   "links": [
-    {
-     "name": "Brothers",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/brothers-6773088"
-    },
-    {
-     "name": "Comedy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Comedy"
-    },
-    {
-     "name": "Matthew McConaughey",
-     "category": "Cast",
-     "url": "stremio:///search?search=Matthew%20McConaughey"
-    },
-    {
-     "name": "Woody Harrelson",
-     "category": "Cast",
-     "url": "stremio:///search?search=Woody%20Harrelson"
-    },
-    {
-     "name": "Jorie Blake Rosen",
-     "category": "Cast",
-     "url": "stremio:///search?search=Jorie%20Blake%20Rosen"
-    },
-    {
-     "name": "David West Read",
-     "category": "Writers",
-     "url": "stremio:///search?search=David%20West%20Read"
-    },
-    {
-     "name": "Lee Eisenberg",
-     "category": "Writers",
-     "url": "stremio:///search?search=Lee%20Eisenberg"
-    },
-    {
-     "name": "Woody Harrelson",
-     "category": "Writers",
-     "url": "stremio:///search?search=Woody%20Harrelson"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt6773088.jpg"
   },
   {
    "name": "Snoopy Presents: 12 Days of Snoopy",
@@ -1773,125 +1881,17 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt15677150.jpg"
   },
   {
-   "name": "Wolfs",
-   "cast": [
-    "George Clooney",
-    "Brad Pitt",
-    "Amy Ryan"
-   ],
-   "country": "United Kingdom, United States",
-   "description": "Dois facilitadores rivais cruzam-se quando são ambos chamados a encobrir o deslize de uma importante nova-iorquina. Ao longo de uma noite explosiva, terão de pôr de lado as suas desavenças, além dos egos, para terminar o trabalho.",
-   "director": [
-    "Jon Watts"
-   ],
-   "genre": [
-    "Action",
-    "Comedy",
-    "Crime"
-   ],
-   "imdbRating": "6.5",
-   "released": "2024-09-27T00:00:00.000Z",
-   "writer": [
-    "Jon Watts"
-   ],
-   "year": "2024",
-   "runtime": "108 min",
-   "trailers": [
-    {
-     "source": "5RSUcuGIiI0",
-     "type": "Trailer"
-    },
-    {
-     "source": "9hRQyb5cCA8",
-     "type": "Trailer"
-    },
-    {
-     "source": "GCtcgemcJBE",
-     "type": "Trailer"
-    }
-   ],
-   "background": "https://images.metahub.space/background/medium/tt14257582/img",
-   "logo": "https://images.metahub.space/logo/medium/tt14257582/img",
-   "awards": "1 win & 4 nominations total",
-   "id": "tt14257582",
-   "genres": [
-    "Crime",
-    "Comédia"
-   ],
-   "releaseInfo": "2024",
-   "trailerStreams": [
-    {
-     "title": "Wolfs",
-     "ytId": "5RSUcuGIiI0"
-    },
-    {
-     "title": "Wolfs",
-     "ytId": "9hRQyb5cCA8"
-    },
-    {
-     "title": "Wolfs",
-     "ytId": "GCtcgemcJBE"
-    }
-   ],
-   "links": [
-    {
-     "name": "6.5",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt14257582"
-    },
-    {
-     "name": "Wolfs",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/wolfs-14257582"
-    },
-    {
-     "name": "Action",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
-    },
-    {
-     "name": "Comedy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
-    },
-    {
-     "name": "Crime",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Crime"
-    },
-    {
-     "name": "George Clooney",
-     "category": "Cast",
-     "url": "stremio:///search?search=George%20Clooney"
-    },
-    {
-     "name": "Brad Pitt",
-     "category": "Cast",
-     "url": "stremio:///search?search=Brad%20Pitt"
-    },
-    {
-     "name": "Amy Ryan",
-     "category": "Cast",
-     "url": "stremio:///search?search=Amy%20Ryan"
-    },
-    {
-     "name": "Jon Watts",
-     "category": "Writers",
-     "url": "stremio:///search?search=Jon%20Watts"
-    },
-    {
-     "name": "Jon Watts",
-     "category": "Directors",
-     "url": "stremio:///search?search=Jon%20Watts"
-    }
-   ],
+   "id": "tt32507501",
+   "name": "A Charlie Brown Thanksgiving",
+   "releaseInfo": "2021",
+   "language": "English",
+   "country": "United States",
    "behaviorHints": {
-    "defaultVideoId": "tt14257582",
     "hasScheduledVideos": false
    },
    "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt14257582.jpg"
+   "poster": "https://images.metahub.space/poster/medium/tt32507501/img"
   },
   {
    "name": "Severance",
