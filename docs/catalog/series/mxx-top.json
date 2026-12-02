@@ -87,82 +87,103 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt4406178.jpg"
   },
   {
-   "id": "tt39980704",
-   "logo": "https://live.metahub.space/logo/medium/tt39980704/img",
-   "background": "https://live.metahub.space/background/medium/tt39980704/img",
-   "name": "YAGA",
-   "description": "A história segue um investigador privado que investiga o desaparecimento de um jovem herdeiro de uma empresa de pesca, vendo-se em conflito com um detetive local, um professor carismático e um labirinto de suspeitos enigmáticos e magia antiga.",
-   "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "releaseInfo": "2026",
-   "status": "Upcoming",
-   "trailers": [],
+   "name": "The Institute",
    "cast": [
-    "Carrie-Anne Moss",
-    "Clark Backo",
-    "Noah Reid"
+    "Ben Barnes",
+    "Joe Freeman",
+    "Simone Miller"
    ],
-   "credits_cast": [
-    {
-     "character": "Katherine",
-     "name": "Carrie-Anne Moss",
-     "profile_path": "/9zya72vRZYBQILfetACsnmCBgdj.jpg",
-     "id": 530
-    },
-    {
-     "character": "Carson",
-     "name": "Clark Backo",
-     "profile_path": "/d24KKFxfoql6PBsBPsejFgzhSlH.jpg",
-     "id": 1861573
-    },
-    {
-     "character": "Rapp",
-     "name": "Noah Reid",
-     "profile_path": "/fMIRF0rPO7orxBSAAVhjJ5TAmBS.jpg",
-     "id": 199586
-    },
-    {
-     "character": "Henry Park",
-     "name": "Hudson Williams",
-     "profile_path": "/aUvrPx2xOqnPVpjiKGESCUItj85.jpg",
-     "id": 4194612
-    },
-    {
-     "character": "Pam",
-     "name": "Ezra Franky",
-     "profile_path": "/rPUN92bJFlwtJ7jEPsV4A4fwKcY.jpg",
-     "id": 3821010
-    },
-    {
-     "character": "Eckert",
-     "name": "Patrick Gilmore",
-     "profile_path": "/9jcnrVixk0KCIL4NB66ayMdGEfv.jpg",
-     "id": 76828
-    }
+   "country": "United States",
+   "description": "Luke Ellis, um adolescente gênio, é sequestrado e desperta no Instituto, um local misterioso onde outras crianças com habilidades extraordinárias estão passando pelo mesmo. Paralelamente, em uma cidade vizinha, o ex-policial Tim Jamieson, atormentado por seu passado, tenta construir uma nova vida. No entanto, a tranquilidade é passageira, já que suas histórias estão predestinadas a colidir com a de Luke.",
+   "genre": [
+    "Horror",
+    "Sci-Fi",
+    "Thriller"
    ],
-   "credits_crew": [
+   "imdbRating": "6.7",
+   "released": "2025-07-13T00:00:00.000Z",
+   "year": "2025–",
+   "trailers": [
     {
-     "department": "Production",
-     "job": "Producer",
-     "name": "Charles Cooper",
-     "profile_path": "/8dsJIPGYtL7TfxCifPceK5hK1sD.jpg",
-     "id": 2313876
+     "source": "1BcvAdfyL5Y",
+     "type": "Trailer"
     }
    ],
    "director": [],
-   "language": "English, Ukrainian",
-   "country": "Canada",
-   "awards": "1 nomination total",
+   "writer": [
+    "Benjamin Cavell"
+   ],
+   "runtime": "51 min",
+   "status": "Continuing",
+   "background": "https://images.metahub.space/background/medium/tt10946316/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10946316/img",
+   "awards": "4 nominations total",
+   "id": "tt10946316",
+   "genres": [
+    "Mistério",
+    "Sci-Fi & Fantasy"
+   ],
+   "releaseInfo": "2025",
+   "trailerStreams": [
+    {
+     "title": "The Institute",
+     "ytId": "1BcvAdfyL5Y"
+    }
+   ],
+   "links": [
+    {
+     "name": "6.7",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt10946316"
+    },
+    {
+     "name": "The Institute",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/the-institute-10946316"
+    },
+    {
+     "name": "Horror",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Horror"
+    },
+    {
+     "name": "Sci-Fi",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Sci-Fi"
+    },
+    {
+     "name": "Thriller",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Thriller"
+    },
+    {
+     "name": "Ben Barnes",
+     "category": "Cast",
+     "url": "stremio:///search?search=Ben%20Barnes"
+    },
+    {
+     "name": "Joe Freeman",
+     "category": "Cast",
+     "url": "stremio:///search?search=Joe%20Freeman"
+    },
+    {
+     "name": "Simone Miller",
+     "category": "Cast",
+     "url": "stremio:///search?search=Simone%20Miller"
+    },
+    {
+     "name": "Benjamin Cavell",
+     "category": "Writers",
+     "url": "stremio:///search?search=Benjamin%20Cavell"
+    }
+   ],
    "behaviorHints": {
     "defaultVideoId": null,
     "hasScheduledVideos": true
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39980704.jpg",
-   "imdbRating": "6.5"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt10946316.jpg"
   },
   {
    "name": "Yellowjackets",
@@ -278,103 +299,82 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt11041332.jpg"
   },
   {
-   "name": "The Institute",
+   "id": "tt39980704",
+   "logo": "https://live.metahub.space/logo/medium/tt39980704/img",
+   "background": "https://live.metahub.space/background/medium/tt39980704/img",
+   "name": "YAGA",
+   "description": "A história segue um investigador privado que investiga o desaparecimento de um jovem herdeiro de uma empresa de pesca, vendo-se em conflito com um detetive local, um professor carismático e um labirinto de suspeitos enigmáticos e magia antiga.",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "releaseInfo": "2026",
+   "status": "Upcoming",
+   "trailers": [],
    "cast": [
-    "Ben Barnes",
-    "Joe Freeman",
-    "Simone Miller"
+    "Carrie-Anne Moss",
+    "Clark Backo",
+    "Noah Reid"
    ],
-   "country": "United States",
-   "description": "Luke Ellis, um adolescente gênio, é sequestrado e desperta no Instituto, um local misterioso onde outras crianças com habilidades extraordinárias estão passando pelo mesmo. Paralelamente, em uma cidade vizinha, o ex-policial Tim Jamieson, atormentado por seu passado, tenta construir uma nova vida. No entanto, a tranquilidade é passageira, já que suas histórias estão predestinadas a colidir com a de Luke.",
-   "genre": [
-    "Horror",
-    "Sci-Fi",
-    "Thriller"
-   ],
-   "imdbRating": "6.7",
-   "released": "2025-07-13T00:00:00.000Z",
-   "year": "2025–",
-   "trailers": [
+   "credits_cast": [
     {
-     "source": "1BcvAdfyL5Y",
-     "type": "Trailer"
+     "character": "Katherine",
+     "name": "Carrie-Anne Moss",
+     "profile_path": "/9zya72vRZYBQILfetACsnmCBgdj.jpg",
+     "id": 530
+    },
+    {
+     "character": "Carson",
+     "name": "Clark Backo",
+     "profile_path": "/d24KKFxfoql6PBsBPsejFgzhSlH.jpg",
+     "id": 1861573
+    },
+    {
+     "character": "Rapp",
+     "name": "Noah Reid",
+     "profile_path": "/fMIRF0rPO7orxBSAAVhjJ5TAmBS.jpg",
+     "id": 199586
+    },
+    {
+     "character": "Henry Park",
+     "name": "Hudson Williams",
+     "profile_path": "/aUvrPx2xOqnPVpjiKGESCUItj85.jpg",
+     "id": 4194612
+    },
+    {
+     "character": "Pam",
+     "name": "Ezra Franky",
+     "profile_path": "/rPUN92bJFlwtJ7jEPsV4A4fwKcY.jpg",
+     "id": 3821010
+    },
+    {
+     "character": "Eckert",
+     "name": "Patrick Gilmore",
+     "profile_path": "/9jcnrVixk0KCIL4NB66ayMdGEfv.jpg",
+     "id": 76828
+    }
+   ],
+   "credits_crew": [
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Charles Cooper",
+     "profile_path": "/8dsJIPGYtL7TfxCifPceK5hK1sD.jpg",
+     "id": 2313876
     }
    ],
    "director": [],
-   "writer": [
-    "Benjamin Cavell"
-   ],
-   "runtime": "51 min",
-   "status": "Continuing",
-   "background": "https://images.metahub.space/background/medium/tt10946316/img",
-   "logo": "https://images.metahub.space/logo/medium/tt10946316/img",
-   "awards": "4 nominations total",
-   "id": "tt10946316",
-   "genres": [
-    "Mistério",
-    "Sci-Fi & Fantasy"
-   ],
-   "releaseInfo": "2025",
-   "trailerStreams": [
-    {
-     "title": "The Institute",
-     "ytId": "1BcvAdfyL5Y"
-    }
-   ],
-   "links": [
-    {
-     "name": "6.7",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt10946316"
-    },
-    {
-     "name": "The Institute",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/the-institute-10946316"
-    },
-    {
-     "name": "Horror",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Horror"
-    },
-    {
-     "name": "Sci-Fi",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Sci-Fi"
-    },
-    {
-     "name": "Thriller",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Thriller"
-    },
-    {
-     "name": "Ben Barnes",
-     "category": "Cast",
-     "url": "stremio:///search?search=Ben%20Barnes"
-    },
-    {
-     "name": "Joe Freeman",
-     "category": "Cast",
-     "url": "stremio:///search?search=Joe%20Freeman"
-    },
-    {
-     "name": "Simone Miller",
-     "category": "Cast",
-     "url": "stremio:///search?search=Simone%20Miller"
-    },
-    {
-     "name": "Benjamin Cavell",
-     "category": "Writers",
-     "url": "stremio:///search?search=Benjamin%20Cavell"
-    }
-   ],
+   "language": "English, Ukrainian",
+   "country": "Canada",
+   "awards": "1 nomination total",
    "behaviorHints": {
     "defaultVideoId": null,
     "hasScheduledVideos": true
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt10946316.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39980704.jpg",
+   "imdbRating": "6.4"
   },
   {
    "name": "City of God: The Fight Rages On",
@@ -389,7 +389,7 @@
     "Crime",
     "Drama"
    ],
-   "imdbRating": "7.2",
+   "imdbRating": "7.1",
    "released": "2024-08-25T00:00:00.000Z",
    "year": "2024–",
    "trailers": [
@@ -545,7 +545,7 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31842126.jpg",
-   "imdbRating": "7.7"
+   "imdbRating": "7.6"
   },
   {
    "name": "Georgie & Mandy's First Marriage",
@@ -656,7 +656,12 @@
    "name": "Andrew Tate: Toxic Empire",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50289581.jpg",
-   "imdbRating": "5.1"
+   "releaseInfo": "2026",
+   "genres": [
+    "Documentário",
+    "Crime"
+   ],
+   "imdbRating": "5.8"
   },
   {
    "id": "tt45114341",
@@ -705,96 +710,22 @@
    "imdbRating": "5.6"
   },
   {
-   "imdbRating": "6.7",
-   "name": "90 Day Fiancé: The Other Way",
-   "released": "2019-06-03T00:00:00.000Z",
-   "year": "2019–",
    "status": "Continuing",
-   "cast": [
-    "Jenny Slatten",
-    "Sumit Singh",
-    "Kenneth Niedermeier"
-   ],
-   "director": [],
-   "genre": [
-    "Documentary",
-    "Reality-TV"
-   ],
-   "writer": [],
-   "description": "Essa virada na série clássica, 90 Dias Para Casar, mostra homens e mulheres americanos que se apaixonaram por estrangeiros e que viajam para seus países para iniciar suas vidas de casados lá.",
-   "runtime": "61 min",
-   "trailers": [
-    {
-     "source": "lrWfJ2IQHy0",
-     "type": "Trailer"
-    },
-    {
-     "source": "D7XU9IoHFh0",
-     "type": "Trailer"
-    }
-   ],
-   "background": "https://images.metahub.space/background/medium/tt9170070/img",
-   "logo": "https://images.metahub.space/logo/medium/tt9170070/img",
-   "country": "United States",
-   "id": "tt9170070",
-   "genres": [
-    "Reality"
-   ],
-   "releaseInfo": "2019",
-   "trailerStreams": [
-    {
-     "title": "90 Day Fiancé: The Other Way",
-     "ytId": "lrWfJ2IQHy0"
-    },
-    {
-     "title": "90 Day Fiancé: The Other Way",
-     "ytId": "D7XU9IoHFh0"
-    }
-   ],
-   "links": [
-    {
-     "name": "6.7",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt9170070"
-    },
-    {
-     "name": "90 Day Fiancé: The Other Way",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/90-day-fianc-the-other-way-9170070"
-    },
-    {
-     "name": "Documentary",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Documentary"
-    },
-    {
-     "name": "Reality-TV",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Reality-TV"
-    },
-    {
-     "name": "Jenny Slatten",
-     "category": "Cast",
-     "url": "stremio:///search?search=Jenny%20Slatten"
-    },
-    {
-     "name": "Sumit Singh",
-     "category": "Cast",
-     "url": "stremio:///search?search=Sumit%20Singh"
-    },
-    {
-     "name": "Kenneth Niedermeier",
-     "category": "Cast",
-     "url": "stremio:///search?search=Kenneth%20Niedermeier"
-    }
-   ],
+   "id": "tt52573030",
    "behaviorHints": {
     "defaultVideoId": null,
     "hasScheduledVideos": true
    },
    "type": "series",
+   "name": "The Art of Deception",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt9170070.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52573030.jpg",
+   "description": "Série documental em três partes sobre os crimes de Joanna Segelström, que comandou um esquema de pirâmide milionário sob a aparência de um império de galerias de arte na Polônia, Suécia, Espanha e Estados Unidos.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Documentário"
+   ],
+   "imdbRating": "6.2"
   }
  ]
 }

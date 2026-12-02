@@ -337,52 +337,76 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt33546863.jpg"
   },
   {
-   "awards": null,
-   "cast": [
-    "Michael Coulthard",
-    "Charles Robinson",
-    "John Layfield"
-   ],
-   "country": "United States",
-   "description": "É um programa de Wrestling, um tipo de luta livre americana. A série fez sua estreia em 1999 e imediatamente se tornou um dos programas mais populares da televisão.",
-   "director": null,
-   "dvdRelease": null,
+   "id": "tt32105531",
+   "type": "series",
+   "name": "WWE Raw",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt32105531.jpg",
+   "imdbRating": "8.3"
+  },
+  {
+   "name": "Heated Rivalry",
+   "country": "Canada",
+   "description": "Duas das maiores estrelas da Major League Hockey estão ligadas pela ambição, pela rivalidade e por uma atração magnética que nenhum deles compreende totalmente. O que começa como um caso secreto entre dois jovens rookies evolui para uma jornada de vários anos marcada pelo amor, pela negação e pela autodescoberta.\n\nAo longo dos oito anos seguintes, enquanto perseguem a glória no gelo, lutam para compreender e gerir os sentimentos que têm um pelo outro. Divididos entre o desporto pelo qual vivem e o amor que não conseguem ignorar, terão de decidir se existe espaço, no seu mundo ferozmente competitivo, para algo tão frágil — e ao mesmo tempo tão poderoso — como o verdadeiro amor.",
    "genre": [
-    "Action",
+    "Drama",
+    "Romance",
     "Sport"
    ],
-   "imdbRating": "7.3",
-   "name": "WWE Smackdown!",
-   "released": "1999-04-27T00:00:00.000Z",
-   "runtime": "87 min",
-   "status": "Continuing",
+   "imdbRating": "8.7",
+   "released": "2025-11-28T00:00:00.000Z",
+   "year": "2025–",
+   "trailers": [
+    {
+     "source": "ADi1iextoUM",
+     "type": "Trailer"
+    }
+   ],
+   "cast": [
+    "Hudson Williams",
+    "Connor Storrie",
+    "François Arnaud"
+   ],
+   "director": [],
    "writer": [
-    "Vince McMahon",
-    "Dusty Rhodes"
+    "Jacob Tierney"
    ],
-   "year": "1999–",
-   "background": "https://images.metahub.space/background/medium/tt0227972/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0227972/img",
-   "id": "tt0227972",
+   "runtime": "47 min",
+   "status": "Continuing",
+   "background": "https://images.metahub.space/background/medium/tt35495073/img",
+   "logo": "https://images.metahub.space/logo/medium/tt35495073/img",
+   "awards": "3 wins & 19 nominations total",
+   "id": "tt35495073",
    "genres": [
-    "Reality"
+    "Drama"
    ],
-   "releaseInfo": "1999",
+   "releaseInfo": "2025",
+   "trailerStreams": [
+    {
+     "title": "Heated Rivalry",
+     "ytId": "ADi1iextoUM"
+    }
+   ],
    "links": [
     {
-     "name": "7.3",
+     "name": "8.8",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt0227972"
+     "url": "https://imdb.com/title/tt35495073"
     },
     {
-     "name": "WWE Smackdown!",
+     "name": "Heated Rivalry",
      "category": "share",
-     "url": "https://www.strem.io/s/series/wwe-smackdown-0227972"
+     "url": "https://www.strem.io/s/series/heated-rivalry-35495073"
     },
     {
-     "name": "Action",
+     "name": "Drama",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Action"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
+    },
+    {
+     "name": "Romance",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Romance"
     },
     {
      "name": "Sport",
@@ -390,29 +414,24 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Sport"
     },
     {
-     "name": "Michael Coulthard",
+     "name": "Hudson Williams",
      "category": "Cast",
-     "url": "stremio:///search?search=Michael%20Coulthard"
+     "url": "stremio:///search?search=Hudson%20Williams"
     },
     {
-     "name": "Charles Robinson",
+     "name": "Connor Storrie",
      "category": "Cast",
-     "url": "stremio:///search?search=Charles%20Robinson"
+     "url": "stremio:///search?search=Connor%20Storrie"
     },
     {
-     "name": "John Layfield",
+     "name": "François Arnaud",
      "category": "Cast",
-     "url": "stremio:///search?search=John%20Layfield"
+     "url": "stremio:///search?search=Fran%C3%A7ois%20Arnaud"
     },
     {
-     "name": "Vince McMahon",
+     "name": "Jacob Tierney",
      "category": "Writers",
-     "url": "stremio:///search?search=Vince%20McMahon"
-    },
-    {
-     "name": "Dusty Rhodes",
-     "category": "Writers",
-     "url": "stremio:///search?search=Dusty%20Rhodes"
+     "url": "stremio:///search?search=Jacob%20Tierney"
     }
    ],
    "behaviorHints": {
@@ -421,7 +440,7 @@
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0227972.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt35495073.jpg"
   },
   {
    "name": "Twisted Metal",
@@ -551,138 +570,259 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt14261112.jpg"
   },
   {
-   "id": "tt50307351",
-   "logo": "https://live.metahub.space/logo/medium/tt50307351/img",
-   "background": "https://live.metahub.space/background/medium/tt50307351/img",
-   "name": "Tyson Fury",
-   "description": "Acompanha a ascensão, a queda e a redenção do ex-campeão mundial dos pesos-pesados.",
-   "genres": [
-    "Documentário",
-    "Drama"
-   ],
-   "releaseInfo": "2026",
-   "runtime": "90 min",
-   "trailers": [
-    {
-     "source": "jb01qWUn62A",
-     "type": "Trailer"
-    }
-   ],
+   "awards": null,
    "cast": [
-    "Tyson Fury",
-    "Paris Fury",
-    "John Fury"
+    "Darin Brooks",
+    "Alan Ritchson",
+    "Chris Romano"
    ],
-   "credits_cast": [
-    {
-     "character": "Self",
-     "name": "Tyson Fury",
-     "profile_path": "/qSJKOeIe3ZKGkEdeIGXPxx2M88x.jpg",
-     "id": 2187214
-    },
-    {
-     "character": "Self",
-     "name": "Paris Fury",
-     "profile_path": null,
-     "id": 4193785
-    },
-    {
-     "character": "Self",
-     "name": "John Fury",
-     "profile_path": "/zJ1fzsWExOCjnmjCsaHagrJyAF7.jpg",
-     "id": 4220466
-    }
-   ],
-   "credits_crew": [
-    {
-     "department": "Directing",
-     "job": "Director",
-     "name": "Lucy Wilcox",
-     "profile_path": null,
-     "id": 1576418
-    }
-   ],
-   "director": [
-    "Lucy Wilcox"
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt50307351",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50307351.jpg",
-   "imdbRating": "7.4"
-  },
-  {
-   "name": "King Richard",
-   "cast": [
-    "Will Smith",
-    "Aunjanue Ellis-Taylor",
-    "Jon Bernthal"
-   ],
-   "description": "A história de Richard Williams, um pai decidido em criar duas das atletas mais dotadas de todos os tempos, mudando o mundo do ténis para sempre. Impulsionado por uma visão clara do seu futuro e usando métodos não convencionais, Richard tem um plano que levará Vénus e Serena Williams das ruas de Compton, Califórnia, para o palco global como ícones lendários.",
-   "director": [
-    "Reinaldo Marcus Green"
-   ],
+   "country": "Canada, United States",
+   "description": "Três caloiros da faculdade têm suas primeiras experiências marcantes contadas na nova comédia Blue Mountain State. Blue Moutain State foca na universidade, que dá o nome à série, a qual se dedica bastante á sua equipa de futebol americano, The Goats. A série ainda cobre outros aspectos da vida universitária para os três protagonistas, como conseguir garotas e participar de muitas festas.",
+   "director": null,
+   "dvdRelease": null,
    "genre": [
-    "Biography",
-    "Drama",
+    "Comedy",
     "Sport"
    ],
-   "imdbRating": "7.5",
-   "released": "2021-11-19T00:00:00.000Z",
+   "imdbRating": "8.3",
+   "name": "Blue Mountain State",
+   "released": "2010-01-11T00:00:00.000Z",
+   "runtime": "2 min",
+   "status": "Ended",
    "writer": [
-    "Zach Baylin"
+    "Eric Falconer",
+    "Chris Romano"
    ],
-   "year": "2021",
+   "year": "2010–2011",
+   "background": "https://images.metahub.space/background/medium/tt1344204/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1344204/img",
    "trailers": [
     {
-     "source": "_6bsugyNpDU",
-     "type": "Trailer"
-    },
-    {
-     "source": "BKP_0z52ZAw",
+     "source": "j9OfN64_9T8",
      "type": "Trailer"
     }
    ],
-   "country": "United States",
-   "runtime": "144 min",
-   "background": "https://images.metahub.space/background/medium/tt9620288/img",
-   "logo": "https://images.metahub.space/logo/medium/tt9620288/img",
-   "awards": "Won 1 Oscar. 52 wins & 141 nominations total",
-   "dvdRelease": "2021-11-19T00:00:00.000Z",
-   "id": "tt9620288",
+   "id": "tt1344204",
    "genres": [
-    "Drama",
-    "História"
+    "Comédia"
    ],
-   "releaseInfo": "2021",
+   "releaseInfo": "2010",
    "trailerStreams": [
     {
-     "title": "King Richard",
-     "ytId": "_6bsugyNpDU"
-    },
-    {
-     "title": "King Richard",
-     "ytId": "BKP_0z52ZAw"
+     "title": "Blue Mountain State",
+     "ytId": "j9OfN64_9T8"
     }
    ],
    "links": [
     {
-     "name": "7.5",
+     "name": "8.3",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt9620288"
+     "url": "https://imdb.com/title/tt1344204"
     },
     {
-     "name": "King Richard",
+     "name": "Blue Mountain State",
      "category": "share",
-     "url": "https://www.strem.io/s/movie/king-richard-9620288"
+     "url": "https://www.strem.io/s/series/blue-mountain-state-1344204"
     },
     {
-     "name": "Biography",
+     "name": "Comedy",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Biography"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Comedy"
+    },
+    {
+     "name": "Sport",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Sport"
+    },
+    {
+     "name": "Darin Brooks",
+     "category": "Cast",
+     "url": "stremio:///search?search=Darin%20Brooks"
+    },
+    {
+     "name": "Alan Ritchson",
+     "category": "Cast",
+     "url": "stremio:///search?search=Alan%20Ritchson"
+    },
+    {
+     "name": "Chris Romano",
+     "category": "Cast",
+     "url": "stremio:///search?search=Chris%20Romano"
+    },
+    {
+     "name": "Eric Falconer",
+     "category": "Writers",
+     "url": "stremio:///search?search=Eric%20Falconer"
+    },
+    {
+     "name": "Chris Romano",
+     "category": "Writers",
+     "url": "stremio:///search?search=Chris%20Romano"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt1344204.jpg"
+  },
+  {
+   "awards": "Won 3 Primetime Emmys. 22 wins & 122 nominations total",
+   "cast": [
+    "Kyle Chandler",
+    "Connie Britton",
+    "Zach Gilford"
+   ],
+   "country": "United States",
+   "description": "Esta premiada série dramática centra-se na vida em Dillon, Texas, onde o futebol colegial reúne a comunidade - e o drama da vida nas pequenas cidades ameaça destruí-lo.",
+   "director": null,
+   "dvdRelease": null,
+   "genre": [
+    "Drama",
+    "Sport"
+   ],
+   "imdbRating": "8.7",
+   "name": "Friday Night Lights",
+   "released": "2006-10-03T00:00:00.000Z",
+   "runtime": "44 min",
+   "status": "Ended",
+   "writer": [
+    "Peter Berg"
+   ],
+   "year": "2006–2011",
+   "background": "https://images.metahub.space/background/medium/tt0758745/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0758745/img",
+   "trailers": [
+    {
+     "source": "gU6pKnGJTwM",
+     "type": "Trailer"
+    }
+   ],
+   "id": "tt0758745",
+   "genres": [
+    "Drama"
+   ],
+   "releaseInfo": "2006",
+   "trailerStreams": [
+    {
+     "title": "Friday Night Lights",
+     "ytId": "gU6pKnGJTwM"
+    }
+   ],
+   "links": [
+    {
+     "name": "8.7",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt0758745"
+    },
+    {
+     "name": "Friday Night Lights",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/friday-night-lights-0758745"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
+    },
+    {
+     "name": "Sport",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Sport"
+    },
+    {
+     "name": "Kyle Chandler",
+     "category": "Cast",
+     "url": "stremio:///search?search=Kyle%20Chandler"
+    },
+    {
+     "name": "Connie Britton",
+     "category": "Cast",
+     "url": "stremio:///search?search=Connie%20Britton"
+    },
+    {
+     "name": "Zach Gilford",
+     "category": "Cast",
+     "url": "stremio:///search?search=Zach%20Gilford"
+    },
+    {
+     "name": "Peter Berg",
+     "category": "Writers",
+     "url": "stremio:///search?search=Peter%20Berg"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0758745.jpg"
+  },
+  {
+   "awards": "1 nomination total",
+   "cast": [
+    "Jean-Claude Van Damme",
+    "Donald Gibb",
+    "Leah Ayres"
+   ],
+   "country": "United States",
+   "description": "O soldado americano Frank Dux vai a Hong Kong para ser aceito no Kumite, uma competição de artes marciais altamente secreta e extremamente violenta. Enquanto tenta ganhar acesso ao mundo subterrâneo dos combatentes clandestinos, ele também tem que fugir dos oficiais militares que o consideram um desertor. Depois de suportar um treinamento difícil, é dada a Frank a oportunidade de lutar.",
+   "director": [
+    "Newt Arnold"
+   ],
+   "dvdRelease": "2016-08-10T00:00:00.000Z",
+   "genre": [
+    "Action",
+    "Drama",
+    "Sport"
+   ],
+   "imdbRating": "6.8",
+   "name": "Bloodsport",
+   "released": "1988-04-29T00:00:00.000Z",
+   "runtime": "92 min",
+   "trailers": [
+    {
+     "source": "bCZ1CIQ64YQ",
+     "type": "Trailer"
+    }
+   ],
+   "writer": [
+    "Sheldon Lettich",
+    "Chris Cosby",
+    "Mel Friedman"
+   ],
+   "year": "1988",
+   "background": "https://images.metahub.space/background/medium/tt0092675/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0092675/img",
+   "id": "tt0092675",
+   "genres": [
+    "Ação"
+   ],
+   "releaseInfo": "1988",
+   "trailerStreams": [
+    {
+     "title": "Bloodsport",
+     "ytId": "bCZ1CIQ64YQ"
+    }
+   ],
+   "links": [
+    {
+     "name": "6.8",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt0092675"
+    },
+    {
+     "name": "Bloodsport",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/bloodsport-0092675"
+    },
+    {
+     "name": "Action",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
     },
     {
      "name": "Drama",
@@ -695,46 +835,48 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Sport"
     },
     {
-     "name": "Will Smith",
+     "name": "Jean-Claude Van Damme",
      "category": "Cast",
-     "url": "stremio:///search?search=Will%20Smith"
+     "url": "stremio:///search?search=Jean-Claude%20Van%20Damme"
     },
     {
-     "name": "Aunjanue Ellis-Taylor",
+     "name": "Donald Gibb",
      "category": "Cast",
-     "url": "stremio:///search?search=Aunjanue%20Ellis-Taylor"
+     "url": "stremio:///search?search=Donald%20Gibb"
     },
     {
-     "name": "Jon Bernthal",
+     "name": "Leah Ayres",
      "category": "Cast",
-     "url": "stremio:///search?search=Jon%20Bernthal"
+     "url": "stremio:///search?search=Leah%20Ayres"
     },
     {
-     "name": "Zach Baylin",
+     "name": "Sheldon Lettich",
      "category": "Writers",
-     "url": "stremio:///search?search=Zach%20Baylin"
+     "url": "stremio:///search?search=Sheldon%20Lettich"
     },
     {
-     "name": "Reinaldo Marcus Green",
+     "name": "Chris Cosby",
+     "category": "Writers",
+     "url": "stremio:///search?search=Chris%20Cosby"
+    },
+    {
+     "name": "Mel Friedman",
+     "category": "Writers",
+     "url": "stremio:///search?search=Mel%20Friedman"
+    },
+    {
+     "name": "Newt Arnold",
      "category": "Directors",
-     "url": "stremio:///search?search=Reinaldo%20Marcus%20Green"
+     "url": "stremio:///search?search=Newt%20Arnold"
     }
    ],
    "behaviorHints": {
-    "defaultVideoId": "tt9620288",
+    "defaultVideoId": "tt0092675",
     "hasScheduledVideos": false
    },
    "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt9620288.jpg"
-  },
-  {
-   "id": "tt32105531",
-   "type": "series",
-   "name": "WWE Raw",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt32105531.jpg",
-   "imdbRating": "8.3"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0092675.jpg"
   },
   {
    "awards": "Won 15 Primetime Emmys. 46 wins & 204 nominations total",
@@ -828,93 +970,6 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0285335.jpg"
-  },
-  {
-   "id": "tt11947216",
-   "logo": "https://live.metahub.space/logo/medium/tt11947216/img",
-   "background": "https://live.metahub.space/background/medium/tt11947216/img",
-   "name": "Open",
-   "description": "A former professional golfer attempts to qualify for The Open Championship having taken a break from the game due to experiencing a trauma. On his comeback he meets a woman who is recovering from a trauma of her own. The peace and beauty of the golf course provides them with the platform they need to form an unbreakable bond.",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "releaseInfo": "2021",
-   "runtime": "71 min",
-   "trailers": [
-    {
-     "source": "JfCphD0Dh2w",
-     "type": "Trailer"
-    }
-   ],
-   "cast": [
-    "Pippa Bennett-Warner",
-    "Jack Eve",
-    "Oliver Johnstone"
-   ],
-   "credits_cast": [
-    {
-     "character": "Naomi",
-     "name": "Pippa Bennett-Warner",
-     "profile_path": "/715ALI0JYSEVZdoHQiRPij5KK5W.jpg",
-     "id": 1376880
-    },
-    {
-     "character": "Steve",
-     "name": "Jack Eve",
-     "profile_path": null,
-     "id": 1615276
-    },
-    {
-     "character": "Frank",
-     "name": "Oliver Johnstone",
-     "profile_path": "/MneN7rLXYJ6fuuuFVYV73mTskL.jpg",
-     "id": 1470702
-    }
-   ],
-   "credits_crew": [
-    {
-     "department": "Directing",
-     "job": "Director",
-     "name": "Jack Eve",
-     "profile_path": null,
-     "id": 1615276
-    },
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "Pippa Bennett-Warner",
-     "profile_path": "/715ALI0JYSEVZdoHQiRPij5KK5W.jpg",
-     "id": 1376880
-    },
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "Jack Eve",
-     "profile_path": null,
-     "id": 1615276
-    },
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "Chris Kerr",
-     "profile_path": null,
-     "id": 2447620
-    }
-   ],
-   "director": [
-    "Jack Eve"
-   ],
-   "imdbRating": "6.2",
-   "language": "English",
-   "country": "United Kingdom",
-   "behaviorHints": {
-    "defaultVideoId": "tt11947216",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt11947216.jpg"
   }
  ]
 }

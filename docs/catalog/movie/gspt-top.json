@@ -120,68 +120,121 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt36413910.jpg"
   },
   {
-   "id": "tt50307351",
-   "logo": "https://live.metahub.space/logo/medium/tt50307351/img",
-   "background": "https://live.metahub.space/background/medium/tt50307351/img",
-   "name": "Tyson Fury",
-   "description": "Acompanha a ascensão, a queda e a redenção do ex-campeão mundial dos pesos-pesados.",
-   "genres": [
-    "Documentário",
-    "Drama"
+   "awards": "1 nomination total",
+   "cast": [
+    "Jean-Claude Van Damme",
+    "Donald Gibb",
+    "Leah Ayres"
    ],
-   "releaseInfo": "2026",
-   "runtime": "90 min",
+   "country": "United States",
+   "description": "O soldado americano Frank Dux vai a Hong Kong para ser aceito no Kumite, uma competição de artes marciais altamente secreta e extremamente violenta. Enquanto tenta ganhar acesso ao mundo subterrâneo dos combatentes clandestinos, ele também tem que fugir dos oficiais militares que o consideram um desertor. Depois de suportar um treinamento difícil, é dada a Frank a oportunidade de lutar.",
+   "director": [
+    "Newt Arnold"
+   ],
+   "dvdRelease": "2016-08-10T00:00:00.000Z",
+   "genre": [
+    "Action",
+    "Drama",
+    "Sport"
+   ],
+   "imdbRating": "6.8",
+   "name": "Bloodsport",
+   "released": "1988-04-29T00:00:00.000Z",
+   "runtime": "92 min",
    "trailers": [
     {
-     "source": "jb01qWUn62A",
+     "source": "bCZ1CIQ64YQ",
      "type": "Trailer"
     }
    ],
-   "cast": [
-    "Tyson Fury",
-    "Paris Fury",
-    "John Fury"
+   "writer": [
+    "Sheldon Lettich",
+    "Chris Cosby",
+    "Mel Friedman"
    ],
-   "credits_cast": [
+   "year": "1988",
+   "background": "https://images.metahub.space/background/medium/tt0092675/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0092675/img",
+   "id": "tt0092675",
+   "genres": [
+    "Ação"
+   ],
+   "releaseInfo": "1988",
+   "trailerStreams": [
     {
-     "character": "Self",
-     "name": "Tyson Fury",
-     "profile_path": "/qSJKOeIe3ZKGkEdeIGXPxx2M88x.jpg",
-     "id": 2187214
-    },
-    {
-     "character": "Self",
-     "name": "Paris Fury",
-     "profile_path": null,
-     "id": 4193785
-    },
-    {
-     "character": "Self",
-     "name": "John Fury",
-     "profile_path": "/zJ1fzsWExOCjnmjCsaHagrJyAF7.jpg",
-     "id": 4220466
+     "title": "Bloodsport",
+     "ytId": "bCZ1CIQ64YQ"
     }
    ],
-   "credits_crew": [
+   "links": [
     {
-     "department": "Directing",
-     "job": "Director",
-     "name": "Lucy Wilcox",
-     "profile_path": null,
-     "id": 1576418
+     "name": "6.8",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt0092675"
+    },
+    {
+     "name": "Bloodsport",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/bloodsport-0092675"
+    },
+    {
+     "name": "Action",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
+    },
+    {
+     "name": "Sport",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Sport"
+    },
+    {
+     "name": "Jean-Claude Van Damme",
+     "category": "Cast",
+     "url": "stremio:///search?search=Jean-Claude%20Van%20Damme"
+    },
+    {
+     "name": "Donald Gibb",
+     "category": "Cast",
+     "url": "stremio:///search?search=Donald%20Gibb"
+    },
+    {
+     "name": "Leah Ayres",
+     "category": "Cast",
+     "url": "stremio:///search?search=Leah%20Ayres"
+    },
+    {
+     "name": "Sheldon Lettich",
+     "category": "Writers",
+     "url": "stremio:///search?search=Sheldon%20Lettich"
+    },
+    {
+     "name": "Chris Cosby",
+     "category": "Writers",
+     "url": "stremio:///search?search=Chris%20Cosby"
+    },
+    {
+     "name": "Mel Friedman",
+     "category": "Writers",
+     "url": "stremio:///search?search=Mel%20Friedman"
+    },
+    {
+     "name": "Newt Arnold",
+     "category": "Directors",
+     "url": "stremio:///search?search=Newt%20Arnold"
     }
-   ],
-   "director": [
-    "Lucy Wilcox"
    ],
    "behaviorHints": {
-    "defaultVideoId": "tt50307351",
+    "defaultVideoId": "tt0092675",
     "hasScheduledVideos": false
    },
    "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50307351.jpg",
-   "imdbRating": "7.4"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0092675.jpg"
   },
   {
    "name": "King Richard",
@@ -385,246 +438,68 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt11947216.jpg"
   },
   {
-   "awards": "12 wins & 20 nominations total",
-   "cast": [
-    "Stephen Chow",
-    "Wei Zhao",
-    "Yat-Fei Wong"
-   ],
-   "country": "Hong Kong, China",
-   "description": "Um jovem Shaolin junta-se aos seus irmãos desalentados para formar uma equipa de futebol usando as artes marciais a seu favor.",
-   "director": [
-    "Stephen Chow"
-   ],
-   "dvdRelease": "2016-05-23T00:00:00.000Z",
-   "genre": [
-    "Action",
-    "Comedy",
-    "Fantasy"
-   ],
-   "imdbRating": "7.3",
-   "name": "Shaolin Soccer",
-   "released": "2001-07-05T00:00:00.000Z",
-   "runtime": "113 min",
-   "trailers": [
-    {
-     "source": "KEWUDWYDdYs",
-     "type": "Trailer"
-    }
-   ],
-   "writer": [
-    "Stephen Chow",
-    "Kan-Cheung Tsang",
-    "Min-Hun Fung"
-   ],
-   "year": "2001",
-   "background": "https://images.metahub.space/background/medium/tt0286112/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0286112/img",
-   "id": "tt0286112",
+   "id": "tt50307351",
+   "logo": "https://live.metahub.space/logo/medium/tt50307351/img",
+   "background": "https://live.metahub.space/background/medium/tt50307351/img",
+   "name": "Tyson Fury",
+   "description": "Acompanha a ascensão, a queda e a redenção do ex-campeão mundial dos pesos-pesados.",
    "genres": [
-    "Ação",
-    "Comédia",
-    "Fantasia"
-   ],
-   "releaseInfo": "2001",
-   "trailerStreams": [
-    {
-     "title": "Shaolin Soccer",
-     "ytId": "KEWUDWYDdYs"
-    }
-   ],
-   "links": [
-    {
-     "name": "7.3",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt0286112"
-    },
-    {
-     "name": "Shaolin Soccer",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/shaolin-soccer-0286112"
-    },
-    {
-     "name": "Action",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
-    },
-    {
-     "name": "Comedy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
-    },
-    {
-     "name": "Fantasy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Fantasy"
-    },
-    {
-     "name": "Stephen Chow",
-     "category": "Cast",
-     "url": "stremio:///search?search=Stephen%20Chow"
-    },
-    {
-     "name": "Wei Zhao",
-     "category": "Cast",
-     "url": "stremio:///search?search=Wei%20Zhao"
-    },
-    {
-     "name": "Yat-Fei Wong",
-     "category": "Cast",
-     "url": "stremio:///search?search=Yat-Fei%20Wong"
-    },
-    {
-     "name": "Stephen Chow",
-     "category": "Writers",
-     "url": "stremio:///search?search=Stephen%20Chow"
-    },
-    {
-     "name": "Kan-Cheung Tsang",
-     "category": "Writers",
-     "url": "stremio:///search?search=Kan-Cheung%20Tsang"
-    },
-    {
-     "name": "Min-Hun Fung",
-     "category": "Writers",
-     "url": "stremio:///search?search=Min-Hun%20Fung"
-    },
-    {
-     "name": "Stephen Chow",
-     "category": "Directors",
-     "url": "stremio:///search?search=Stephen%20Chow"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt0286112",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0286112.jpg"
-  },
-  {
-   "id": "tt43461935",
-   "imdbRating": "7.8",
-   "behaviorHints": {
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "name": "Her Wave",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43461935.jpg"
-  },
-  {
-   "awards": null,
-   "cast": [
-    "Tom Cruise",
-    "Lea Thompson",
-    "Craig T. Nelson"
-   ],
-   "country": "United States",
-   "description": "Stef (Tom Cruise) é o astro do futebol americano na escola e sonha em sair da pequena cidade onde mora, no oeste da Pennsylvania, com uma bolsa de estudos. Tão ambicioso quanto seu aluno, o treinador Nickerson (Craig T. Nelson) entra em uma discussão com o garoto, criando um embate que pode destruir seus sonhos.",
-   "director": [
-    "Michael Chapman"
-   ],
-   "dvdRelease": "2016-10-23T00:00:00.000Z",
-   "genre": [
-    "Drama",
-    "Romance",
-    "Sport"
-   ],
-   "imdbRating": "6.0",
-   "name": "All the Right Moves",
-   "released": "1983-10-21T00:00:00.000Z",
-   "runtime": "91 min",
-   "trailers": [
-    {
-     "source": "iOKk79bzSdM",
-     "type": "Trailer"
-    }
-   ],
-   "writer": [
-    "Michael Kane",
-    "Pat Jordan"
-   ],
-   "year": "1983",
-   "background": "https://images.metahub.space/background/medium/tt0085154/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0085154/img",
-   "id": "tt0085154",
-   "genres": [
-    "Romance",
+    "Documentário",
     "Drama"
    ],
-   "releaseInfo": "1983",
-   "trailerStreams": [
+   "releaseInfo": "2026",
+   "runtime": "90 min",
+   "trailers": [
     {
-     "title": "All the Right Moves",
-     "ytId": "iOKk79bzSdM"
+     "source": "jb01qWUn62A",
+     "type": "Trailer"
     }
    ],
-   "links": [
+   "cast": [
+    "Tyson Fury",
+    "Paris Fury",
+    "John Fury"
+   ],
+   "credits_cast": [
     {
-     "name": "6.0",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt0085154"
+     "character": "Self",
+     "name": "Tyson Fury",
+     "profile_path": "/qSJKOeIe3ZKGkEdeIGXPxx2M88x.jpg",
+     "id": 2187214
     },
     {
-     "name": "All the Right Moves",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/all-the-right-moves-0085154"
+     "character": "Self",
+     "name": "Paris Fury",
+     "profile_path": null,
+     "id": 4193785
     },
     {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
-    },
-    {
-     "name": "Romance",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Romance"
-    },
-    {
-     "name": "Sport",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Sport"
-    },
-    {
-     "name": "Tom Cruise",
-     "category": "Cast",
-     "url": "stremio:///search?search=Tom%20Cruise"
-    },
-    {
-     "name": "Lea Thompson",
-     "category": "Cast",
-     "url": "stremio:///search?search=Lea%20Thompson"
-    },
-    {
-     "name": "Craig T. Nelson",
-     "category": "Cast",
-     "url": "stremio:///search?search=Craig%20T.%20Nelson"
-    },
-    {
-     "name": "Michael Kane",
-     "category": "Writers",
-     "url": "stremio:///search?search=Michael%20Kane"
-    },
-    {
-     "name": "Pat Jordan",
-     "category": "Writers",
-     "url": "stremio:///search?search=Pat%20Jordan"
-    },
-    {
-     "name": "Michael Chapman",
-     "category": "Directors",
-     "url": "stremio:///search?search=Michael%20Chapman"
+     "character": "Self",
+     "name": "John Fury",
+     "profile_path": "/zJ1fzsWExOCjnmjCsaHagrJyAF7.jpg",
+     "id": 4220466
     }
+   ],
+   "credits_crew": [
+    {
+     "department": "Directing",
+     "job": "Director",
+     "name": "Lucy Wilcox",
+     "profile_path": null,
+     "id": 1576418
+    }
+   ],
+   "director": [
+    "Lucy Wilcox"
    ],
    "behaviorHints": {
-    "defaultVideoId": "tt0085154",
+    "defaultVideoId": "tt50307351",
     "hasScheduledVideos": false
    },
    "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0085154.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50307351.jpg",
+   "imdbRating": "7.4"
   },
   {
    "awards": "Won 3 Oscars. 23 wins & 23 nominations total",
@@ -742,6 +617,137 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0075148.jpg"
   },
   {
+   "awards": "Nominated for 5 Oscars. 12 wins & 82 nominations total",
+   "cast": [
+    "Steve Carell",
+    "Channing Tatum",
+    "Mark Ruffalo"
+   ],
+   "country": "United States",
+   "description": "A história de Mark Schultz, lutador olímpico de luta livre premiado com uma medalha de ouro, que vive em Wisconsin com dificuldades desportivas e económicas, quando é convidado pelo milionário John du Pont para se mudar para a sua luxuosa propriedade, onde du Pont planeia formar e treinar uma equipa de luta livre para os Jogos Olímpicos de Seul de 1988. Schultz aproveita a oportunidade, ansioso também por sair da sombra de Dave o seu irmão mais velho, um respeitado treinador de luta livre, também ele medalhista olímpico. Com os seus vastos recursos financeiros e as mais modernas instalações de treino construídas na sua quinta Foxcatcher, du Pont autonomeia-se treinador da equipa, ansioso por ganhar o respeito dos pares e a aprovação da sua mãe, Jean du Pont. A relação entre Schultz e du Pont aprofunda-se, com Mark a encarar o seu patrocinador como uma figura paterna.",
+   "director": [
+    "Bennett Miller"
+   ],
+   "dvdRelease": "2016-09-08T00:00:00.000Z",
+   "genre": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "imdbRating": "7.0",
+   "name": "Foxcatcher",
+   "released": "2015-01-16T00:00:00.000Z",
+   "runtime": "134 min",
+   "trailers": [
+    {
+     "source": "Jhkj1TVITf8",
+     "type": "Trailer"
+    },
+    {
+     "source": "p294aQbxkQE",
+     "type": "Trailer"
+    }
+   ],
+   "writer": [
+    "E. Max Frye",
+    "Dan Futterman"
+   ],
+   "year": "2015",
+   "background": "https://images.metahub.space/background/medium/tt1100089/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1100089/img",
+   "id": "tt1100089",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "releaseInfo": "2014",
+   "trailerStreams": [
+    {
+     "title": "Foxcatcher",
+     "ytId": "Jhkj1TVITf8"
+    },
+    {
+     "title": "Foxcatcher",
+     "ytId": "p294aQbxkQE"
+    }
+   ],
+   "links": [
+    {
+     "name": "7.0",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt1100089"
+    },
+    {
+     "name": "Foxcatcher",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/foxcatcher-1100089"
+    },
+    {
+     "name": "Biography",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Biography"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
+    },
+    {
+     "name": "History",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=History"
+    },
+    {
+     "name": "Steve Carell",
+     "category": "Cast",
+     "url": "stremio:///search?search=Steve%20Carell"
+    },
+    {
+     "name": "Channing Tatum",
+     "category": "Cast",
+     "url": "stremio:///search?search=Channing%20Tatum"
+    },
+    {
+     "name": "Mark Ruffalo",
+     "category": "Cast",
+     "url": "stremio:///search?search=Mark%20Ruffalo"
+    },
+    {
+     "name": "E. Max Frye",
+     "category": "Writers",
+     "url": "stremio:///search?search=E.%20Max%20Frye"
+    },
+    {
+     "name": "Dan Futterman",
+     "category": "Writers",
+     "url": "stremio:///search?search=Dan%20Futterman"
+    },
+    {
+     "name": "Bennett Miller",
+     "category": "Directors",
+     "url": "stremio:///search?search=Bennett%20Miller"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt1100089",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt1100089.jpg"
+  },
+  {
+   "id": "tt43461935",
+   "imdbRating": "7.8",
+   "behaviorHints": {
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "name": "Her Wave",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43461935.jpg"
+  },
+  {
    "awards": "Nominated for 3 Oscars. 9 wins & 14 nominations total",
    "cast": [
     "Kevin Costner",
@@ -854,90 +860,61 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0097351.jpg"
   },
   {
-   "awards": "5 wins & 8 nominations total",
+   "name": "Marty Supreme",
    "cast": [
-    "Michael Jordan",
-    "Wayne Knight",
-    "Theresa Randle"
+    "Timothée Chalamet",
+    "Gwyneth Paltrow",
+    "Odessa A&apos;zion"
    ],
-   "country": "United States",
-   "description": "Numa tentativa desesperada de ganhar um jogo de basquetebol e conquistar a sua liberdade, os Looney Tunes recorrem à ajuda do campeão de basquetebol aposentado, Michael Jordan.",
+   "country": "United States, Finland",
+   "description": "Ambientado no mundo da cultura do ténis de mesa dos anos 1950. Marty Mauser, um jovem com um sonho que ninguém respeita, vai ao inferno e volta em busca da grandeza.",
    "director": [
-    "Joe Pytka"
+    "Josh Safdie"
    ],
-   "dvdRelease": "2008-08-15T00:00:00.000Z",
    "genre": [
-    "Animation",
-    "Adventure",
-    "Comedy"
+    "Comedy",
+    "Drama",
+    "Sport"
    ],
-   "imdbRating": "6.5",
-   "name": "Space Jam",
-   "released": "1996-11-15T00:00:00.000Z",
-   "runtime": "87 min",
+   "imdbRating": "7.5",
+   "released": "2025-12-25T00:00:00.000Z",
+   "writer": [
+    "Ronald Bronstein",
+    "Josh Safdie"
+   ],
+   "year": "2025",
+   "runtime": "150 min",
+   "background": "https://images.metahub.space/background/medium/tt32916440/img",
+   "logo": "https://images.metahub.space/logo/medium/tt32916440/img",
    "trailers": [
     {
-     "source": "v98aXG562h4",
-     "type": "Trailer"
-    },
-    {
-     "source": "17pOeKY17vc",
-     "type": "Trailer"
-    },
-    {
-     "source": "IzU0x1tlfSQ",
+     "source": "s9gSuKaKcqM",
      "type": "Trailer"
     }
    ],
-   "writer": [
-    "Leo Benvenuti",
-    "Steve Rudnick",
-    "Timothy Harris"
-   ],
-   "year": "1996",
-   "background": "https://images.metahub.space/background/medium/tt0117705/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0117705/img",
-   "id": "tt0117705",
+   "awards": "Nominated for 9 Oscars. 44 wins & 302 nominations total",
+   "id": "tt32916440",
    "genres": [
-    "Família",
-    "Ficção científica",
-    "Fantasia"
+    "Drama",
+    "Thriller"
    ],
-   "releaseInfo": "1996",
+   "releaseInfo": "2025",
    "trailerStreams": [
     {
-     "title": "Space Jam",
-     "ytId": "v98aXG562h4"
-    },
-    {
-     "title": "Space Jam",
-     "ytId": "17pOeKY17vc"
-    },
-    {
-     "title": "Space Jam",
-     "ytId": "IzU0x1tlfSQ"
+     "title": "Marty Supreme",
+     "ytId": "s9gSuKaKcqM"
     }
    ],
    "links": [
     {
-     "name": "6.5",
+     "name": "7.5",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt0117705"
+     "url": "https://imdb.com/title/tt32916440"
     },
     {
-     "name": "Space Jam",
+     "name": "Marty Supreme",
      "category": "share",
-     "url": "https://www.strem.io/s/movie/space-jam-0117705"
-    },
-    {
-     "name": "Animation",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Animation"
-    },
-    {
-     "name": "Adventure",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Adventure"
+     "url": "https://www.strem.io/s/movie/marty-supreme-32916440"
     },
     {
      "name": "Comedy",
@@ -945,48 +922,53 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
     },
     {
-     "name": "Michael Jordan",
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
+    },
+    {
+     "name": "Sport",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Sport"
+    },
+    {
+     "name": "Timothée Chalamet",
      "category": "Cast",
-     "url": "stremio:///search?search=Michael%20Jordan"
+     "url": "stremio:///search?search=Timoth%C3%A9e%20Chalamet"
     },
     {
-     "name": "Wayne Knight",
+     "name": "Gwyneth Paltrow",
      "category": "Cast",
-     "url": "stremio:///search?search=Wayne%20Knight"
+     "url": "stremio:///search?search=Gwyneth%20Paltrow"
     },
     {
-     "name": "Theresa Randle",
+     "name": "Odessa A&apos;zion",
      "category": "Cast",
-     "url": "stremio:///search?search=Theresa%20Randle"
+     "url": "stremio:///search?search=Odessa%20A%26apos%3Bzion"
     },
     {
-     "name": "Leo Benvenuti",
+     "name": "Ronald Bronstein",
      "category": "Writers",
-     "url": "stremio:///search?search=Leo%20Benvenuti"
+     "url": "stremio:///search?search=Ronald%20Bronstein"
     },
     {
-     "name": "Steve Rudnick",
+     "name": "Josh Safdie",
      "category": "Writers",
-     "url": "stremio:///search?search=Steve%20Rudnick"
+     "url": "stremio:///search?search=Josh%20Safdie"
     },
     {
-     "name": "Timothy Harris",
-     "category": "Writers",
-     "url": "stremio:///search?search=Timothy%20Harris"
-    },
-    {
-     "name": "Joe Pytka",
+     "name": "Josh Safdie",
      "category": "Directors",
-     "url": "stremio:///search?search=Joe%20Pytka"
+     "url": "stremio:///search?search=Josh%20Safdie"
     }
    ],
    "behaviorHints": {
-    "defaultVideoId": "tt0117705",
+    "defaultVideoId": "tt32916440",
     "hasScheduledVideos": false
    },
    "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0117705.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt32916440.jpg"
   }
  ]
 }

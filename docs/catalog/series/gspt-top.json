@@ -218,52 +218,76 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt33546863.jpg"
   },
   {
-   "awards": null,
-   "cast": [
-    "Michael Coulthard",
-    "Charles Robinson",
-    "John Layfield"
-   ],
-   "country": "United States",
-   "description": "É um programa de Wrestling, um tipo de luta livre americana. A série fez sua estreia em 1999 e imediatamente se tornou um dos programas mais populares da televisão.",
-   "director": null,
-   "dvdRelease": null,
+   "id": "tt32105531",
+   "type": "series",
+   "name": "WWE Raw",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt32105531.jpg",
+   "imdbRating": "8.3"
+  },
+  {
+   "name": "Heated Rivalry",
+   "country": "Canada",
+   "description": "Duas das maiores estrelas da Major League Hockey estão ligadas pela ambição, pela rivalidade e por uma atração magnética que nenhum deles compreende totalmente. O que começa como um caso secreto entre dois jovens rookies evolui para uma jornada de vários anos marcada pelo amor, pela negação e pela autodescoberta.\n\nAo longo dos oito anos seguintes, enquanto perseguem a glória no gelo, lutam para compreender e gerir os sentimentos que têm um pelo outro. Divididos entre o desporto pelo qual vivem e o amor que não conseguem ignorar, terão de decidir se existe espaço, no seu mundo ferozmente competitivo, para algo tão frágil — e ao mesmo tempo tão poderoso — como o verdadeiro amor.",
    "genre": [
-    "Action",
+    "Drama",
+    "Romance",
     "Sport"
    ],
-   "imdbRating": "7.3",
-   "name": "WWE Smackdown!",
-   "released": "1999-04-27T00:00:00.000Z",
-   "runtime": "87 min",
-   "status": "Continuing",
+   "imdbRating": "8.7",
+   "released": "2025-11-28T00:00:00.000Z",
+   "year": "2025–",
+   "trailers": [
+    {
+     "source": "ADi1iextoUM",
+     "type": "Trailer"
+    }
+   ],
+   "cast": [
+    "Hudson Williams",
+    "Connor Storrie",
+    "François Arnaud"
+   ],
+   "director": [],
    "writer": [
-    "Vince McMahon",
-    "Dusty Rhodes"
+    "Jacob Tierney"
    ],
-   "year": "1999–",
-   "background": "https://images.metahub.space/background/medium/tt0227972/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0227972/img",
-   "id": "tt0227972",
+   "runtime": "47 min",
+   "status": "Continuing",
+   "background": "https://images.metahub.space/background/medium/tt35495073/img",
+   "logo": "https://images.metahub.space/logo/medium/tt35495073/img",
+   "awards": "3 wins & 19 nominations total",
+   "id": "tt35495073",
    "genres": [
-    "Reality"
+    "Drama"
    ],
-   "releaseInfo": "1999",
+   "releaseInfo": "2025",
+   "trailerStreams": [
+    {
+     "title": "Heated Rivalry",
+     "ytId": "ADi1iextoUM"
+    }
+   ],
    "links": [
     {
-     "name": "7.3",
+     "name": "8.8",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt0227972"
+     "url": "https://imdb.com/title/tt35495073"
     },
     {
-     "name": "WWE Smackdown!",
+     "name": "Heated Rivalry",
      "category": "share",
-     "url": "https://www.strem.io/s/series/wwe-smackdown-0227972"
+     "url": "https://www.strem.io/s/series/heated-rivalry-35495073"
     },
     {
-     "name": "Action",
+     "name": "Drama",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Action"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
+    },
+    {
+     "name": "Romance",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Romance"
     },
     {
      "name": "Sport",
@@ -271,29 +295,24 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Sport"
     },
     {
-     "name": "Michael Coulthard",
+     "name": "Hudson Williams",
      "category": "Cast",
-     "url": "stremio:///search?search=Michael%20Coulthard"
+     "url": "stremio:///search?search=Hudson%20Williams"
     },
     {
-     "name": "Charles Robinson",
+     "name": "Connor Storrie",
      "category": "Cast",
-     "url": "stremio:///search?search=Charles%20Robinson"
+     "url": "stremio:///search?search=Connor%20Storrie"
     },
     {
-     "name": "John Layfield",
+     "name": "François Arnaud",
      "category": "Cast",
-     "url": "stremio:///search?search=John%20Layfield"
+     "url": "stremio:///search?search=Fran%C3%A7ois%20Arnaud"
     },
     {
-     "name": "Vince McMahon",
+     "name": "Jacob Tierney",
      "category": "Writers",
-     "url": "stremio:///search?search=Vince%20McMahon"
-    },
-    {
-     "name": "Dusty Rhodes",
-     "category": "Writers",
-     "url": "stremio:///search?search=Dusty%20Rhodes"
+     "url": "stremio:///search?search=Jacob%20Tierney"
     }
    ],
    "behaviorHints": {
@@ -302,7 +321,7 @@
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0227972.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt35495073.jpg"
   },
   {
    "name": "Twisted Metal",
@@ -432,96 +451,94 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt14261112.jpg"
   },
   {
-   "id": "tt32105531",
-   "type": "series",
-   "name": "WWE Raw",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt32105531.jpg",
-   "imdbRating": "8.3"
-  },
-  {
-   "awards": "Won 15 Primetime Emmys. 46 wins & 204 nominations total",
+   "awards": null,
    "cast": [
-    "Phil Keoghan",
-    "Joyce Robinson",
-    "Uchenna Agu"
+    "Darin Brooks",
+    "Alan Ritchson",
+    "Chris Romano"
    ],
-   "country": "United States",
-   "description": "Dois concorrentes sairão com um grande prémio monetário na aventura mais incrível do mundo: \"A Corrida Mais Louca do Mundo\"! Equipas de duas pessoas embarcam numa jornada que as leva pelo mundo fora, com tarefas física e mentalmente desafiantes. As equipas que não conseguem acompanhar e lidar com a pressão são eliminadas, enquanto as restantes correm para a linha de chegada.",
+   "country": "Canada, United States",
+   "description": "Três caloiros da faculdade têm suas primeiras experiências marcantes contadas na nova comédia Blue Mountain State. Blue Moutain State foca na universidade, que dá o nome à série, a qual se dedica bastante á sua equipa de futebol americano, The Goats. A série ainda cobre outros aspectos da vida universitária para os três protagonistas, como conseguir garotas e participar de muitas festas.",
    "director": null,
    "dvdRelease": null,
    "genre": [
-    "Adventure",
-    "Family",
-    "Game-Show"
+    "Comedy",
+    "Sport"
    ],
-   "imdbRating": "7.8",
-   "name": "The Amazing Race",
-   "released": "2001-09-05T00:00:00.000Z",
-   "runtime": "49 min",
-   "status": "Continuing",
+   "imdbRating": "8.3",
+   "name": "Blue Mountain State",
+   "released": "2010-01-11T00:00:00.000Z",
+   "runtime": "2 min",
+   "status": "Ended",
    "writer": [
-    "Elise Doganieri",
-    "Bertram van Munster"
+    "Eric Falconer",
+    "Chris Romano"
    ],
-   "year": "2001–",
-   "logo": "https://images.metahub.space/logo/medium/tt0285335/img",
-   "background": "https://images.metahub.space/background/medium/tt0285335/img",
-   "id": "tt0285335",
+   "year": "2010–2011",
+   "background": "https://images.metahub.space/background/medium/tt1344204/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1344204/img",
+   "trailers": [
+    {
+     "source": "j9OfN64_9T8",
+     "type": "Trailer"
+    }
+   ],
+   "id": "tt1344204",
    "genres": [
-    "Reality"
+    "Comédia"
    ],
-   "releaseInfo": "2001",
+   "releaseInfo": "2010",
+   "trailerStreams": [
+    {
+     "title": "Blue Mountain State",
+     "ytId": "j9OfN64_9T8"
+    }
+   ],
    "links": [
     {
-     "name": "7.8",
+     "name": "8.3",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt0285335"
+     "url": "https://imdb.com/title/tt1344204"
     },
     {
-     "name": "The Amazing Race",
+     "name": "Blue Mountain State",
      "category": "share",
-     "url": "https://www.strem.io/s/series/the-amazing-race-0285335"
+     "url": "https://www.strem.io/s/series/blue-mountain-state-1344204"
     },
     {
-     "name": "Adventure",
+     "name": "Comedy",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Adventure"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Comedy"
     },
     {
-     "name": "Family",
+     "name": "Sport",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Family"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Sport"
     },
     {
-     "name": "Game-Show",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Game-Show"
-    },
-    {
-     "name": "Phil Keoghan",
+     "name": "Darin Brooks",
      "category": "Cast",
-     "url": "stremio:///search?search=Phil%20Keoghan"
+     "url": "stremio:///search?search=Darin%20Brooks"
     },
     {
-     "name": "Joyce Robinson",
+     "name": "Alan Ritchson",
      "category": "Cast",
-     "url": "stremio:///search?search=Joyce%20Robinson"
+     "url": "stremio:///search?search=Alan%20Ritchson"
     },
     {
-     "name": "Uchenna Agu",
+     "name": "Chris Romano",
      "category": "Cast",
-     "url": "stremio:///search?search=Uchenna%20Agu"
+     "url": "stremio:///search?search=Chris%20Romano"
     },
     {
-     "name": "Elise Doganieri",
+     "name": "Eric Falconer",
      "category": "Writers",
-     "url": "stremio:///search?search=Elise%20Doganieri"
+     "url": "stremio:///search?search=Eric%20Falconer"
     },
     {
-     "name": "Bertram van Munster",
+     "name": "Chris Romano",
      "category": "Writers",
-     "url": "stremio:///search?search=Bertram%20van%20Munster"
+     "url": "stremio:///search?search=Chris%20Romano"
     }
    ],
    "behaviorHints": {
@@ -530,7 +547,7 @@
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0285335.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt1344204.jpg"
   },
   {
    "awards": "Won 3 Primetime Emmys. 22 wins & 122 nominations total",
@@ -626,93 +643,88 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0758745.jpg"
   },
   {
-   "name": "Heated Rivalry",
-   "country": "Canada",
-   "description": "Duas das maiores estrelas da Major League Hockey estão ligadas pela ambição, pela rivalidade e por uma atração magnética que nenhum deles compreende totalmente. O que começa como um caso secreto entre dois jovens rookies evolui para uma jornada de vários anos marcada pelo amor, pela negação e pela autodescoberta.\n\nAo longo dos oito anos seguintes, enquanto perseguem a glória no gelo, lutam para compreender e gerir os sentimentos que têm um pelo outro. Divididos entre o desporto pelo qual vivem e o amor que não conseguem ignorar, terão de decidir se existe espaço, no seu mundo ferozmente competitivo, para algo tão frágil — e ao mesmo tempo tão poderoso — como o verdadeiro amor.",
-   "genre": [
-    "Drama",
-    "Romance",
-    "Sport"
-   ],
-   "imdbRating": "8.7",
-   "released": "2025-11-28T00:00:00.000Z",
-   "year": "2025–",
-   "trailers": [
-    {
-     "source": "ADi1iextoUM",
-     "type": "Trailer"
-    }
-   ],
+   "awards": "Won 15 Primetime Emmys. 46 wins & 204 nominations total",
    "cast": [
-    "Hudson Williams",
-    "Connor Storrie",
-    "François Arnaud"
+    "Phil Keoghan",
+    "Joyce Robinson",
+    "Uchenna Agu"
    ],
-   "director": [],
-   "writer": [
-    "Jacob Tierney"
+   "country": "United States",
+   "description": "Dois concorrentes sairão com um grande prémio monetário na aventura mais incrível do mundo: \"A Corrida Mais Louca do Mundo\"! Equipas de duas pessoas embarcam numa jornada que as leva pelo mundo fora, com tarefas física e mentalmente desafiantes. As equipas que não conseguem acompanhar e lidar com a pressão são eliminadas, enquanto as restantes correm para a linha de chegada.",
+   "director": null,
+   "dvdRelease": null,
+   "genre": [
+    "Adventure",
+    "Family",
+    "Game-Show"
    ],
-   "runtime": "47 min",
+   "imdbRating": "7.8",
+   "name": "The Amazing Race",
+   "released": "2001-09-05T00:00:00.000Z",
+   "runtime": "49 min",
    "status": "Continuing",
-   "background": "https://images.metahub.space/background/medium/tt35495073/img",
-   "logo": "https://images.metahub.space/logo/medium/tt35495073/img",
-   "awards": "3 wins & 19 nominations total",
-   "id": "tt35495073",
+   "writer": [
+    "Elise Doganieri",
+    "Bertram van Munster"
+   ],
+   "year": "2001–",
+   "logo": "https://images.metahub.space/logo/medium/tt0285335/img",
+   "background": "https://images.metahub.space/background/medium/tt0285335/img",
+   "id": "tt0285335",
    "genres": [
-    "Drama"
+    "Reality"
    ],
-   "releaseInfo": "2025",
-   "trailerStreams": [
-    {
-     "title": "Heated Rivalry",
-     "ytId": "ADi1iextoUM"
-    }
-   ],
+   "releaseInfo": "2001",
    "links": [
     {
-     "name": "8.8",
+     "name": "7.8",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt35495073"
+     "url": "https://imdb.com/title/tt0285335"
     },
     {
-     "name": "Heated Rivalry",
+     "name": "The Amazing Race",
      "category": "share",
-     "url": "https://www.strem.io/s/series/heated-rivalry-35495073"
+     "url": "https://www.strem.io/s/series/the-amazing-race-0285335"
     },
     {
-     "name": "Drama",
+     "name": "Adventure",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Adventure"
     },
     {
-     "name": "Romance",
+     "name": "Family",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Romance"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Family"
     },
     {
-     "name": "Sport",
+     "name": "Game-Show",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Sport"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Game-Show"
     },
     {
-     "name": "Hudson Williams",
+     "name": "Phil Keoghan",
      "category": "Cast",
-     "url": "stremio:///search?search=Hudson%20Williams"
+     "url": "stremio:///search?search=Phil%20Keoghan"
     },
     {
-     "name": "Connor Storrie",
+     "name": "Joyce Robinson",
      "category": "Cast",
-     "url": "stremio:///search?search=Connor%20Storrie"
+     "url": "stremio:///search?search=Joyce%20Robinson"
     },
     {
-     "name": "François Arnaud",
+     "name": "Uchenna Agu",
      "category": "Cast",
-     "url": "stremio:///search?search=Fran%C3%A7ois%20Arnaud"
+     "url": "stremio:///search?search=Uchenna%20Agu"
     },
     {
-     "name": "Jacob Tierney",
+     "name": "Elise Doganieri",
      "category": "Writers",
-     "url": "stremio:///search?search=Jacob%20Tierney"
+     "url": "stremio:///search?search=Elise%20Doganieri"
+    },
+    {
+     "name": "Bertram van Munster",
+     "category": "Writers",
+     "url": "stremio:///search?search=Bertram%20van%20Munster"
     }
    ],
    "behaviorHints": {
@@ -721,98 +733,147 @@
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt35495073.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0285335.jpg"
   },
   {
-   "awards": "Nominated for 7 BAFTA Awards. 12 wins & 22 nominations total",
+   "name": "Aoashi",
    "cast": [
-    "Jeremy Clarkson",
-    "Richard Hammond",
-    "James May"
+    "Kôki Ôsuzu",
+    "Clifford Chapin",
+    "Ricco Fajardo"
    ],
-   "country": "United Kingdom",
-   "description": "Uma série dinâmica, divertida e maluca, cheia de ação e acrobacias automobilísticas, que colocam à prova qualquer tipo de carro para tirar uma conclusão e avaliar se os veículos em questão são verdadeiramente mundanos ou extraordinários.",
-   "director": null,
-   "dvdRelease": null,
+   "country": "Japan",
+   "description": "Aoi Ashito é um jovem jogador de futebol aspirante de uma cidade remota no Japão. As suas esperanças de entrar numa escola secundária com um bom clube de futebol são desfeitas quando provoca um incidente durante um jogo crítico para a sua equipa, o que resulta na sua derrota e eliminação do torneio. No entanto, ele chama a atenção de alguém importante que estava a visitar de Tóquio. Como irão as coisas desenrolar-se para Ashito?",
    "genre": [
-    "Adventure",
+    "Animation",
+    "Comedy",
+    "Drama"
+   ],
+   "imdbRating": "8.1",
+   "released": "2022-04-09T00:00:00.000Z",
+   "year": "2022",
+   "status": "Continuing",
+   "director": [],
+   "writer": [
+    "Yugo Kobayashi"
+   ],
+   "background": "https://images.metahub.space/background/medium/tt15792808/img",
+   "logo": "https://images.metahub.space/logo/medium/tt15792808/img",
+   "runtime": "25 min",
+   "awards": "3 wins & 2 nominations total",
+   "id": "tt15792808",
+   "genres": [
+    "Animação"
+   ],
+   "releaseInfo": "2022",
+   "links": [
+    {
+     "name": "8.1",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt15792808"
+    },
+    {
+     "name": "Aoashi",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/aoashi-15792808"
+    },
+    {
+     "name": "Animation",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Animation"
+    },
+    {
+     "name": "Comedy",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Comedy"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
+    },
+    {
+     "name": "Kôki Ôsuzu",
+     "category": "Cast",
+     "url": "stremio:///search?search=K%C3%B4ki%20%C3%94suzu"
+    },
+    {
+     "name": "Clifford Chapin",
+     "category": "Cast",
+     "url": "stremio:///search?search=Clifford%20Chapin"
+    },
+    {
+     "name": "Ricco Fajardo",
+     "category": "Cast",
+     "url": "stremio:///search?search=Ricco%20Fajardo"
+    },
+    {
+     "name": "Yugo Kobayashi",
+     "category": "Writers",
+     "url": "stremio:///search?search=Yugo%20Kobayashi"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt15792808.jpg"
+  },
+  {
+   "name": "Stick",
+   "cast": [
+    "Owen Wilson",
+    "Lilli Kay",
+    "Mariana Treviño"
+   ],
+   "country": "United States",
+   "description": "Pryce Cahill ia ser um dos melhores do golfe, mas um ataque a meio de um jogo estragou a sua carreira. Agora, numa fase complicada, vai guiar Santi, um jovem fenómeno com muito potencial, e talvez encontrar a salvação.",
+   "genre": [
     "Comedy",
     "Sport"
    ],
-   "imdbRating": "8.7",
-   "name": "Top Gear",
-   "released": "2002-10-20T00:00:00.000Z",
-   "runtime": "60 min",
-   "status": "Ended",
-   "writer": null,
-   "year": "2002–2022",
-   "background": "https://images.metahub.space/background/medium/tt1628033/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1628033/img",
+   "imdbRating": "7.3",
+   "released": "2025-06-04T00:00:00.000Z",
+   "writer": [
+    "Jason Keller"
+   ],
+   "year": "2025–",
    "trailers": [
     {
-     "source": "RbSwU2hn6wk",
-     "type": "Trailer"
-    },
-    {
-     "source": "azB_OQh0v1o",
-     "type": "Trailer"
-    },
-    {
-     "source": "BF-ZjLJiy5s",
-     "type": "Trailer"
-    },
-    {
-     "source": "q2IcQI3vjbY",
-     "type": "Trailer"
-    },
-    {
-     "source": "6xCB4idIaVM",
+     "source": "72oB_zVF_6o",
      "type": "Trailer"
     }
    ],
-   "id": "tt1628033",
+   "director": [],
+   "runtime": "33 min",
+   "status": "Continuing",
+   "background": "https://images.metahub.space/background/medium/tt31710249/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31710249/img",
+   "awards": "3 nominations total",
+   "id": "tt31710249",
    "genres": [
-    "Reality",
-    "Talk"
+    "Comédia",
+    "Drama"
    ],
-   "releaseInfo": "2002",
+   "releaseInfo": "2025",
    "trailerStreams": [
     {
-     "title": "Top Gear",
-     "ytId": "RbSwU2hn6wk"
-    },
-    {
-     "title": "Top Gear",
-     "ytId": "azB_OQh0v1o"
-    },
-    {
-     "title": "Top Gear",
-     "ytId": "BF-ZjLJiy5s"
-    },
-    {
-     "title": "Top Gear",
-     "ytId": "q2IcQI3vjbY"
-    },
-    {
-     "title": "Top Gear",
-     "ytId": "6xCB4idIaVM"
+     "title": "Stick",
+     "ytId": "72oB_zVF_6o"
     }
    ],
    "links": [
     {
-     "name": "8.7",
+     "name": "7.2",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt1628033"
+     "url": "https://imdb.com/title/tt31710249"
     },
     {
-     "name": "Top Gear",
+     "name": "Stick",
      "category": "share",
-     "url": "https://www.strem.io/s/series/top-gear-1628033"
-    },
-    {
-     "name": "Adventure",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Adventure"
+     "url": "https://www.strem.io/s/series/stick-31710249"
     },
     {
      "name": "Comedy",
@@ -825,118 +886,24 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Sport"
     },
     {
-     "name": "Jeremy Clarkson",
+     "name": "Owen Wilson",
      "category": "Cast",
-     "url": "stremio:///search?search=Jeremy%20Clarkson"
+     "url": "stremio:///search?search=Owen%20Wilson"
     },
     {
-     "name": "Richard Hammond",
+     "name": "Lilli Kay",
      "category": "Cast",
-     "url": "stremio:///search?search=Richard%20Hammond"
+     "url": "stremio:///search?search=Lilli%20Kay"
     },
     {
-     "name": "James May",
+     "name": "Mariana Treviño",
      "category": "Cast",
-     "url": "stremio:///search?search=James%20May"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt1628033.jpg"
-  },
-  {
-   "awards": "4 wins & 27 nominations total",
-   "cast": [
-    "Chad Michael Murray",
-    "James Lafferty",
-    "Hilarie Burton Morgan"
-   ],
-   "country": "United States",
-   "description": "Para além do basquetebol, Nathan e Lucas têm pouco em comum, mas os dois jovens tem o mesmo pai. Nathan é a estrela da equipa de basquetebol do liceu e Lucas é um jogador lendário no recreio.",
-   "director": null,
-   "dvdRelease": "2010-06-29T00:00:00.000Z",
-   "genre": [
-    "Drama",
-    "Romance",
-    "Sport"
-   ],
-   "imdbRating": "7.8",
-   "name": "One Tree Hill",
-   "released": "2003-09-23T00:00:00.000Z",
-   "runtime": "60 min",
-   "status": "Ended",
-   "writer": [
-    "Mark Schwahn"
-   ],
-   "year": "2003–2012",
-   "logo": "https://images.metahub.space/logo/medium/tt0368530/img",
-   "background": "https://images.metahub.space/background/medium/tt0368530/img",
-   "trailers": [
-    {
-     "source": "GIFbz7uTOKI",
-     "type": "Trailer"
-    }
-   ],
-   "id": "tt0368530",
-   "genres": [
-    "Drama"
-   ],
-   "releaseInfo": "2003",
-   "trailerStreams": [
-    {
-     "title": "One Tree Hill",
-     "ytId": "GIFbz7uTOKI"
-    }
-   ],
-   "links": [
-    {
-     "name": "7.8",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt0368530"
+     "url": "stremio:///search?search=Mariana%20Trevi%C3%B1o"
     },
     {
-     "name": "One Tree Hill",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/one-tree-hill-0368530"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
-    },
-    {
-     "name": "Romance",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Romance"
-    },
-    {
-     "name": "Sport",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Sport"
-    },
-    {
-     "name": "Chad Michael Murray",
-     "category": "Cast",
-     "url": "stremio:///search?search=Chad%20Michael%20Murray"
-    },
-    {
-     "name": "James Lafferty",
-     "category": "Cast",
-     "url": "stremio:///search?search=James%20Lafferty"
-    },
-    {
-     "name": "Hilarie Burton Morgan",
-     "category": "Cast",
-     "url": "stremio:///search?search=Hilarie%20Burton%20Morgan"
-    },
-    {
-     "name": "Mark Schwahn",
+     "name": "Jason Keller",
      "category": "Writers",
-     "url": "stremio:///search?search=Mark%20Schwahn"
+     "url": "stremio:///search?search=Jason%20Keller"
     }
    ],
    "behaviorHints": {
@@ -945,7 +912,7 @@
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0368530.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31710249.jpg"
   }
  ]
 }
