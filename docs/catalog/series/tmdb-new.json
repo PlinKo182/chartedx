@@ -116,7 +116,8 @@
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37433759.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37433759.jpg",
+   "imdbRating": "5.2"
   },
   {
    "id": "tt43613803",
@@ -280,12 +281,28 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt36843594.jpg"
   },
   {
+   "cast": [
+    "Park Min-young",
+    "Yook Sung-jae",
+    "Go Soo",
+    "Joo Hyun-young",
+    "Kim Mi-kyung",
+    "Nam Yoon-ho",
+    "Chun Woo-jin",
+    "Choi Ji-su"
+   ],
    "id": "tt41743360",
    "type": "series",
    "name": "Nine to Six",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt41743360.jpg",
-   "imdbRating": "8.1"
+   "description": "Acusada de incendiar um carro, Kang Yi-ji, gerente da Chronic Motors, pode perder seu cargo. Será possível encontrar amor e felicidade no trabalho?",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "Comédia"
+   ],
+   "imdbRating": "7.8"
   },
   {
    "id": "tt38336631",
@@ -464,6 +481,164 @@
    "imdbRating": "6.3"
   },
   {
+   "id": "tt50986405",
+   "logo": "https://live.metahub.space/logo/medium/tt50986405/img",
+   "background": "https://live.metahub.space/background/medium/tt50986405/img",
+   "name": "World War II: Behind Enemy Lines",
+   "description": "Follows the 101st Airborne's daring missions inside Nazi-occupied Europe, from D-Day to VE-Day, using colorized and previously unseen archival footage.",
+   "genres": [
+    "Documentário",
+    "War & Politics"
+   ],
+   "releaseInfo": "2026",
+   "status": "Continuing",
+   "trailers": [
+    {
+     "source": "7eqt8zY3D0Y",
+     "type": "Trailer"
+    }
+   ],
+   "cast": [
+    "Josh Brolin"
+   ],
+   "credits_cast": [
+    {
+     "character": "Narrator (voice)",
+     "name": "Josh Brolin",
+     "profile_path": "/7QpneI3HoZCCDVPyWx3p3t7yeo7.jpg",
+     "id": 16851
+    }
+   ],
+   "credits_crew": [
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Caroline Marsden",
+     "profile_path": null,
+     "id": 3104353
+    }
+   ],
+   "director": [],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50986405.jpg"
+  },
+  {
+   "id": "tt38811120",
+   "type": "series",
+   "name": "The Good Boss",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38811120.jpg"
+  },
+  {
+   "id": "tt36475261",
+   "logo": "https://live.metahub.space/logo/medium/tt36475261/img",
+   "background": "https://live.metahub.space/background/medium/tt36475261/img",
+   "name": "Pride and Prejudice",
+   "description": "Elizabeth Bennet is an unmarried woman and the second of five daughters of Mr and Mrs Bennet from Hertfordshire, near London. The Bennet home can only be inherited by males in the family, so the pressure is on for the daughters to marry well or risk losing everything. While out in society, Elizabeth interacts with single men like Mr Darcy, an outwardly, misunderstood curmudgeon.",
+   "genres": [
+    "Drama"
+   ],
+   "releaseInfo": "2026",
+   "status": "Upcoming",
+   "trailers": [
+    {
+     "source": "KuRYRhP6kag",
+     "type": "Trailer"
+    }
+   ],
+   "cast": [
+    "Emma Corrin",
+    "Jack Lowden",
+    "Olivia Colman"
+   ],
+   "credits_cast": [
+    {
+     "character": "Elizabeth Bennet",
+     "name": "Emma Corrin",
+     "profile_path": "/miSbXJBlq6S3dVvOr7OoNL4axW6.jpg",
+     "id": 2324569
+    },
+    {
+     "character": "Mr Darcy",
+     "name": "Jack Lowden",
+     "profile_path": "/mQeiB35UBxjcO1D0pc8ZHKJW5dP.jpg",
+     "id": 1334638
+    },
+    {
+     "character": "Mrs Bennet",
+     "name": "Olivia Colman",
+     "profile_path": "/lawJUdbLb1YW0niaYjiVGR9IBG8.jpg",
+     "id": 39187
+    },
+    {
+     "character": "Mr Bennet",
+     "name": "Rufus Sewell",
+     "profile_path": "/yc2EWyg45GO03YqDttaEhjvegiE.jpg",
+     "id": 17328
+    },
+    {
+     "character": "Lady Catherine de Bourg",
+     "name": "Fiona Shaw",
+     "profile_path": "/8X7fZybxtwh2nTvYk6kjRYo9RIY.jpg",
+     "id": 10981
+    },
+    {
+     "character": "Mr Wickham",
+     "name": "Louis Partridge",
+     "profile_path": "/Q6X8fZQchv1gWjI9pWU58yZ0wb.jpg",
+     "id": 1558986
+    },
+    {
+     "character": "Charlotte Lucas",
+     "name": "Jasmine Blackborow",
+     "profile_path": "/4jbrrgJ2Em1fFe72alhavnDERja.jpg",
+     "id": 2375414
+    },
+    {
+     "character": "Mr Bingley",
+     "name": "Daryl McCormack",
+     "profile_path": "/uxBEREn7HCDzhSNJaFw8MPdvXxo.jpg",
+     "id": 1829245
+    },
+    {
+     "character": "Mr Collins",
+     "name": "Jamie Demetriou",
+     "profile_path": "/txvWmokZ7KytXO1Ke1GEWoAQ9to.jpg",
+     "id": 1470911
+    },
+    {
+     "character": "Mrs Long",
+     "name": "Ella Smith",
+     "profile_path": "/8RoDJCbeIQqiju6wmhWFL3qzmWm.jpg",
+     "id": 118036
+    }
+   ],
+   "credits_crew": [
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Lisa Osborne",
+     "profile_path": null,
+     "id": 1244502
+    }
+   ],
+   "director": [],
+   "language": "English",
+   "country": "United Kingdom",
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt36475261.jpg"
+  },
+  {
    "id": "tt50164002",
    "logo": "https://live.metahub.space/logo/medium/tt50164002/img",
    "background": "https://live.metahub.space/background/medium/tt50164002/img",
@@ -565,7 +740,7 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50164002.jpg",
-   "imdbRating": "8.3"
+   "imdbRating": "8.4"
   },
   {
    "id": "tt41492493",
@@ -628,146 +803,6 @@
    "imdbRating": "6.6"
   },
   {
-   "id": "tt41559886",
-   "logo": "https://live.metahub.space/logo/medium/tt41559886/img",
-   "background": "https://live.metahub.space/background/medium/tt41559886/img",
-   "name": "Gordon",
-   "description": "Nesta série baseada no livro de Marcelo Larraquy, o ladrão Aníbal Gordon se transforma em assassino durante a violenta década de 1970 na Argentina.",
-   "genres": [
-    "Drama",
-    "Crime"
-   ],
-   "releaseInfo": "2026",
-   "status": "Continuing",
-   "trailers": [],
-   "cast": [
-    "Rodrigo de la Serna",
-    "Matías Recalt",
-    "Camila Peralta"
-   ],
-   "credits_cast": [
-    {
-     "character": "Anibal Gordon",
-     "name": "Rodrigo de la Serna",
-     "profile_path": "/yUngw2JLFYewHJq1oqx5JnNVpnW.jpg",
-     "id": 18478
-    },
-    {
-     "character": "",
-     "name": "Matías Recalt",
-     "profile_path": "/nM76X11MNK8G3CzeCieTDFOxw5r.jpg",
-     "id": 2446476
-    },
-    {
-     "character": "Julieta Melo",
-     "name": "Camila Peralta",
-     "profile_path": "/tmCYBZ8rCdLsK8hgjB1EBh83Cz8.jpg",
-     "id": 1728864
-    },
-    {
-     "character": "",
-     "name": "Fiorella Bottaioli",
-     "profile_path": "/xLFjRuvHZ3OFzRqStsYJGCWgALj.jpg",
-     "id": 3263520
-    },
-    {
-     "character": "",
-     "name": "Agustín Pardella",
-     "profile_path": "/ca5F6oZBc5lkBGg8h4PxbnWdheI.jpg",
-     "id": 1769529
-    },
-    {
-     "character": "",
-     "name": "Fernando Contigiani García",
-     "profile_path": "/ayxKY2CnDcwVGkV9mWkHZYTTiuS.jpg",
-     "id": 1803969
-    },
-    {
-     "character": "",
-     "name": "Agustina Muñoz",
-     "profile_path": "/hFQm8n0DOKwvzxdqivUrvfoj8oq.jpg",
-     "id": 1107941
-    },
-    {
-     "character": "Giovenco",
-     "name": "Matías Mayer",
-     "profile_path": "/3X0x2MrSI2FBDGyWjPLdOgg41Jd.jpg",
-     "id": 2483053
-    }
-   ],
-   "credits_crew": [
-    {
-     "department": "Directing",
-     "job": "Director",
-     "name": "Pablo Trapero",
-     "profile_path": "/h8qZtRXhyheacl37J3MYx7aN05G.jpg",
-     "id": 56210
-    },
-    {
-     "department": "Directing",
-     "job": "Director",
-     "name": "Pablo Fendrik",
-     "profile_path": "/dAOQSYjJSXcS5SvnBuTTsFTi7ZH.jpg",
-     "id": 50922
-    }
-   ],
-   "director": [
-    "Pablo Trapero",
-    "Pablo Fendrik"
-   ],
-   "language": "Spanish",
-   "country": "Argentina",
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt41559886.jpg",
-   "imdbRating": "7.3"
-  },
-  {
-   "id": "tt33004920",
-   "logo": "https://live.metahub.space/logo/medium/tt33004920/img",
-   "background": "https://live.metahub.space/background/medium/tt33004920/img",
-   "name": "The Trials of Karen Read",
-   "description": "An accident, a deadly fight or an elaborate cover-up? This true-crime series digs into the murder trials of Karen Read that sparked viral conspiracies.",
-   "genres": [
-    "Crime",
-    "Documentário",
-    "Drama"
-   ],
-   "releaseInfo": "2026",
-   "status": "Upcoming",
-   "trailers": [
-    {
-     "source": "cya18nTNMzI",
-     "type": "Trailer"
-    }
-   ],
-   "cast": [
-    "Karen Read"
-   ],
-   "credits_cast": [
-    {
-     "character": "Self",
-     "name": "Karen Read",
-     "profile_path": null,
-     "id": 6590859
-    }
-   ],
-   "credits_crew": [],
-   "director": [],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt33004920.jpg",
-   "imdbRating": "6.3"
-  },
-  {
    "id": "tt48343927",
    "logo": "https://live.metahub.space/logo/medium/tt48343927/img",
    "background": "https://live.metahub.space/background/medium/tt48343927/img",
@@ -821,106 +856,6 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt48343927.jpg",
-   "imdbRating": "5.9"
-  },
-  {
-   "id": "tt39161219",
-   "logo": "https://live.metahub.space/logo/medium/tt39161219/img",
-   "background": "https://live.metahub.space/background/medium/tt39161219/img",
-   "name": "Valentina and the 12 Signs",
-   "description": "Valentina é uma jovem que, após ser traída pelo namorado e culpar a astrologia pelo fim do relacionamento, decide se vingar de forma inusitada: ela embarca na missão de ficar com um garoto de cada signo do zodíaco. Seu plano é documentar todos os encontros e experiências em um videocast, até que a situação se complica quando ela se apaixona por um rapaz \"sem signo\".",
-   "genres": [
-    "Comédia"
-   ],
-   "releaseInfo": "2026",
-   "status": "Upcoming",
-   "trailers": [],
-   "cast": [
-    "Giovanna Grigio",
-    "Jéssica Marques",
-    "Larissa Bocchino"
-   ],
-   "credits_cast": [
-    {
-     "character": "Isadora Mônaco/Valentina",
-     "name": "Giovanna Grigio",
-     "profile_path": "/nTwOarEh2m4HaF4TNdzKjA2no4Z.jpg",
-     "id": 1717350
-    },
-    {
-     "character": "Bruna",
-     "name": "Jéssica Marques",
-     "profile_path": "/NpuuJkijE2z3TU0Nee0HBzX2sh.jpg",
-     "id": 4652790
-    },
-    {
-     "character": "Duda",
-     "name": "Larissa Bocchino",
-     "profile_path": "/x7NE0146PAkU8dEJa1FNAt1HWCW.jpg",
-     "id": 3051191
-    },
-    {
-     "character": "",
-     "name": "Lucas Leto",
-     "profile_path": "/uey4o7JAfurz2ZmDCiZsXV65jT6.jpg",
-     "id": 3269516
-    },
-    {
-     "character": "Gabriel",
-     "name": "Pedro Ottoni",
-     "profile_path": "/r2AKXVIdXfX2xG6HuR2kn3siHbQ.jpg",
-     "id": 2136548
-    },
-    {
-     "character": "Andrei",
-     "name": "José Condessa",
-     "profile_path": "/lgk2AcJPb9Jy2sCXauguX8EqxPf.jpg",
-     "id": 1866671
-    },
-    {
-     "character": "",
-     "name": "Suzana Pires",
-     "profile_path": "/ymOgQW5pvFeZrO1d1BeqpezcqIy.jpg",
-     "id": 583650
-    },
-    {
-     "character": "",
-     "name": "Ana Hikari",
-     "profile_path": "/qEII0xgC0CZoxdvAb5iinEjnvMA.jpg",
-     "id": 2216875
-    },
-    {
-     "character": "",
-     "name": "Manu Morelli",
-     "profile_path": "/1KTnIoPxV2cz5W0U9BfOc8Kk7jR.jpg",
-     "id": 3486766
-    },
-    {
-     "character": "",
-     "name": "Gabriel Santana",
-     "profile_path": "/oetRGH3o4IPmmfk3cZ5NC153Ckt.jpg",
-     "id": 2534961
-    }
-   ],
-   "credits_crew": [
-    {
-     "department": "Directing",
-     "job": "Director",
-     "name": "Carolina Durão",
-     "profile_path": null,
-     "id": 1405946
-    }
-   ],
-   "director": [
-    "Carolina Durão"
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39161219.jpg",
    "imdbRating": "5.8"
   },
   {
@@ -962,121 +897,49 @@
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43728785.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43728785.jpg",
+   "imdbRating": "5.8"
   },
   {
-   "id": "tt31844371",
-   "logo": "https://live.metahub.space/logo/medium/tt31844371/img",
-   "background": "https://live.metahub.space/background/medium/tt31844371/img",
-   "name": "Vienna Game",
-   "description": "1814. Napoleão Bonaparte definha em Elba... Reis, príncipes, ministros, damas de companhia, amantes, espiões, aventureiros, inventores, artistas e prostitutas se reúnem em Viena, onde o futuro da Europa está em risco. Ali, todos conspiram, espionam, delatam, chantageiam, traem, festejam, amam, odeiam, mentem, roubam e matam. O grande jogo de sorte, amor e poder começa no Congresso de Viena.",
+   "id": "tt33004920",
+   "logo": "https://live.metahub.space/logo/medium/tt33004920/img",
+   "background": "https://live.metahub.space/background/medium/tt33004920/img",
+   "name": "The Trials of Karen Read",
+   "description": "An accident, a deadly fight or an elaborate cover-up? This true-crime series digs into the murder trials of Karen Read that sparked viral conspiracies.",
    "genres": [
-    "Comédia"
+    "Crime",
+    "Documentário",
+    "Drama"
    ],
    "releaseInfo": "2026",
-   "status": "Continuing",
-   "trailers": [],
+   "status": "Upcoming",
+   "trailers": [
+    {
+     "source": "cya18nTNMzI",
+     "type": "Trailer"
+    }
+   ],
    "cast": [
-    "Fritz Karl",
-    "Marlene Tanczik",
-    "Daniel Donskoy"
+    "Karen Read"
    ],
    "credits_cast": [
     {
-     "character": "",
-     "name": "Fritz Karl",
-     "profile_path": "/jvkg9ugmuCjAM4OOQyEmIeiVWn1.jpg",
-     "id": 18726
-    },
-    {
-     "character": "",
-     "name": "Marlene Tanczik",
-     "profile_path": "/6qVj3ksOEwSa0vSXC7ItzqFdgFn.jpg",
-     "id": 1947799
-    },
-    {
-     "character": "",
-     "name": "Daniel Donskoy",
-     "profile_path": "/a7wtm3P5mUnqSGO0HBQ1viGgAUK.jpg",
-     "id": 1824198
-    },
-    {
-     "character": "",
-     "name": "Alexander Scheer",
-     "profile_path": "/z5t37qxBzEGyRprD8TWFbNbolOP.jpg",
-     "id": 16811
-    },
-    {
-     "character": "",
-     "name": "Vladimir Burlakov",
-     "profile_path": "/zIpN4PwIDQSNgUvR2D3cNXYn0Ae.jpg",
-     "id": 239793
-    },
-    {
-     "character": "",
-     "name": "Erwin Steinhauer",
+     "character": "Self",
+     "name": "Karen Read",
      "profile_path": null,
-     "id": 48087
-    },
-    {
-     "character": "",
-     "name": "Emma Nova",
-     "profile_path": "/a0jQjeeIxCQT2eHeFepc80cspI7.jpg",
-     "id": 1621105
-    },
-    {
-     "character": "",
-     "name": "Julia Anna Grob",
-     "profile_path": "/qMG5G7Q9qglz338cJabOiCo5rWD.jpg",
-     "id": 3423723
-    },
-    {
-     "character": "",
-     "name": "Trystan Pütter",
-     "profile_path": "/9dQt0NZnD4UGCozxT6C581E9BxU.jpg",
-     "id": 1339195
-    },
-    {
-     "character": "",
-     "name": "Heikko Deutschmann",
-     "profile_path": "/qVdY5ZwW5FE4c031H2bFDviQJzH.jpg",
-     "id": 1186710
+     "id": 6590859
     }
    ],
-   "credits_crew": [
-    {
-     "department": "Directing",
-     "job": "Director",
-     "name": "Hannu Salonen",
-     "profile_path": "/h4WTCNWygLbSB3CybmOKoEjr8P0.jpg",
-     "id": 213051
-    }
-   ],
-   "director": [
-    "Hannu Salonen"
-   ],
+   "credits_crew": [],
+   "director": [],
    "behaviorHints": {
     "defaultVideoId": null,
     "hasScheduledVideos": true
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31844371.jpg",
-   "imdbRating": "4.4"
-  },
-  {
-   "id": "tt52592145",
-   "type": "series",
-   "name": "The Linares Files",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52592145.jpg",
-   "description": "Este documentário dramático revive um dos casos paranormais mais conhecidos da Espanha: os misteriosos acontecimentos registrados no Palácio de Linares, em Madri. No início dos anos 1990, relatos de aparições fantasmagóricas, fenômenos poltergeist e gravações de psicofonias transformaram o edifício em centro das atenções da imprensa e de investigadores interessados em descobrir o que acontecia no local.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Documentário",
-    "Mistério"
-   ],
-   "imdbRating": "4.2"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt33004920.jpg",
+   "imdbRating": "6.3"
   },
   {
    "id": "tt50366235",
@@ -1138,90 +1001,164 @@
    "imdbRating": "3.8"
   },
   {
-   "id": "tt39276740",
-   "logo": "https://live.metahub.space/logo/medium/tt39276740/img",
-   "background": "https://live.metahub.space/background/medium/tt39276740/img",
-   "name": "Bill's Included",
-   "description": "Well-meaning, overly enthusiastic divorcee Bill opens up his home to students for extra cash - creating a mismatched, bumbling houseshare in the process. Starring Rob Brydon.",
+   "id": "tt52592145",
+   "type": "series",
+   "name": "The Linares Files",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52592145.jpg",
+   "description": "Este documentário dramático revive um dos casos paranormais mais conhecidos da Espanha: os misteriosos acontecimentos registrados no Palácio de Linares, em Madri. No início dos anos 1990, relatos de aparições fantasmagóricas, fenômenos poltergeist e gravações de psicofonias transformaram o edifício em centro das atenções da imprensa e de investigadores interessados em descobrir o que acontecia no local.",
+   "releaseInfo": "2026",
    "genres": [
-    "Comédia"
+    "Documentário",
+    "Mistério"
+   ],
+   "imdbRating": "4.6"
+  },
+  {
+   "id": "tt40855481",
+   "logo": "https://live.metahub.space/logo/medium/tt40855481/img",
+   "background": "https://live.metahub.space/background/medium/tt40855481/img",
+   "name": "Amici",
+   "description": "Miguel acabou de perder o pai, o homem que era também o seu melhor amigo. Quando Felipe chega a Cascais para passar o verão, encontra um rapaz fechado no próprio silêncio e recusa-se a deixá-lo desaparecer. O que começa como uma amizade improvável transforma-se num primeiro amor que nenhum dos dois sabe ainda nomear.",
+   "genres": [
+    "Drama"
    ],
    "releaseInfo": "2026",
-   "status": "Continuing",
-   "runtime": "25 min",
-   "trailers": [
-    {
-     "source": "a-W5CtFwoQY",
-     "type": "Trailer"
-    }
-   ],
+   "status": "Ended",
+   "runtime": "148 min",
+   "trailers": [],
    "cast": [
-    "Rob Brydon",
-    "Dylan Brady",
-    "Ada Player"
+    "Gonçalo Braga",
+    "Lucca Picon",
+    "Madalena Aragão"
    ],
    "credits_cast": [
     {
-     "character": "Bill Beam",
-     "name": "Rob Brydon",
-     "profile_path": "/xoKLZVwzaUgTUEvPX4vymXpC1fU.jpg",
-     "id": 47632
+     "character": "Miguel",
+     "name": "Gonçalo Braga",
+     "profile_path": "/e2Mw2j80HG2H4f66SukgwzjXv6d.jpg",
+     "id": 4336674
     },
     {
-     "character": "Christian",
-     "name": "Dylan Brady",
-     "profile_path": "/u1GwlWAbqP97JN8tV9Dhnj0QVwY.jpg",
-     "id": 3141648
+     "character": "Felipe",
+     "name": "Lucca Picon",
+     "profile_path": "/1BXM732PMKv1AcWCJs28UEdxzal.jpg",
+     "id": 3245356
     },
     {
-     "character": "Hettie",
-     "name": "Ada Player",
-     "profile_path": "/6LTvWTNFaKpZuxpaxKom6zlNa85.jpg",
-     "id": 2714945
+     "character": "Mariana",
+     "name": "Madalena Aragão",
+     "profile_path": "/cF1E8xce49QNykfPkHPoD4Rhgow.jpg",
+     "id": 2291424
     },
     {
-     "character": "James",
-     "name": "Harry Baxendale",
-     "profile_path": "/3LvbcNHR4cBZ1s3co4sKog9noU9.jpg",
-     "id": 2478374
+     "character": "Helena",
+     "name": "Fernanda Rodrigues",
+     "profile_path": "/oRNovKmMcCzX0icfEdsqgcsEVL0.jpg",
+     "id": 1245017
     },
     {
-     "character": "Zahra",
-     "name": "Yasmin Al-Khudhairi",
-     "profile_path": "/lUU2q6j2eDB107KYfVjDPzkiXAs.jpg",
-     "id": 2786883
+     "character": "Celina",
+     "name": "Luísa Cruz",
+     "profile_path": "/d5TbuzFdC4k4Xm234T0CaDinH0a.jpg",
+     "id": 1348991
     },
     {
-     "character": "Siobhan",
-     "name": "Samantha Spiro",
-     "profile_path": "/tZ1Oz5DIc8dugsbGdtPnt0WOAAh.jpg",
-     "id": 122535
-    },
-    {
-     "character": "Martin",
-     "name": "Nigel Lindsay",
-     "profile_path": "/bvkX9ju5Irpw0m1qnW1UuW0F24q.jpg",
-     "id": 6971
-    },
-    {
-     "character": "Drew",
-     "name": "Kevin Eldon",
-     "profile_path": "/1S3ft0f71Hho9QlHUnuyJVHrfKH.jpg",
-     "id": 39185
+     "character": "Júlio",
+     "name": "Tiago Fernandes",
+     "profile_path": "/l258aTmNJOFt6vfB8vrQLF4l6wE.jpg",
+     "id": 3001325
     }
    ],
-   "credits_crew": [],
-   "director": [],
-   "imdbRating": "5.7",
-   "language": "English",
-   "country": "United Kingdom",
+   "credits_crew": [
+    {
+     "department": "Directing",
+     "job": "Director",
+     "name": "Gonçalo Braga",
+     "profile_path": "/e2Mw2j80HG2H4f66SukgwzjXv6d.jpg",
+     "id": 4336674
+    }
+   ],
+   "director": [
+    "Gonçalo Braga"
+   ],
+   "imdbRating": "8.6",
+   "language": "Portuguese",
+   "country": "Portugal",
    "behaviorHints": {
     "defaultVideoId": null,
     "hasScheduledVideos": true
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39276740.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt40855481.jpg"
+  },
+  {
+   "id": "tt50688819",
+   "logo": "https://live.metahub.space/logo/medium/tt50688819/img",
+   "background": "https://live.metahub.space/background/medium/tt50688819/img",
+   "name": "Oobah: Scams for a Better Tomorrow",
+   "description": "Oobah Butler sets his sights on the world’s biggest industries and most powerful institutions. To infiltrate the worlds of wine, wellness, royalty, and more, Oobah hatches elaborate and increasingly audacious schemes by gaming online reviews, assuming made-up personas, and launching fake companies with entirely bogus backstories.",
+   "genres": [
+    "Comédia",
+    "Documentário"
+   ],
+   "releaseInfo": "2026",
+   "status": "Upcoming",
+   "trailers": [
+    {
+     "source": "i3fXiJ40WOw",
+     "type": "Trailer"
+    }
+   ],
+   "cast": [
+    "Oobah Butler"
+   ],
+   "credits_cast": [
+    {
+     "character": "Self",
+     "name": "Oobah Butler",
+     "profile_path": "/9UuILq5CjRsKtZ9GO6oInyBofEI.jpg",
+     "id": 3065844
+    }
+   ],
+   "credits_crew": [],
+   "director": [],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50688819.jpg",
+   "imdbRating": "7.8"
+  },
+  {
+   "status": "Ended",
+   "id": "tt39000685",
+   "name": "Caldas. El último barco",
+   "releaseInfo": "2026",
+   "description": "Inspector Leo Caldas and his hotheaded assistant Rafael Estévez search for a doctor's missing daughter in Vigo, Spain. As they unravel her life's secrets, they expose dark undercurrents beneath the region's tranquil surface.",
+   "language": "Spanish, Galician, Portuguese",
+   "country": "Spain",
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "cast": [
+    "Javier Gutiérrez",
+    "Hovik Keuchkerian",
+    "María Pujalte",
+    "Antonio Mourelos",
+    "Alejandra Onieva",
+    "Miryam Gallego"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39000685.jpg",
+   "genres": [
+    "Crime"
+   ]
   }
  ]
 }
