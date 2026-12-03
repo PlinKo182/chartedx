@@ -610,73 +610,6 @@
    "imdbRating": "7.8"
   },
   {
-   "name": "Rob Lowe: The Outsider",
-   "cast": [
-    "Rob Lowe"
-   ],
-   "country": "United States",
-   "director": [
-    "Chris Smith"
-   ],
-   "genre": [
-    "Documentary"
-   ],
-   "imdbRating": "7.0",
-   "released": "2026-11-24T00:00:00.000Z",
-   "year": "2026",
-   "runtime": "91 min",
-   "trailers": [
-    {
-     "source": "WxXQrtp5PDM",
-     "type": "Trailer"
-    }
-   ],
-   "writer": [],
-   "logo": "https://images.metahub.space/logo/medium/tt47597255/img",
-   "background": "https://images.metahub.space/background/medium/tt47597255/img",
-   "id": "tt47597255",
-   "genres": [
-    "Documentário"
-   ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "Rob Lowe: The Outsider",
-     "ytId": "WxXQrtp5PDM"
-    }
-   ],
-   "links": [
-    {
-     "name": "Rob Lowe: The Outsider",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/rob-lowe-the-outsider-47597255"
-    },
-    {
-     "name": "Documentary",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Documentary"
-    },
-    {
-     "name": "Rob Lowe",
-     "category": "Cast",
-     "url": "stremio:///search?search=Rob%20Lowe"
-    },
-    {
-     "name": "Chris Smith",
-     "category": "Directors",
-     "url": "stremio:///search?search=Chris%20Smith"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt47597255",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt47597255.jpg",
-   "description": "Rob Lowe relembra décadas de fama, contratempos e segundas chances neste documentário revelador sobre como se tornou um dos astros de carreira mais longa em Hollywood."
-  },
-  {
    "id": "tt18225078",
    "logo": "https://live.metahub.space/logo/medium/tt18225078/img",
    "background": "https://live.metahub.space/background/medium/tt18225078/img",
@@ -719,6 +652,70 @@
    "type": "movie",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt18225078.jpg"
+  },
+  {
+   "id": "tt39132432",
+   "logo": "https://live.metahub.space/logo/medium/tt39132432/img",
+   "background": "https://live.metahub.space/background/medium/tt39132432/img",
+   "name": "Seized",
+   "description": "Documentário da HBO que examina a controversa operação policial contra o jornal de uma pequena cidade do Kansas, em 2023, sob o olhar de um jovem jornalista de Nova York e de um grupo variado de moradores da cidade.",
+   "genres": [
+    "Documentário"
+   ],
+   "releaseInfo": "2026",
+   "runtime": "94 min",
+   "trailers": [
+    {
+     "source": "jMkq-h5QF0g",
+     "type": "Trailer"
+    }
+   ],
+   "cast": [],
+   "credits_cast": [],
+   "credits_crew": [
+    {
+     "department": "Directing",
+     "job": "Director",
+     "name": "Sharon Liese",
+     "profile_path": null,
+     "id": 1573264
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Sasha Alpert",
+     "profile_path": null,
+     "id": 587824
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Paul Matyasovsky",
+     "profile_path": null,
+     "id": 2621804
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Sharon Liese",
+     "profile_path": null,
+     "id": 1573264
+    }
+   ],
+   "director": [
+    "Sharon Liese"
+   ],
+   "imdbRating": "7.8",
+   "language": "English",
+   "country": "United States",
+   "awards": "1 nomination total",
+   "behaviorHints": {
+    "defaultVideoId": "tt39132432",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39132432.jpg"
   }
  ]
 }
