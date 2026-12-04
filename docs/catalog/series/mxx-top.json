@@ -87,6 +87,24 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt4406178.jpg"
   },
   {
+   "status": "Ended",
+   "id": "tt50289581",
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "name": "Andrew Tate: Toxic Empire",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50289581.jpg",
+   "releaseInfo": "2026",
+   "genres": [
+    "Documentário",
+    "Crime"
+   ],
+   "imdbRating": "5.8"
+  },
+  {
    "name": "Yellowjackets",
    "cast": [
     "Melanie Lynskey",
@@ -548,6 +566,91 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt27535062.jpg"
   },
   {
+   "name": "Harry Potter: Wizards of Baking",
+   "cast": [
+    "James Phelps",
+    "Oliver Phelps",
+    "Carla Hall"
+   ],
+   "country": "United Kingdom",
+   "description": "James e Oliver Phelps são os anfitriões e pasteleiros profissionais criam obras de arte comestíveis fascinantes nos cenários dos filmes Harry Potter.",
+   "genre": [
+    "Game-Show",
+    "Reality-TV"
+   ],
+   "imdbRating": "7.3",
+   "released": "2024-11-14T00:00:00.000Z",
+   "year": "2024–",
+   "trailers": [
+    {
+     "source": "vPnOJpqkXzQ",
+     "type": "Trailer"
+    }
+   ],
+   "runtime": "49 min",
+   "status": "Continuing",
+   "director": [],
+   "writer": [],
+   "background": "https://images.metahub.space/background/medium/tt32374361/img",
+   "logo": "https://images.metahub.space/logo/medium/tt32374361/img",
+   "awards": "1 nomination total",
+   "id": "tt32374361",
+   "genres": [
+    "Reality"
+   ],
+   "releaseInfo": "2024",
+   "trailerStreams": [
+    {
+     "title": "Harry Potter: Wizards of Baking",
+     "ytId": "vPnOJpqkXzQ"
+    }
+   ],
+   "links": [
+    {
+     "name": "7.3",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt32374361"
+    },
+    {
+     "name": "Harry Potter: Wizards of Baking",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/harry-potter-wizards-of-baking-32374361"
+    },
+    {
+     "name": "Game-Show",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Game-Show"
+    },
+    {
+     "name": "Reality-TV",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Reality-TV"
+    },
+    {
+     "name": "James Phelps",
+     "category": "Cast",
+     "url": "stremio:///search?search=James%20Phelps"
+    },
+    {
+     "name": "Oliver Phelps",
+     "category": "Cast",
+     "url": "stremio:///search?search=Oliver%20Phelps"
+    },
+    {
+     "name": "Carla Hall",
+     "category": "Cast",
+     "url": "stremio:///search?search=Carla%20Hall"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt32374361.jpg"
+  },
+  {
    "name": "Georgie & Mandy's First Marriage",
    "cast": [
     "Montana Jordan",
@@ -646,24 +749,6 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31589662.jpg"
   },
   {
-   "status": "Ended",
-   "id": "tt50289581",
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "name": "Andrew Tate: Toxic Empire",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50289581.jpg",
-   "releaseInfo": "2026",
-   "genres": [
-    "Documentário",
-    "Crime"
-   ],
-   "imdbRating": "5.9"
-  },
-  {
    "id": "tt45114341",
    "logo": "https://live.metahub.space/logo/medium/tt45114341/img",
    "background": "https://live.metahub.space/background/medium/tt45114341/img",
@@ -708,24 +793,6 @@
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt45114341.jpg",
    "imdbRating": "5.6"
-  },
-  {
-   "status": "Continuing",
-   "id": "tt52573030",
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "name": "The Art of Deception",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52573030.jpg",
-   "description": "Série documental em três partes sobre os crimes de Joanna Segelström, que comandou um esquema de pirâmide milionário sob a aparência de um império de galerias de arte na Polônia, Suécia, Espanha e Estados Unidos.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Documentário"
-   ],
-   "imdbRating": "6.2"
   }
  ]
 }

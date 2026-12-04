@@ -106,97 +106,96 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt32213169.jpg"
   },
   {
-   "name": "Stick",
-   "cast": [
-    "Owen Wilson",
-    "Lilli Kay",
-    "Mariana Treviño"
+   "id": "tt26598805",
+   "logo": "https://live.metahub.space/logo/medium/tt26598805/img",
+   "background": "https://live.metahub.space/background/medium/tt26598805/img",
+   "name": "Nocturne",
+   "description": "Quando uma vítima do famoso assassino em série, Jurek Walter, aparece viva inesperadamente, o inspetor Jonah Lynn luta contra o tempo para encontrar a pessoa desaparecida que falta, enquanto a sua protegida, Saga Bauer, infiltra-se para obter respostas do próprio assassino.",
+   "genres": [
+    "Crime",
+    "Mistério"
    ],
-   "country": "United States",
-   "description": "Pryce Cahill ia ser um dos melhores do golfe, mas um ataque a meio de um jogo estragou a sua carreira. Agora, numa fase complicada, vai guiar Santi, um jovem fenómeno com muito potencial, e talvez encontrar a salvação.",
-   "genre": [
-    "Comedy",
-    "Sport"
-   ],
-   "imdbRating": "7.3",
-   "released": "2025-06-04T00:00:00.000Z",
-   "writer": [
-    "Jason Keller"
-   ],
-   "year": "2025–",
+   "releaseInfo": "2026",
+   "status": "Upcoming",
    "trailers": [
     {
-     "source": "72oB_zVF_6o",
+     "source": "AaEy1f2Dgys",
      "type": "Trailer"
     }
    ],
+   "cast": [
+    "Liev Schreiber",
+    "Zazie Beetz",
+    "Stephen Graham"
+   ],
+   "credits_cast": [
+    {
+     "character": "Jonah Lynn",
+     "name": "Liev Schreiber",
+     "profile_path": "/26G7QjSb5ZazgWb9XB2X6SwcILQ.jpg",
+     "id": 23626
+    },
+    {
+     "character": "FBI Agent Saga Bauer",
+     "name": "Zazie Beetz",
+     "profile_path": "/ijrT4pvALvxU0gphea4YxDnDh6e.jpg",
+     "id": 1545693
+    },
+    {
+     "character": "Jurek Walter",
+     "name": "Stephen Graham",
+     "profile_path": "/yguEO9zFvuccq87kOJpFLsmUgvs.jpg",
+     "id": 1115
+    },
+    {
+     "character": "Chief Dave Ellison",
+     "name": "Bill Camp",
+     "profile_path": "/wxYyJSltCHwU0MTg838SllOlvNT.jpg",
+     "id": 121718
+    },
+    {
+     "character": "Karl Anders",
+     "name": "Rory Culkin",
+     "profile_path": "/6SkUiLHFlPEEFtKpLc7VrczaqDx.jpg",
+     "id": 28042
+    },
+    {
+     "character": "Ida Frost",
+     "name": "Chrissy Metz",
+     "profile_path": "/d1qBoF1JQdLI8OF99sVeNQqjXZG.jpg",
+     "id": 1655001
+    },
+    {
+     "character": "",
+     "name": "Poorna Jagannathan",
+     "profile_path": "/o2BQX1tAgo47GGvpBy1k4LQLRs6.jpg",
+     "id": 428440
+    },
+    {
+     "character": "Nathan Pollock",
+     "name": "Gary Carr",
+     "profile_path": "/nY9pVfJG70QojfwgCiW5Kja4HjU.jpg",
+     "id": 1255388
+    },
+    {
+     "character": "Michael Frost",
+     "name": "Landon Valentin",
+     "profile_path": null,
+     "id": 3095169
+    }
+   ],
+   "credits_crew": [],
    "director": [],
-   "runtime": "33 min",
-   "status": "Continuing",
-   "background": "https://images.metahub.space/background/medium/tt31710249/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31710249/img",
-   "awards": "3 nominations total",
-   "id": "tt31710249",
-   "genres": [
-    "Comédia",
-    "Drama"
-   ],
-   "releaseInfo": "2025",
-   "trailerStreams": [
-    {
-     "title": "Stick",
-     "ytId": "72oB_zVF_6o"
-    }
-   ],
-   "links": [
-    {
-     "name": "7.2",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt31710249"
-    },
-    {
-     "name": "Stick",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/stick-31710249"
-    },
-    {
-     "name": "Comedy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Comedy"
-    },
-    {
-     "name": "Sport",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Sport"
-    },
-    {
-     "name": "Owen Wilson",
-     "category": "Cast",
-     "url": "stremio:///search?search=Owen%20Wilson"
-    },
-    {
-     "name": "Lilli Kay",
-     "category": "Cast",
-     "url": "stremio:///search?search=Lilli%20Kay"
-    },
-    {
-     "name": "Mariana Treviño",
-     "category": "Cast",
-     "url": "stremio:///search?search=Mariana%20Trevi%C3%B1o"
-    },
-    {
-     "name": "Jason Keller",
-     "category": "Writers",
-     "url": "stremio:///search?search=Jason%20Keller"
-    }
-   ],
+   "language": "English",
+   "country": "United States",
    "behaviorHints": {
     "defaultVideoId": null,
     "hasScheduledVideos": true
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31710249.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt26598805.jpg",
+   "imdbRating": "7.4"
   },
   {
    "name": "Mayday",
@@ -315,96 +314,123 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt28014327.jpg"
   },
   {
-   "id": "tt26598805",
-   "logo": "https://live.metahub.space/logo/medium/tt26598805/img",
-   "background": "https://live.metahub.space/background/medium/tt26598805/img",
-   "name": "Nocturne",
-   "description": "Quando uma vítima do famoso assassino em série, Jurek Walter, aparece viva inesperadamente, o inspetor Jonah Lynn luta contra o tempo para encontrar a pessoa desaparecida que falta, enquanto a sua protegida, Saga Bauer, infiltra-se para obter respostas do próprio assassino.",
-   "genres": [
-    "Crime",
-    "Mistério"
+   "name": "Ted Lasso",
+   "cast": [
+    "Jason Sudeikis",
+    "Hannah Waddingham",
+    "Jeremy Swift"
    ],
-   "releaseInfo": "2026",
-   "status": "Upcoming",
+   "country": "United States, United Kingdom",
+   "description": "Ted Lasso, um treinador de futebol americano, muda-se para a Inglaterra quando é contratado para comandar uma equipa de futebol – apesarde não ter experiência. Com jogadores cínicos e uma cidade duvidosa, ele vai levá-los a ver o Ted Lasso Way?",
+   "genre": [
+    "Comedy",
+    "Drama",
+    "Sport"
+   ],
+   "imdbRating": "8.7",
+   "released": "2020-08-14T00:00:00.000Z",
+   "writer": [
+    "Jason Sudeikis",
+    "Brendan Hunt",
+    "Joe Kelly"
+   ],
+   "year": "2020–",
+   "status": "Continuing",
+   "director": [],
+   "background": "https://images.metahub.space/background/medium/tt10986410/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10986410/img",
+   "runtime": "43 min",
+   "awards": "Won 13 Primetime Emmys. 75 wins & 213 nominations total",
    "trailers": [
     {
-     "source": "AaEy1f2Dgys",
+     "source": "BwPcMIDFVKw",
+     "type": "Trailer"
+    },
+    {
+     "source": "3u7EIiohs6U",
      "type": "Trailer"
     }
    ],
-   "cast": [
-    "Liev Schreiber",
-    "Zazie Beetz",
-    "Stephen Graham"
+   "id": "tt10986410",
+   "genres": [
+    "Drama",
+    "Comédia"
    ],
-   "credits_cast": [
+   "releaseInfo": "2020",
+   "trailerStreams": [
     {
-     "character": "Jonah Lynn",
-     "name": "Liev Schreiber",
-     "profile_path": "/26G7QjSb5ZazgWb9XB2X6SwcILQ.jpg",
-     "id": 23626
+     "title": "Ted Lasso",
+     "ytId": "BwPcMIDFVKw"
     },
     {
-     "character": "FBI Agent Saga Bauer",
-     "name": "Zazie Beetz",
-     "profile_path": "/ijrT4pvALvxU0gphea4YxDnDh6e.jpg",
-     "id": 1545693
-    },
-    {
-     "character": "Jurek Walter",
-     "name": "Stephen Graham",
-     "profile_path": "/yguEO9zFvuccq87kOJpFLsmUgvs.jpg",
-     "id": 1115
-    },
-    {
-     "character": "Chief Dave Ellison",
-     "name": "Bill Camp",
-     "profile_path": "/wxYyJSltCHwU0MTg838SllOlvNT.jpg",
-     "id": 121718
-    },
-    {
-     "character": "Karl Anders",
-     "name": "Rory Culkin",
-     "profile_path": "/6SkUiLHFlPEEFtKpLc7VrczaqDx.jpg",
-     "id": 28042
-    },
-    {
-     "character": "Ida Frost",
-     "name": "Chrissy Metz",
-     "profile_path": "/d1qBoF1JQdLI8OF99sVeNQqjXZG.jpg",
-     "id": 1655001
-    },
-    {
-     "character": "",
-     "name": "Poorna Jagannathan",
-     "profile_path": "/o2BQX1tAgo47GGvpBy1k4LQLRs6.jpg",
-     "id": 428440
-    },
-    {
-     "character": "Nathan Pollock",
-     "name": "Gary Carr",
-     "profile_path": "/nY9pVfJG70QojfwgCiW5Kja4HjU.jpg",
-     "id": 1255388
-    },
-    {
-     "character": "Michael Frost",
-     "name": "Landon Valentin",
-     "profile_path": null,
-     "id": 3095169
+     "title": "Ted Lasso",
+     "ytId": "3u7EIiohs6U"
     }
    ],
-   "credits_crew": [],
-   "director": [],
-   "language": "English",
-   "country": "United States",
+   "links": [
+    {
+     "name": "8.7",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt10986410"
+    },
+    {
+     "name": "Ted Lasso",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/ted-lasso-10986410"
+    },
+    {
+     "name": "Comedy",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Comedy"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
+    },
+    {
+     "name": "Sport",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Sport"
+    },
+    {
+     "name": "Jason Sudeikis",
+     "category": "Cast",
+     "url": "stremio:///search?search=Jason%20Sudeikis"
+    },
+    {
+     "name": "Hannah Waddingham",
+     "category": "Cast",
+     "url": "stremio:///search?search=Hannah%20Waddingham"
+    },
+    {
+     "name": "Jeremy Swift",
+     "category": "Cast",
+     "url": "stremio:///search?search=Jeremy%20Swift"
+    },
+    {
+     "name": "Jason Sudeikis",
+     "category": "Writers",
+     "url": "stremio:///search?search=Jason%20Sudeikis"
+    },
+    {
+     "name": "Brendan Hunt",
+     "category": "Writers",
+     "url": "stremio:///search?search=Brendan%20Hunt"
+    },
+    {
+     "name": "Joe Kelly",
+     "category": "Writers",
+     "url": "stremio:///search?search=Joe%20Kelly"
+    }
+   ],
    "behaviorHints": {
     "defaultVideoId": null,
     "hasScheduledVideos": true
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt26598805.jpg",
-   "imdbRating": "7.4"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt10986410.jpg"
   },
   {
    "name": "F1: The Movie",
@@ -552,85 +578,260 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt16311594.jpg"
   },
   {
-   "id": "tt32375763",
-   "logo": "https://live.metahub.space/logo/medium/tt32375763/img",
-   "background": "https://live.metahub.space/background/medium/tt32375763/img",
-   "name": "12 12 12",
-   "description": "Um assalto leva 12 meses a planear, 12 horas a executar, e, um ladrão que não seja apanhado nos 12 dias seguintes, não é apanhado de todo. Através destas três linhas temporais entusiasmantes, um agente do FBI e um criminoso reincidente enfrentam-se num jogo mortífero do gato e do rato pela Europa.",
-   "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Drama"
+   "name": "Stick",
+   "cast": [
+    "Owen Wilson",
+    "Lilli Kay",
+    "Mariana Treviño"
    ],
-   "releaseInfo": "2026",
-   "status": "Upcoming",
+   "country": "United States",
+   "description": "Pryce Cahill ia ser um dos melhores do golfe, mas um ataque a meio de um jogo estragou a sua carreira. Agora, numa fase complicada, vai guiar Santi, um jovem fenómeno com muito potencial, e talvez encontrar a salvação.",
+   "genre": [
+    "Comedy",
+    "Sport"
+   ],
+   "imdbRating": "7.3",
+   "released": "2025-06-04T00:00:00.000Z",
+   "writer": [
+    "Jason Keller"
+   ],
+   "year": "2025–",
    "trailers": [
     {
-     "source": "pWdt8WMCqnc",
+     "source": "72oB_zVF_6o",
      "type": "Trailer"
     }
    ],
-   "cast": [
-    "Anthony Mackie",
-    "Jamie Dornan",
-    "Jack Kesy"
+   "director": [],
+   "runtime": "33 min",
+   "status": "Continuing",
+   "background": "https://images.metahub.space/background/medium/tt31710249/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31710249/img",
+   "awards": "3 nominations total",
+   "id": "tt31710249",
+   "genres": [
+    "Comédia",
+    "Drama"
    ],
-   "credits_cast": [
+   "releaseInfo": "2025",
+   "trailerStreams": [
     {
-     "character": "Jack Strickland",
-     "name": "Anthony Mackie",
-     "profile_path": "/vecvTm7SimizluJkyIwBxeLbvRm.jpg",
-     "id": 53650
-    },
-    {
-     "character": "Paul Galvin",
-     "name": "Jamie Dornan",
-     "profile_path": "/qmTiAm3LII5moykSriVkJCeysKC.jpg",
-     "id": 1254583
-    },
-    {
-     "character": "Bobby Galvin",
-     "name": "Jack Kesy",
-     "profile_path": "/lQ8nUYK6InbCFk2TWNnXjjvG9IY.jpg",
-     "id": 1292258
-    },
-    {
-     "character": "Severine",
-     "name": "Agathe Rousselle",
-     "profile_path": "/xVeismLfDnAnM6dh2Nwh6s7fzon.jpg",
-     "id": 2418333
-    },
-    {
-     "character": "Lena",
-     "name": "Sallie Harmsen",
-     "profile_path": "/2JNkJ7UUAKwLkaPeOdzi0bQUzK4.jpg",
-     "id": 544096
-    },
-    {
-     "character": "",
-     "name": "Kali Reis",
-     "profile_path": "/ruLDXHnKA4aHEQCcFGDAJ7bLTdt.jpg",
-     "id": 3119545
-    },
-    {
-     "character": "",
-     "name": "José Garcia",
-     "profile_path": "/ml8JHunZl2TCBrcaseqtiEfpykm.jpg",
-     "id": 24895
+     "title": "Stick",
+     "ytId": "72oB_zVF_6o"
     }
    ],
-   "credits_crew": [],
-   "director": [],
-   "language": "English",
-   "country": "United States",
+   "links": [
+    {
+     "name": "7.2",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt31710249"
+    },
+    {
+     "name": "Stick",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/stick-31710249"
+    },
+    {
+     "name": "Comedy",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Comedy"
+    },
+    {
+     "name": "Sport",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Sport"
+    },
+    {
+     "name": "Owen Wilson",
+     "category": "Cast",
+     "url": "stremio:///search?search=Owen%20Wilson"
+    },
+    {
+     "name": "Lilli Kay",
+     "category": "Cast",
+     "url": "stremio:///search?search=Lilli%20Kay"
+    },
+    {
+     "name": "Mariana Treviño",
+     "category": "Cast",
+     "url": "stremio:///search?search=Mariana%20Trevi%C3%B1o"
+    },
+    {
+     "name": "Jason Keller",
+     "category": "Writers",
+     "url": "stremio:///search?search=Jason%20Keller"
+    }
+   ],
    "behaviorHints": {
     "defaultVideoId": null,
     "hasScheduledVideos": true
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt32375763.jpg",
-   "imdbRating": "5.6"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31710249.jpg"
+  },
+  {
+   "name": "Matchbox",
+   "country": "United States",
+   "description": "O reencontro de um grupo de antigos amigos de infância sofre uma reviravolta quando se deparam com uma perigosa conspiração internacional – e têm de salvar o mundo.",
+   "genre": [
+    "Action"
+   ],
+   "imdbRating": "5.6",
+   "released": null,
+   "year": "2026",
+   "runtime": "127 min",
+   "trailers": [
+    {
+     "source": "7xfqITrMDcI",
+     "type": "Trailer"
+    }
+   ],
+   "cast": [
+    "John Cena",
+    "Jessica Biel",
+    "Arturo Castro",
+    "Sam Richardson",
+    "Teyonah Parris",
+    "Danai Gurira",
+    "Golshifteh Farahani",
+    "Corey Stoll"
+   ],
+   "director": [],
+   "writer": [],
+   "logo": "https://images.metahub.space/logo/medium/tt28498219/img",
+   "background": "https://images.metahub.space/background/medium/tt28498219/img",
+   "id": "tt28498219",
+   "genres": [
+    "Ação",
+    "Comédia",
+    "Aventura"
+   ],
+   "releaseInfo": "2026",
+   "trailerStreams": [
+    {
+     "title": "Matchbox",
+     "ytId": "7xfqITrMDcI"
+    }
+   ],
+   "links": [
+    {
+     "name": "Matchbox",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/matchbox-28498219"
+    },
+    {
+     "name": "Action",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt28498219",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt28498219.jpg"
+  },
+  {
+   "name": "Bad Monkey",
+   "cast": [
+    "Vince Vaughn",
+    "Natalie Martinez",
+    "L. Scott Caldwell"
+   ],
+   "description": "Um detetive que se tornou inspetor de restauração no sul da Florida é atraído para um mundo de ganância e corrupção depois de um turista encontrar um braço cortado enquanto pescava. E, sim, há um macaco.",
+   "genre": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "imdbRating": "7.4",
+   "released": "2024-08-14T00:00:00.000Z",
+   "writer": [
+    "Bill Lawrence"
+   ],
+   "year": "2024–",
+   "runtime": "46 min",
+   "status": "Continuing",
+   "trailers": [
+    {
+     "source": "RokJ4M2UjNc",
+     "type": "Trailer"
+    }
+   ],
+   "director": [],
+   "background": "https://images.metahub.space/background/medium/tt15203646/img",
+   "logo": "https://images.metahub.space/logo/medium/tt15203646/img",
+   "country": "United States",
+   "awards": "3 nominations total",
+   "id": "tt15203646",
+   "genres": [
+    "Comédia",
+    "Crime"
+   ],
+   "releaseInfo": "2024",
+   "trailerStreams": [
+    {
+     "title": "Bad Monkey",
+     "ytId": "RokJ4M2UjNc"
+    }
+   ],
+   "links": [
+    {
+     "name": "7.4",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt15203646"
+    },
+    {
+     "name": "Bad Monkey",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/bad-monkey-15203646"
+    },
+    {
+     "name": "Comedy",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Comedy"
+    },
+    {
+     "name": "Crime",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Crime"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
+    },
+    {
+     "name": "Vince Vaughn",
+     "category": "Cast",
+     "url": "stremio:///search?search=Vince%20Vaughn"
+    },
+    {
+     "name": "Natalie Martinez",
+     "category": "Cast",
+     "url": "stremio:///search?search=Natalie%20Martinez"
+    },
+    {
+     "name": "L. Scott Caldwell",
+     "category": "Cast",
+     "url": "stremio:///search?search=L.%20Scott%20Caldwell"
+    },
+    {
+     "name": "Bill Lawrence",
+     "category": "Writers",
+     "url": "stremio:///search?search=Bill%20Lawrence"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt15203646.jpg"
   },
   {
    "awards": "1 win & 23 nominations total",
@@ -733,103 +934,85 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0448134.jpg"
   },
   {
-   "name": "Bad Monkey",
-   "cast": [
-    "Vince Vaughn",
-    "Natalie Martinez",
-    "L. Scott Caldwell"
-   ],
-   "description": "Um detetive que se tornou inspetor de restauração no sul da Florida é atraído para um mundo de ganância e corrupção depois de um turista encontrar um braço cortado enquanto pescava. E, sim, há um macaco.",
-   "genre": [
-    "Comedy",
+   "id": "tt32375763",
+   "logo": "https://live.metahub.space/logo/medium/tt32375763/img",
+   "background": "https://live.metahub.space/background/medium/tt32375763/img",
+   "name": "12 12 12",
+   "description": "Um assalto leva 12 meses a planear, 12 horas a executar, e, um ladrão que não seja apanhado nos 12 dias seguintes, não é apanhado de todo. Através destas três linhas temporais entusiasmantes, um agente do FBI e um criminoso reincidente enfrentam-se num jogo mortífero do gato e do rato pela Europa.",
+   "genres": [
+    "Action & Adventure",
     "Crime",
     "Drama"
    ],
-   "imdbRating": "7.4",
-   "released": "2024-08-14T00:00:00.000Z",
-   "writer": [
-    "Bill Lawrence"
-   ],
-   "year": "2024–",
-   "runtime": "46 min",
-   "status": "Continuing",
+   "releaseInfo": "2026",
+   "status": "Upcoming",
    "trailers": [
     {
-     "source": "RokJ4M2UjNc",
+     "source": "pWdt8WMCqnc",
      "type": "Trailer"
     }
    ],
+   "cast": [
+    "Anthony Mackie",
+    "Jamie Dornan",
+    "Jack Kesy"
+   ],
+   "credits_cast": [
+    {
+     "character": "Jack Strickland",
+     "name": "Anthony Mackie",
+     "profile_path": "/vecvTm7SimizluJkyIwBxeLbvRm.jpg",
+     "id": 53650
+    },
+    {
+     "character": "Paul Galvin",
+     "name": "Jamie Dornan",
+     "profile_path": "/qmTiAm3LII5moykSriVkJCeysKC.jpg",
+     "id": 1254583
+    },
+    {
+     "character": "Bobby Galvin",
+     "name": "Jack Kesy",
+     "profile_path": "/lQ8nUYK6InbCFk2TWNnXjjvG9IY.jpg",
+     "id": 1292258
+    },
+    {
+     "character": "Severine",
+     "name": "Agathe Rousselle",
+     "profile_path": "/xVeismLfDnAnM6dh2Nwh6s7fzon.jpg",
+     "id": 2418333
+    },
+    {
+     "character": "Lena",
+     "name": "Sallie Harmsen",
+     "profile_path": "/2JNkJ7UUAKwLkaPeOdzi0bQUzK4.jpg",
+     "id": 544096
+    },
+    {
+     "character": "",
+     "name": "Kali Reis",
+     "profile_path": "/ruLDXHnKA4aHEQCcFGDAJ7bLTdt.jpg",
+     "id": 3119545
+    },
+    {
+     "character": "",
+     "name": "José Garcia",
+     "profile_path": "/ml8JHunZl2TCBrcaseqtiEfpykm.jpg",
+     "id": 24895
+    }
+   ],
+   "credits_crew": [],
    "director": [],
-   "background": "https://images.metahub.space/background/medium/tt15203646/img",
-   "logo": "https://images.metahub.space/logo/medium/tt15203646/img",
+   "language": "English",
    "country": "United States",
-   "awards": "3 nominations total",
-   "id": "tt15203646",
-   "genres": [
-    "Comédia",
-    "Crime"
-   ],
-   "releaseInfo": "2024",
-   "trailerStreams": [
-    {
-     "title": "Bad Monkey",
-     "ytId": "RokJ4M2UjNc"
-    }
-   ],
-   "links": [
-    {
-     "name": "7.4",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt15203646"
-    },
-    {
-     "name": "Bad Monkey",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/bad-monkey-15203646"
-    },
-    {
-     "name": "Comedy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Comedy"
-    },
-    {
-     "name": "Crime",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Crime"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
-    },
-    {
-     "name": "Vince Vaughn",
-     "category": "Cast",
-     "url": "stremio:///search?search=Vince%20Vaughn"
-    },
-    {
-     "name": "Natalie Martinez",
-     "category": "Cast",
-     "url": "stremio:///search?search=Natalie%20Martinez"
-    },
-    {
-     "name": "L. Scott Caldwell",
-     "category": "Cast",
-     "url": "stremio:///search?search=L.%20Scott%20Caldwell"
-    },
-    {
-     "name": "Bill Lawrence",
-     "category": "Writers",
-     "url": "stremio:///search?search=Bill%20Lawrence"
-    }
-   ],
    "behaviorHints": {
     "defaultVideoId": null,
     "hasScheduledVideos": true
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt15203646.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt32375763.jpg",
+   "imdbRating": "5.6"
   },
   {
    "id": "tt6262770",
@@ -965,74 +1148,59 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt6262770.jpg"
   },
   {
-   "name": "Ted Lasso",
+   "name": "Slow Horses",
    "cast": [
-    "Jason Sudeikis",
-    "Hannah Waddingham",
-    "Jeremy Swift"
+    "Gary Oldman",
+    "Jack Lowden",
+    "Kristin Scott Thomas"
    ],
-   "country": "United States, United Kingdom",
-   "description": "Ted Lasso, um treinador de futebol americano, muda-se para a Inglaterra quando é contratado para comandar uma equipa de futebol – apesarde não ter experiência. Com jogadores cínicos e uma cidade duvidosa, ele vai levá-los a ver o Ted Lasso Way?",
+   "country": "United Kingdom, United States",
+   "description": "Este drama de espiões perspicaz e inteligente segue uma equipa disfuncional de agentes do MI5 e o seu patrão detestável, o famoso Jackson Lamb, enquanto navegam pelos truques e enganos do mundo da espionagem para defender a Inglaterra de forças sinistras.",
    "genre": [
-    "Comedy",
     "Drama",
-    "Sport"
+    "Thriller"
    ],
-   "imdbRating": "8.7",
-   "released": "2020-08-14T00:00:00.000Z",
-   "writer": [
-    "Jason Sudeikis",
-    "Brendan Hunt",
-    "Joe Kelly"
-   ],
-   "year": "2020–",
+   "imdbRating": "8.4",
+   "released": "2022-04-01T00:00:00.000Z",
+   "year": "2022–",
    "status": "Continuing",
    "director": [],
-   "background": "https://images.metahub.space/background/medium/tt10986410/img",
-   "logo": "https://images.metahub.space/logo/medium/tt10986410/img",
-   "runtime": "43 min",
-   "awards": "Won 13 Primetime Emmys. 75 wins & 213 nominations total",
+   "writer": [
+    "Mick Herron"
+   ],
+   "background": "https://images.metahub.space/background/medium/tt5875444/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5875444/img",
+   "awards": "Won 3 Primetime Emmys. 20 wins & 125 nominations total",
+   "runtime": "46 min",
    "trailers": [
     {
-     "source": "BwPcMIDFVKw",
-     "type": "Trailer"
-    },
-    {
-     "source": "3u7EIiohs6U",
+     "source": "O9ZJChzPn0U",
      "type": "Trailer"
     }
    ],
-   "id": "tt10986410",
+   "id": "tt5875444",
    "genres": [
+    "Crime",
     "Drama",
-    "Comédia"
+    "Mistério"
    ],
-   "releaseInfo": "2020",
+   "releaseInfo": "2022",
    "trailerStreams": [
     {
-     "title": "Ted Lasso",
-     "ytId": "BwPcMIDFVKw"
-    },
-    {
-     "title": "Ted Lasso",
-     "ytId": "3u7EIiohs6U"
+     "title": "Slow Horses",
+     "ytId": "O9ZJChzPn0U"
     }
    ],
    "links": [
     {
-     "name": "8.7",
+     "name": "8.4",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt10986410"
+     "url": "https://imdb.com/title/tt5875444"
     },
     {
-     "name": "Ted Lasso",
+     "name": "Slow Horses",
      "category": "share",
-     "url": "https://www.strem.io/s/series/ted-lasso-10986410"
-    },
-    {
-     "name": "Comedy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Comedy"
+     "url": "https://www.strem.io/s/series/slow-horses-5875444"
     },
     {
      "name": "Drama",
@@ -1040,39 +1208,29 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
     },
     {
-     "name": "Sport",
+     "name": "Thriller",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Sport"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Thriller"
     },
     {
-     "name": "Jason Sudeikis",
+     "name": "Gary Oldman",
      "category": "Cast",
-     "url": "stremio:///search?search=Jason%20Sudeikis"
+     "url": "stremio:///search?search=Gary%20Oldman"
     },
     {
-     "name": "Hannah Waddingham",
+     "name": "Jack Lowden",
      "category": "Cast",
-     "url": "stremio:///search?search=Hannah%20Waddingham"
+     "url": "stremio:///search?search=Jack%20Lowden"
     },
     {
-     "name": "Jeremy Swift",
+     "name": "Kristin Scott Thomas",
      "category": "Cast",
-     "url": "stremio:///search?search=Jeremy%20Swift"
+     "url": "stremio:///search?search=Kristin%20Scott%20Thomas"
     },
     {
-     "name": "Jason Sudeikis",
+     "name": "Mick Herron",
      "category": "Writers",
-     "url": "stremio:///search?search=Jason%20Sudeikis"
-    },
-    {
-     "name": "Brendan Hunt",
-     "category": "Writers",
-     "url": "stremio:///search?search=Brendan%20Hunt"
-    },
-    {
-     "name": "Joe Kelly",
-     "category": "Writers",
-     "url": "stremio:///search?search=Joe%20Kelly"
+     "url": "stremio:///search?search=Mick%20Herron"
     }
    ],
    "behaviorHints": {
@@ -1081,7 +1239,163 @@
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt10986410.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt5875444.jpg"
+  },
+  {
+   "name": "Snoopy Presents: 12 Days of Snoopy",
+   "country": "United States",
+   "description": "Desejoso de sair da lista dos malcomportados do Pai Natal, Snoopy faz de tudo para ser o melhor beagle da cidade.",
+   "genre": [
+    "Animation"
+   ],
+   "imdbRating": "7.2",
+   "released": "2026-11-13T00:00:00.000Z",
+   "year": "2026",
+   "runtime": "33 min",
+   "trailers": [
+    {
+     "source": "xUQh-Yj__bA",
+     "type": "Trailer"
+    }
+   ],
+   "cast": [
+    "Terry McGurrin",
+    "Rob Tinkler"
+   ],
+   "director": [],
+   "writer": [],
+   "logo": "https://images.metahub.space/logo/medium/tt47791876/img",
+   "background": "https://images.metahub.space/background/medium/tt47791876/img",
+   "id": "tt47791876",
+   "genres": [
+    "Animação",
+    "Família"
+   ],
+   "releaseInfo": "2026",
+   "trailerStreams": [
+    {
+     "title": "Snoopy Presents: 12 Days of Snoopy",
+     "ytId": "xUQh-Yj__bA"
+    }
+   ],
+   "links": [
+    {
+     "name": "Snoopy Presents: 12 Days of Snoopy",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/snoopy-presents-12-days-of-snoopy-47791876"
+    },
+    {
+     "name": "Animation",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Animation"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt47791876",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt47791876.jpg"
+  },
+  {
+   "name": "Silo",
+   "cast": [
+    "Rebecca Ferguson",
+    "Common",
+    "Chinaza Uche"
+   ],
+   "description": "Num mundo futuro tóxico e em ruínas, milhares de pessoas vivem num gigantesco silo subterrâneo. Após a quebra de uma regra fundamental pelo xerife e a misteriosa morte de alguns residentes, a engenheira Juliette Nichols começa a desvendar segredos chocantes e a verdade sobre o silo.",
+   "genre": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi"
+   ],
+   "imdbRating": "8.1",
+   "released": "2023-05-05T00:00:00.000Z",
+   "year": "2023–",
+   "runtime": "51 min",
+   "status": "Continuing",
+   "director": [],
+   "writer": [
+    "Graham Yost"
+   ],
+   "background": "https://images.metahub.space/background/medium/tt14688458/img",
+   "logo": "https://images.metahub.space/logo/medium/tt14688458/img",
+   "trailers": [
+    {
+     "source": "8ZYhuvIv1pA",
+     "type": "Trailer"
+    }
+   ],
+   "country": "United States",
+   "awards": "Nominated for 2 Primetime Emmys. 4 wins & 30 nominations total",
+   "id": "tt14688458",
+   "genres": [
+    "Sci-Fi & Fantasy",
+    "Drama"
+   ],
+   "releaseInfo": "2023",
+   "trailerStreams": [
+    {
+     "title": "Silo",
+     "ytId": "8ZYhuvIv1pA"
+    }
+   ],
+   "links": [
+    {
+     "name": "8.1",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt14688458"
+    },
+    {
+     "name": "Silo",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/silo-14688458"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
+    },
+    {
+     "name": "Mystery",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Mystery"
+    },
+    {
+     "name": "Sci-Fi",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Sci-Fi"
+    },
+    {
+     "name": "Rebecca Ferguson",
+     "category": "Cast",
+     "url": "stremio:///search?search=Rebecca%20Ferguson"
+    },
+    {
+     "name": "Common",
+     "category": "Cast",
+     "url": "stremio:///search?search=Common"
+    },
+    {
+     "name": "Chinaza Uche",
+     "category": "Cast",
+     "url": "stremio:///search?search=Chinaza%20Uche"
+    },
+    {
+     "name": "Graham Yost",
+     "category": "Writers",
+     "url": "stremio:///search?search=Graham%20Yost"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt14688458.jpg"
   },
   {
    "name": "Wolfs",
@@ -1205,320 +1519,6 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt14257582.jpg"
   },
   {
-   "name": "Slow Horses",
-   "cast": [
-    "Gary Oldman",
-    "Jack Lowden",
-    "Kristin Scott Thomas"
-   ],
-   "country": "United Kingdom, United States",
-   "description": "Este drama de espiões perspicaz e inteligente segue uma equipa disfuncional de agentes do MI5 e o seu patrão detestável, o famoso Jackson Lamb, enquanto navegam pelos truques e enganos do mundo da espionagem para defender a Inglaterra de forças sinistras.",
-   "genre": [
-    "Drama",
-    "Thriller"
-   ],
-   "imdbRating": "8.4",
-   "released": "2022-04-01T00:00:00.000Z",
-   "year": "2022–",
-   "status": "Continuing",
-   "director": [],
-   "writer": [
-    "Mick Herron"
-   ],
-   "background": "https://images.metahub.space/background/medium/tt5875444/img",
-   "logo": "https://images.metahub.space/logo/medium/tt5875444/img",
-   "awards": "Won 3 Primetime Emmys. 20 wins & 125 nominations total",
-   "runtime": "46 min",
-   "trailers": [
-    {
-     "source": "O9ZJChzPn0U",
-     "type": "Trailer"
-    }
-   ],
-   "id": "tt5875444",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mistério"
-   ],
-   "releaseInfo": "2022",
-   "trailerStreams": [
-    {
-     "title": "Slow Horses",
-     "ytId": "O9ZJChzPn0U"
-    }
-   ],
-   "links": [
-    {
-     "name": "8.4",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt5875444"
-    },
-    {
-     "name": "Slow Horses",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/slow-horses-5875444"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
-    },
-    {
-     "name": "Thriller",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Thriller"
-    },
-    {
-     "name": "Gary Oldman",
-     "category": "Cast",
-     "url": "stremio:///search?search=Gary%20Oldman"
-    },
-    {
-     "name": "Jack Lowden",
-     "category": "Cast",
-     "url": "stremio:///search?search=Jack%20Lowden"
-    },
-    {
-     "name": "Kristin Scott Thomas",
-     "category": "Cast",
-     "url": "stremio:///search?search=Kristin%20Scott%20Thomas"
-    },
-    {
-     "name": "Mick Herron",
-     "category": "Writers",
-     "url": "stremio:///search?search=Mick%20Herron"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt5875444.jpg"
-  },
-  {
-   "name": "Matchbox",
-   "country": "United States",
-   "description": "O reencontro de um grupo de antigos amigos de infância sofre uma reviravolta quando se deparam com uma perigosa conspiração internacional – e têm de salvar o mundo.",
-   "genre": [
-    "Action"
-   ],
-   "imdbRating": "5.6",
-   "released": null,
-   "year": "2026",
-   "runtime": "127 min",
-   "trailers": [
-    {
-     "source": "7xfqITrMDcI",
-     "type": "Trailer"
-    }
-   ],
-   "cast": [
-    "John Cena",
-    "Jessica Biel",
-    "Arturo Castro",
-    "Sam Richardson",
-    "Teyonah Parris",
-    "Danai Gurira",
-    "Golshifteh Farahani",
-    "Corey Stoll"
-   ],
-   "director": [],
-   "writer": [],
-   "logo": "https://images.metahub.space/logo/medium/tt28498219/img",
-   "background": "https://images.metahub.space/background/medium/tt28498219/img",
-   "id": "tt28498219",
-   "genres": [
-    "Ação",
-    "Comédia",
-    "Aventura"
-   ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "Matchbox",
-     "ytId": "7xfqITrMDcI"
-    }
-   ],
-   "links": [
-    {
-     "name": "Matchbox",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/matchbox-28498219"
-    },
-    {
-     "name": "Action",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt28498219",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt28498219.jpg"
-  },
-  {
-   "name": "Silo",
-   "cast": [
-    "Rebecca Ferguson",
-    "Common",
-    "Chinaza Uche"
-   ],
-   "description": "Num mundo futuro tóxico e em ruínas, milhares de pessoas vivem num gigantesco silo subterrâneo. Após a quebra de uma regra fundamental pelo xerife e a misteriosa morte de alguns residentes, a engenheira Juliette Nichols começa a desvendar segredos chocantes e a verdade sobre o silo.",
-   "genre": [
-    "Drama",
-    "Mystery",
-    "Sci-Fi"
-   ],
-   "imdbRating": "8.1",
-   "released": "2023-05-05T00:00:00.000Z",
-   "year": "2023–",
-   "runtime": "51 min",
-   "status": "Continuing",
-   "director": [],
-   "writer": [
-    "Graham Yost"
-   ],
-   "background": "https://images.metahub.space/background/medium/tt14688458/img",
-   "logo": "https://images.metahub.space/logo/medium/tt14688458/img",
-   "trailers": [
-    {
-     "source": "8ZYhuvIv1pA",
-     "type": "Trailer"
-    }
-   ],
-   "country": "United States",
-   "awards": "Nominated for 2 Primetime Emmys. 4 wins & 30 nominations total",
-   "id": "tt14688458",
-   "genres": [
-    "Sci-Fi & Fantasy",
-    "Drama"
-   ],
-   "releaseInfo": "2023",
-   "trailerStreams": [
-    {
-     "title": "Silo",
-     "ytId": "8ZYhuvIv1pA"
-    }
-   ],
-   "links": [
-    {
-     "name": "8.1",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt14688458"
-    },
-    {
-     "name": "Silo",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/silo-14688458"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
-    },
-    {
-     "name": "Mystery",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Mystery"
-    },
-    {
-     "name": "Sci-Fi",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Sci-Fi"
-    },
-    {
-     "name": "Rebecca Ferguson",
-     "category": "Cast",
-     "url": "stremio:///search?search=Rebecca%20Ferguson"
-    },
-    {
-     "name": "Common",
-     "category": "Cast",
-     "url": "stremio:///search?search=Common"
-    },
-    {
-     "name": "Chinaza Uche",
-     "category": "Cast",
-     "url": "stremio:///search?search=Chinaza%20Uche"
-    },
-    {
-     "name": "Graham Yost",
-     "category": "Writers",
-     "url": "stremio:///search?search=Graham%20Yost"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt14688458.jpg"
-  },
-  {
-   "name": "Snoopy Presents: 12 Days of Snoopy",
-   "country": "United States",
-   "description": "Desejoso de sair da lista dos malcomportados do Pai Natal, Snoopy faz de tudo para ser o melhor beagle da cidade.",
-   "genre": [
-    "Animation"
-   ],
-   "imdbRating": "7.2",
-   "released": "2026-11-13T00:00:00.000Z",
-   "year": "2026",
-   "runtime": "33 min",
-   "trailers": [
-    {
-     "source": "xUQh-Yj__bA",
-     "type": "Trailer"
-    }
-   ],
-   "cast": [
-    "Terry McGurrin",
-    "Rob Tinkler"
-   ],
-   "director": [],
-   "writer": [],
-   "logo": "https://images.metahub.space/logo/medium/tt47791876/img",
-   "background": "https://images.metahub.space/background/medium/tt47791876/img",
-   "id": "tt47791876",
-   "genres": [
-    "Animação",
-    "Família"
-   ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "Snoopy Presents: 12 Days of Snoopy",
-     "ytId": "xUQh-Yj__bA"
-    }
-   ],
-   "links": [
-    {
-     "name": "Snoopy Presents: 12 Days of Snoopy",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/snoopy-presents-12-days-of-snoopy-47791876"
-    },
-    {
-     "name": "Animation",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Animation"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt47791876",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt47791876.jpg"
-  },
-  {
    "name": "Dark Matter",
    "cast": [
     "Joel Edgerton",
@@ -1624,255 +1624,6 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt19231492.jpg"
-  },
-  {
-   "id": "tt15095848",
-   "logo": "https://live.metahub.space/logo/medium/tt15095848/img",
-   "background": "https://live.metahub.space/background/medium/tt15095848/img",
-   "name": "Being Heumann",
-   "description": "Determinada, rebelde e cansada de ser tratada como um fardo, Judy Heumann transforma a sua indignação numa revolução. Em 1977, ela e mais de 100 manifestantes pelos direitos das pessoas com deficiência lançam uma mensagem muito clara: o sistema é que funciona mal, não somos nós.",
-   "genres": [
-    "Drama",
-    "História"
-   ],
-   "releaseInfo": "2026",
-   "runtime": "127 min",
-   "trailers": [
-    {
-     "source": "CQp2pUXLvJk",
-     "type": "Trailer"
-    }
-   ],
-   "cast": [
-    "Ruth Madeley",
-    "Mark Ruffalo",
-    "Dylan O'Brien"
-   ],
-   "credits_cast": [
-    {
-     "character": "Judith 'Judy' Heumann",
-     "name": "Ruth Madeley",
-     "profile_path": "/jSft5EhXFW04uOt2ysJId1SA3h6.jpg",
-     "id": 1491590
-    },
-    {
-     "character": "Joseph Califano",
-     "name": "Mark Ruffalo",
-     "profile_path": "/5GilHMOt5PAQh6rlUKZzGmaKEI7.jpg",
-     "id": 103
-    },
-    {
-     "character": "Evan White",
-     "name": "Dylan O'Brien",
-     "profile_path": "/xN3GdvIlqsR838gDoblhPH0numP.jpg",
-     "id": 527393
-    },
-    {
-     "character": "Kitty Cone",
-     "name": "Madeline Delp",
-     "profile_path": null,
-     "id": 5554500
-    },
-    {
-     "character": "Congressman Miller",
-     "name": "Rob Delaney",
-     "profile_path": "/xirfT1znRkkughLiPemKu3NhkKQ.jpg",
-     "id": 1091324
-    },
-    {
-     "character": "Chuck Jackson",
-     "name": "Ray Fisher",
-     "profile_path": "/310snvA05xDOQZDn2fJSp242GHw.jpg",
-     "id": 1313559
-    },
-    {
-     "character": "Ed Roberts",
-     "name": "Michael Patrick Thornton",
-     "profile_path": "/t7Z7ubKXOi58K1Li4lcMJk0RkXN.jpg",
-     "id": 1445659
-    },
-    {
-     "character": "Brad Lomax",
-     "name": "Antwan Tolliver",
-     "profile_path": null,
-     "id": 5554488
-    },
-    {
-     "character": "Steve McCleeland",
-     "name": "Daniel Durant",
-     "profile_path": "/iG1GRiYy3JGlnoBKSnuNF6umtp6.jpg",
-     "id": 1514387
-    },
-    {
-     "character": "Jim Pechin",
-     "name": "Jon Beavers",
-     "profile_path": "/kUrejsnBmD5eUSm4ftapOiFUqML.jpg",
-     "id": 1175676
-    }
-   ],
-   "credits_crew": [
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "John W. Beach",
-     "profile_path": "/bPLBgJiSYt5ALjPBJmPlKhukyFV.jpg",
-     "id": 2364417
-    },
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "David Permut",
-     "profile_path": "/gQOmiu5ZWXIjfWStBMvGe9zfnyc.jpg",
-     "id": 11405
-    },
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "Kevin Cleary",
-     "profile_path": null,
-     "id": 3794908
-    },
-    {
-     "department": "Directing",
-     "job": "Director",
-     "name": "Sian Heder",
-     "profile_path": "/sTJnldwESQ7Bbc5EjzoE018KV0k.jpg",
-     "id": 154865
-    },
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "Kevin J. Walsh",
-     "profile_path": "/huPBnjbZmjuvnDENzCFzDRiU66C.jpg",
-     "id": 1242110
-    },
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "Sian Heder",
-     "profile_path": "/sTJnldwESQ7Bbc5EjzoE018KV0k.jpg",
-     "id": 154865
-    },
-    {
-     "department": "Writing",
-     "job": "Screenplay",
-     "name": "Rebekah Taussig",
-     "profile_path": null,
-     "id": 5496381
-    },
-    {
-     "department": "Writing",
-     "job": "Screenplay",
-     "name": "Sian Heder",
-     "profile_path": "/sTJnldwESQ7Bbc5EjzoE018KV0k.jpg",
-     "id": 154865
-    }
-   ],
-   "director": [
-    "Sian Heder"
-   ],
-   "imdbRating": "6.9",
-   "language": "English",
-   "country": "United States",
-   "behaviorHints": {
-    "defaultVideoId": "tt15095848",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt15095848.jpg"
-  },
-  {
-   "name": "Brothers",
-   "cast": [
-    "Matthew McConaughey",
-    "Woody Harrelson",
-    "Jorie Blake Rosen"
-   ],
-   "country": "United States",
-   "description": "Os atores de Hollywood Matthew McConaughey e Woody Harrelson são melhores amigos há anos, mas um segredo de família chocante sugere que podem ter uma ligação mais próxima.",
-   "genre": [
-    "Comedy"
-   ],
-   "imdbRating": "6.2",
-   "released": "2026-09-23T00:00:00.000Z",
-   "writer": [
-    "David West Read",
-    "Lee Eisenberg",
-    "Woody Harrelson"
-   ],
-   "year": "2026–",
-   "runtime": "27 min",
-   "status": "Continuing",
-   "trailers": [
-    {
-     "source": "fIKFnzIcfcA",
-     "type": "Trailer"
-    }
-   ],
-   "director": [],
-   "background": "https://images.metahub.space/background/medium/tt6773088/img",
-   "logo": "https://images.metahub.space/logo/medium/tt6773088/img",
-   "id": "tt6773088",
-   "genres": [
-    "Comédia"
-   ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "Brothers",
-     "ytId": "fIKFnzIcfcA"
-    }
-   ],
-   "links": [
-    {
-     "name": "Brothers",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/brothers-6773088"
-    },
-    {
-     "name": "Comedy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Comedy"
-    },
-    {
-     "name": "Matthew McConaughey",
-     "category": "Cast",
-     "url": "stremio:///search?search=Matthew%20McConaughey"
-    },
-    {
-     "name": "Woody Harrelson",
-     "category": "Cast",
-     "url": "stremio:///search?search=Woody%20Harrelson"
-    },
-    {
-     "name": "Jorie Blake Rosen",
-     "category": "Cast",
-     "url": "stremio:///search?search=Jorie%20Blake%20Rosen"
-    },
-    {
-     "name": "David West Read",
-     "category": "Writers",
-     "url": "stremio:///search?search=David%20West%20Read"
-    },
-    {
-     "name": "Lee Eisenberg",
-     "category": "Writers",
-     "url": "stremio:///search?search=Lee%20Eisenberg"
-    },
-    {
-     "name": "Woody Harrelson",
-     "category": "Writers",
-     "url": "stremio:///search?search=Woody%20Harrelson"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt6773088.jpg"
   },
   {
    "awards": "Nominated for 1 Oscar. 20 wins & 91 nominations total",
@@ -2113,6 +1864,211 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt15677150.jpg"
+  },
+  {
+   "name": "Fountain of Youth",
+   "cast": [
+    "John Krasinski",
+    "Natalie Portman",
+    "Eiza González"
+   ],
+   "country": "United States, United Kingdom",
+   "description": "Um génio da caça ao tesouro reúne uma equipa para uma aventura inigualável. Mas para iludir e superar ameaças a cada esquina, ele precisará de alguém ainda mais esperto do que ele: a sua irmã afastada.",
+   "director": [
+    "Guy Ritchie"
+   ],
+   "genre": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "imdbRating": "5.7",
+   "released": "2025-05-23T00:00:00.000Z",
+   "writer": [
+    "James Vanderbilt"
+   ],
+   "year": "2025",
+   "runtime": "126 min",
+   "trailers": [
+    {
+     "source": "-7S28bH8iDs",
+     "type": "Trailer"
+    },
+    {
+     "source": "1gB9h0ELEf0",
+     "type": "Trailer"
+    }
+   ],
+   "background": "https://images.metahub.space/background/medium/tt27075958/img",
+   "logo": "https://images.metahub.space/logo/medium/tt27075958/img",
+   "id": "tt27075958",
+   "genres": [
+    "Aventura",
+    "Fantasia",
+    "Mistério"
+   ],
+   "releaseInfo": "2025",
+   "trailerStreams": [
+    {
+     "title": "Fountain of Youth",
+     "ytId": "-7S28bH8iDs"
+    },
+    {
+     "title": "Fountain of Youth",
+     "ytId": "1gB9h0ELEf0"
+    }
+   ],
+   "links": [
+    {
+     "name": "5.7",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt27075958"
+    },
+    {
+     "name": "Fountain of Youth",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/fountain-of-youth-27075958"
+    },
+    {
+     "name": "Action",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
+    },
+    {
+     "name": "Adventure",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Adventure"
+    },
+    {
+     "name": "Fantasy",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Fantasy"
+    },
+    {
+     "name": "John Krasinski",
+     "category": "Cast",
+     "url": "stremio:///search?search=John%20Krasinski"
+    },
+    {
+     "name": "Natalie Portman",
+     "category": "Cast",
+     "url": "stremio:///search?search=Natalie%20Portman"
+    },
+    {
+     "name": "Eiza González",
+     "category": "Cast",
+     "url": "stremio:///search?search=Eiza%20Gonz%C3%A1lez"
+    },
+    {
+     "name": "James Vanderbilt",
+     "category": "Writers",
+     "url": "stremio:///search?search=James%20Vanderbilt"
+    },
+    {
+     "name": "Guy Ritchie",
+     "category": "Directors",
+     "url": "stremio:///search?search=Guy%20Ritchie"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt27075958",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt27075958.jpg"
+  },
+  {
+   "name": "Brothers",
+   "cast": [
+    "Matthew McConaughey",
+    "Woody Harrelson",
+    "Jorie Blake Rosen"
+   ],
+   "country": "United States",
+   "description": "Os atores de Hollywood Matthew McConaughey e Woody Harrelson são melhores amigos há anos, mas um segredo de família chocante sugere que podem ter uma ligação mais próxima.",
+   "genre": [
+    "Comedy"
+   ],
+   "imdbRating": "6.2",
+   "released": "2026-09-23T00:00:00.000Z",
+   "writer": [
+    "David West Read",
+    "Lee Eisenberg",
+    "Woody Harrelson"
+   ],
+   "year": "2026–",
+   "runtime": "27 min",
+   "status": "Continuing",
+   "trailers": [
+    {
+     "source": "fIKFnzIcfcA",
+     "type": "Trailer"
+    }
+   ],
+   "director": [],
+   "background": "https://images.metahub.space/background/medium/tt6773088/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6773088/img",
+   "id": "tt6773088",
+   "genres": [
+    "Comédia"
+   ],
+   "releaseInfo": "2026",
+   "trailerStreams": [
+    {
+     "title": "Brothers",
+     "ytId": "fIKFnzIcfcA"
+    }
+   ],
+   "links": [
+    {
+     "name": "Brothers",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/brothers-6773088"
+    },
+    {
+     "name": "Comedy",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Comedy"
+    },
+    {
+     "name": "Matthew McConaughey",
+     "category": "Cast",
+     "url": "stremio:///search?search=Matthew%20McConaughey"
+    },
+    {
+     "name": "Woody Harrelson",
+     "category": "Cast",
+     "url": "stremio:///search?search=Woody%20Harrelson"
+    },
+    {
+     "name": "Jorie Blake Rosen",
+     "category": "Cast",
+     "url": "stremio:///search?search=Jorie%20Blake%20Rosen"
+    },
+    {
+     "name": "David West Read",
+     "category": "Writers",
+     "url": "stremio:///search?search=David%20West%20Read"
+    },
+    {
+     "name": "Lee Eisenberg",
+     "category": "Writers",
+     "url": "stremio:///search?search=Lee%20Eisenberg"
+    },
+    {
+     "name": "Woody Harrelson",
+     "category": "Writers",
+     "url": "stremio:///search?search=Woody%20Harrelson"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt6773088.jpg"
   }
  ]
 }

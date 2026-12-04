@@ -56,7 +56,55 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37433759.jpg",
-   "imdbRating": "5.2"
+   "imdbRating": "5.0"
+  },
+  {
+   "id": "tt50986405",
+   "logo": "https://live.metahub.space/logo/medium/tt50986405/img",
+   "background": "https://live.metahub.space/background/medium/tt50986405/img",
+   "name": "World War II: Behind Enemy Lines",
+   "description": "Follows the 101st Airborne's daring missions inside Nazi-occupied Europe, from D-Day to VE-Day, using colorized and previously unseen archival footage.",
+   "genres": [
+    "Documentário",
+    "War & Politics"
+   ],
+   "releaseInfo": "2026",
+   "status": "Continuing",
+   "trailers": [
+    {
+     "source": "7eqt8zY3D0Y",
+     "type": "Trailer"
+    }
+   ],
+   "cast": [
+    "Josh Brolin"
+   ],
+   "credits_cast": [
+    {
+     "character": "Narrator (voice)",
+     "name": "Josh Brolin",
+     "profile_path": "/7QpneI3HoZCCDVPyWx3p3t7yeo7.jpg",
+     "id": 16851
+    }
+   ],
+   "credits_crew": [
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Caroline Marsden",
+     "profile_path": null,
+     "id": 3104353
+    }
+   ],
+   "director": [],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50986405.jpg",
+   "imdbRating": "7.5"
   },
   {
    "name": "Years and Years",
@@ -267,59 +315,56 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt7772588.jpg"
   },
   {
-   "name": "Das Boot",
-   "country": "Germany, Czech Republic",
-   "description": "Através de duas histórias paralelas, no alto mar e em terra, a série acompanha a inexperiente tripulação do submarino U-612 durante a campanha do Atlântico contra os Aliados e os acontecimentos na sua base em França, no porto de La Rochelle, onde Simone Strasser, cidadã alemã de origem francesa, questiona a sua lealdade e se envolve numa perigosa relação. Série inspirada no filme de Wolfgang Petersen, e baseada no livro de Lothar-Günther Buchheim.",
-   "genre": [
-    "Drama",
-    "War"
-   ],
-   "imdbRating": "7.6",
-   "released": "2019-06-17T00:00:00.000Z",
-   "year": "2018–2023",
-   "status": "Ended",
+   "awards": "Won 6 Primetime Emmys. 34 wins & 26 nominations total",
    "cast": [
-    "Franz Dinda",
-    "Tom Wlaschiha",
-    "Rick Okon"
+    "Scott Grimes",
+    "Damian Lewis",
+    "Ron Livingston"
    ],
-   "director": [],
+   "country": "United Kingdom, United States",
+   "description": "Baseado no best-seller de relatos verídicos de Stephen E. Ambrose, Irmãos de Armas conta-nos a história do 506º Regimento da 101ª Divisão Aero-transportada do Exército Americano. Começando com o seu rigoroso treino na Geórgia em 1942, mostra-nos os feitos desta companhia de elite desde o Dia D até à queda da Alemanha Nazi e à sua rendição. Concebida a partir de horas de entrevistas com sobreviventes, bem como de diários e cartas de soldados.",
+   "director": null,
+   "dvdRelease": "2009-03-17T00:00:00.000Z",
+   "genre": [
+    "Action",
+    "Drama",
+    "History"
+   ],
+   "imdbRating": "9.4",
+   "name": "Band of Brothers",
+   "released": "2001-09-09T00:00:00.000Z",
+   "runtime": "594 min",
+   "trailers": [],
    "writer": [
-    "Johannes W. Betz",
-    "Tony Saint"
+    "Tom Hanks",
+    "Steven Spielberg"
    ],
-   "background": "https://images.metahub.space/background/medium/tt5830254/img",
-   "logo": "https://images.metahub.space/logo/medium/tt5830254/img",
-   "runtime": "53 min",
-   "awards": "12 wins & 17 nominations total",
-   "trailers": [
-    {
-     "source": "yndRSqA69Kc",
-     "type": "Trailer"
-    }
-   ],
-   "id": "tt5830254",
+   "year": "2001",
+   "status": "Ended",
+   "background": "https://images.metahub.space/background/medium/tt0185906/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0185906/img",
+   "id": "tt0185906",
    "genres": [
-    "War & Politics",
-    "Drama"
+    "Drama",
+    "War & Politics"
    ],
-   "releaseInfo": "2018",
-   "trailerStreams": [
-    {
-     "title": "Das Boot",
-     "ytId": "yndRSqA69Kc"
-    }
-   ],
+   "releaseInfo": "2001",
+   "trailerStreams": [],
    "links": [
     {
-     "name": "7.6",
+     "name": "9.4",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt5830254"
+     "url": "https://imdb.com/title/tt0185906"
     },
     {
-     "name": "Das Boot",
+     "name": "Band of Brothers",
      "category": "share",
-     "url": "https://www.strem.io/s/series/das-boot-5830254"
+     "url": "https://www.strem.io/s/series/band-of-brothers-0185906"
+    },
+    {
+     "name": "Action",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Action"
     },
     {
      "name": "Drama",
@@ -327,34 +372,34 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
     },
     {
-     "name": "War",
+     "name": "History",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=War"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=History"
     },
     {
-     "name": "Franz Dinda",
+     "name": "Scott Grimes",
      "category": "Cast",
-     "url": "stremio:///search?search=Franz%20Dinda"
+     "url": "stremio:///search?search=Scott%20Grimes"
     },
     {
-     "name": "Tom Wlaschiha",
+     "name": "Damian Lewis",
      "category": "Cast",
-     "url": "stremio:///search?search=Tom%20Wlaschiha"
+     "url": "stremio:///search?search=Damian%20Lewis"
     },
     {
-     "name": "Rick Okon",
+     "name": "Ron Livingston",
      "category": "Cast",
-     "url": "stremio:///search?search=Rick%20Okon"
+     "url": "stremio:///search?search=Ron%20Livingston"
     },
     {
-     "name": "Johannes W. Betz",
+     "name": "Tom Hanks",
      "category": "Writers",
-     "url": "stremio:///search?search=Johannes%20W.%20Betz"
+     "url": "stremio:///search?search=Tom%20Hanks"
     },
     {
-     "name": "Tony Saint",
+     "name": "Steven Spielberg",
      "category": "Writers",
-     "url": "stremio:///search?search=Tony%20Saint"
+     "url": "stremio:///search?search=Steven%20Spielberg"
     }
    ],
    "behaviorHints": {
@@ -363,7 +408,7 @@
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt5830254.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0185906.jpg"
   },
   {
    "awards": "Won 1 Primetime Emmy. 46 wins & 133 nominations total",
@@ -467,182 +512,68 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt2306299.jpg"
   },
   {
-   "name": "Sisi: Austrian Empress",
+   "awards": "Won 6 Primetime Emmys. 49 wins & 82 nominations total",
    "cast": [
-    "Jannik Schümann",
-    "Dominique Devenport",
-    "David Korbmann"
+    "Jonathan Rhys Meyers",
+    "Henry Cavill",
+    "James Frain"
    ],
-   "country": "Germany, Austria",
-   "description": "Após a proclamação da república em França, o clamor pela democracia cresce entre o povo austríaco. Perante a tensa situação política, Franz sente-se pressionado a enviar o príncipe herdeiro, Rudolf, para o treino militar, antes do combinado com Sissi. Horrorizada e convencida de que o filho de nove anos de idade não irá resistir aos métodos brutais do quartel, Sissi não vê outra opção senão fugir de Viena e levar o príncipe para uma ilha no sul da França. Franz, entretanto, tem de enfrentar desafios políticos internos e externos.\n\nÀ medida que aumentam as revoltas do movimento operário em Viena e que o equilíbrio monárquico de poder na Europa muda, o casal imperial enfrenta o que é provavelmente o seu maior teste.",
+   "country": "Ireland, Canada, United States, United Kingdom",
+   "description": "Uma série de ficção baseada na vida e no reinado do rei Henrique VIII, dos mais notáveis réis da Dinastia Tudor. Um rei que, em nome dos seus desejos e interesses, não hesitou em enfrentar as intrigas da corte e da política do seu tempo, fazer e desfazer alianças, romper relações com a Santa Sé e fundar uma nova igreja protestante.",
+   "director": null,
+   "dvdRelease": null,
    "genre": [
     "Drama",
     "History",
-    "War"
+    "Romance"
    ],
-   "imdbRating": "7.1",
-   "released": "2021-12-12T00:00:00.000Z",
-   "year": "2021–",
+   "imdbRating": "8.1",
+   "name": "The Tudors",
+   "released": "2007-04-01T00:00:00.000Z",
+   "runtime": "60 min",
    "status": "Ended",
-   "director": [],
-   "writer": [],
-   "awards": "1 win & 8 nominations",
-   "runtime": "49 min",
-   "background": "https://images.metahub.space/background/medium/tt11269100/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11269100/img",
-   "id": "tt11269100",
-   "genres": [
-    "Drama"
+   "writer": [
+    "Michael Hirst"
    ],
-   "releaseInfo": "2021",
-   "links": [
-    {
-     "name": "7.0",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt11269100"
-    },
-    {
-     "name": "Sisi: Austrian Empress",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/sisi-austrian-empress-11269100"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
-    },
-    {
-     "name": "History",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=History"
-    },
-    {
-     "name": "War",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=War"
-    },
-    {
-     "name": "Jannik Schümann",
-     "category": "Cast",
-     "url": "stremio:///search?search=Jannik%20Sch%C3%BCmann"
-    },
-    {
-     "name": "Dominique Devenport",
-     "category": "Cast",
-     "url": "stremio:///search?search=Dominique%20Devenport"
-    },
-    {
-     "name": "David Korbmann",
-     "category": "Cast",
-     "url": "stremio:///search?search=David%20Korbmann"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt11269100.jpg"
-  },
-  {
-   "id": "tt50986405",
-   "logo": "https://live.metahub.space/logo/medium/tt50986405/img",
-   "background": "https://live.metahub.space/background/medium/tt50986405/img",
-   "name": "World War II: Behind Enemy Lines",
-   "description": "Follows the 101st Airborne's daring missions inside Nazi-occupied Europe, from D-Day to VE-Day, using colorized and previously unseen archival footage.",
-   "genres": [
-    "Documentário",
-    "War & Politics"
-   ],
-   "releaseInfo": "2026",
-   "status": "Continuing",
+   "year": "2007–2010",
+   "background": "https://images.metahub.space/background/medium/tt0758790/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0758790/img",
    "trailers": [
     {
-     "source": "7eqt8zY3D0Y",
+     "source": "qTiL8pgNqhs",
+     "type": "Trailer"
+    },
+    {
+     "source": "WXNf9dxnQrM",
      "type": "Trailer"
     }
    ],
-   "cast": [
-    "Josh Brolin"
-   ],
-   "credits_cast": [
-    {
-     "character": "Narrator (voice)",
-     "name": "Josh Brolin",
-     "profile_path": "/7QpneI3HoZCCDVPyWx3p3t7yeo7.jpg",
-     "id": 16851
-    }
-   ],
-   "credits_crew": [
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "Caroline Marsden",
-     "profile_path": null,
-     "id": 3104353
-    }
-   ],
-   "director": [],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50986405.jpg"
-  },
-  {
-   "awards": "Won 6 Primetime Emmys. 34 wins & 26 nominations total",
-   "cast": [
-    "Scott Grimes",
-    "Damian Lewis",
-    "Ron Livingston"
-   ],
-   "country": "United Kingdom, United States",
-   "description": "Baseado no best-seller de relatos verídicos de Stephen E. Ambrose, Irmãos de Armas conta-nos a história do 506º Regimento da 101ª Divisão Aero-transportada do Exército Americano. Começando com o seu rigoroso treino na Geórgia em 1942, mostra-nos os feitos desta companhia de elite desde o Dia D até à queda da Alemanha Nazi e à sua rendição. Concebida a partir de horas de entrevistas com sobreviventes, bem como de diários e cartas de soldados.",
-   "director": null,
-   "dvdRelease": "2009-03-17T00:00:00.000Z",
-   "genre": [
-    "Action",
-    "Drama",
-    "History"
-   ],
-   "imdbRating": "9.4",
-   "name": "Band of Brothers",
-   "released": "2001-09-09T00:00:00.000Z",
-   "runtime": "594 min",
-   "trailers": [],
-   "writer": [
-    "Tom Hanks",
-    "Steven Spielberg"
-   ],
-   "year": "2001",
-   "status": "Ended",
-   "background": "https://images.metahub.space/background/medium/tt0185906/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0185906/img",
-   "id": "tt0185906",
+   "id": "tt0758790",
    "genres": [
     "Drama",
-    "War & Politics"
+    "Romance"
    ],
-   "releaseInfo": "2001",
-   "trailerStreams": [],
+   "releaseInfo": "2007",
+   "trailerStreams": [
+    {
+     "title": "The Tudors",
+     "ytId": "qTiL8pgNqhs"
+    },
+    {
+     "title": "The Tudors",
+     "ytId": "WXNf9dxnQrM"
+    }
+   ],
    "links": [
     {
-     "name": "9.4",
+     "name": "8.1",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt0185906"
+     "url": "https://imdb.com/title/tt0758790"
     },
     {
-     "name": "Band of Brothers",
+     "name": "The Tudors",
      "category": "share",
-     "url": "https://www.strem.io/s/series/band-of-brothers-0185906"
-    },
-    {
-     "name": "Action",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Action"
+     "url": "https://www.strem.io/s/series/the-tudors-0758790"
     },
     {
      "name": "Drama",
@@ -655,29 +586,29 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=History"
     },
     {
-     "name": "Scott Grimes",
-     "category": "Cast",
-     "url": "stremio:///search?search=Scott%20Grimes"
+     "name": "Romance",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Romance"
     },
     {
-     "name": "Damian Lewis",
+     "name": "Jonathan Rhys Meyers",
      "category": "Cast",
-     "url": "stremio:///search?search=Damian%20Lewis"
+     "url": "stremio:///search?search=Jonathan%20Rhys%20Meyers"
     },
     {
-     "name": "Ron Livingston",
+     "name": "Henry Cavill",
      "category": "Cast",
-     "url": "stremio:///search?search=Ron%20Livingston"
+     "url": "stremio:///search?search=Henry%20Cavill"
     },
     {
-     "name": "Tom Hanks",
+     "name": "James Frain",
+     "category": "Cast",
+     "url": "stremio:///search?search=James%20Frain"
+    },
+    {
+     "name": "Michael Hirst",
      "category": "Writers",
-     "url": "stremio:///search?search=Tom%20Hanks"
-    },
-    {
-     "name": "Steven Spielberg",
-     "category": "Writers",
-     "url": "stremio:///search?search=Steven%20Spielberg"
+     "url": "stremio:///search?search=Michael%20Hirst"
     }
    ],
    "behaviorHints": {
@@ -686,7 +617,7 @@
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0185906.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0758790.jpg"
   },
   {
    "name": "The Last Kingdom",
@@ -820,6 +751,130 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt4179452.jpg"
+  },
+  {
+   "cast": [
+    "Diego Luna",
+    "Denise Gough",
+    "Stellan Skarsgård"
+   ],
+   "country": "United States",
+   "description": "Numa era repleta de perigos, enganos e intriga, Cassian Andor vai descobrir a diferença que pode fazer na luta contra o tirânico Império Galático. Embarca numa jornada destinada a torná-lo um herói da Rebelião.",
+   "genre": [
+    "Adventure",
+    "Drama",
+    "Fantasy"
+   ],
+   "imdbRating": "8.6",
+   "name": "Andor",
+   "released": "2022-09-21T00:00:00.000Z",
+   "year": "2022–2025",
+   "director": [],
+   "writer": [
+    "Tony Gilroy"
+   ],
+   "background": "https://images.metahub.space/background/medium/tt9253284/img",
+   "status": "Ended",
+   "logo": "https://images.metahub.space/logo/medium/tt9253284/img",
+   "runtime": "48 min",
+   "awards": "Won 5 Primetime Emmys. 44 wins & 137 nominations total",
+   "trailers": [
+    {
+     "source": "duN-KQgOjYs",
+     "type": "Trailer"
+    },
+    {
+     "source": "AE4wxt70aUM",
+     "type": "Trailer"
+    },
+    {
+     "source": "PboKpnin_Wg",
+     "type": "Trailer"
+    },
+    {
+     "source": "cKOegEuCcfw",
+     "type": "Trailer"
+    }
+   ],
+   "id": "tt9253284",
+   "genres": [
+    "Sci-Fi & Fantasy",
+    "Action & Adventure",
+    "War & Politics"
+   ],
+   "releaseInfo": "2022",
+   "trailerStreams": [
+    {
+     "title": "Andor",
+     "ytId": "duN-KQgOjYs"
+    },
+    {
+     "title": "Andor",
+     "ytId": "AE4wxt70aUM"
+    },
+    {
+     "title": "Andor",
+     "ytId": "PboKpnin_Wg"
+    },
+    {
+     "title": "Andor",
+     "ytId": "cKOegEuCcfw"
+    }
+   ],
+   "links": [
+    {
+     "name": "8.6",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt9253284"
+    },
+    {
+     "name": "Andor",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/andor-9253284"
+    },
+    {
+     "name": "Adventure",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Adventure"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
+    },
+    {
+     "name": "Fantasy",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Fantasy"
+    },
+    {
+     "name": "Diego Luna",
+     "category": "Cast",
+     "url": "stremio:///search?search=Diego%20Luna"
+    },
+    {
+     "name": "Denise Gough",
+     "category": "Cast",
+     "url": "stremio:///search?search=Denise%20Gough"
+    },
+    {
+     "name": "Stellan Skarsgård",
+     "category": "Cast",
+     "url": "stremio:///search?search=Stellan%20Skarsg%C3%A5rd"
+    },
+    {
+     "name": "Tony Gilroy",
+     "category": "Writers",
+     "url": "stremio:///search?search=Tony%20Gilroy"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt9253284.jpg"
   },
   {
    "awards": "Won 8 Primetime Emmys. 64 wins & 185 nominations total",

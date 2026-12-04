@@ -241,65 +241,104 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt27419420.jpg"
   },
   {
-   "id": "tt18224594",
-   "logo": "https://live.metahub.space/logo/medium/tt18224594/img",
-   "background": "https://live.metahub.space/background/medium/tt18224594/img",
-   "name": "Blade Runner 2099",
-   "description": "Cinquenta anos após os acontecimentos de Blade Runner 2049, Los Angeles renasceu, mas não pelas mãos da humanidade. Cora, uma fugitiva numa última tentativa de parar de correr, assume uma identidade final: a de Blade Runner. Forçada a unir-se a Olwen, uma replicante à beira da morte, caça uma fugitiva que esconde uma verdade que pode destruir a sua frágil cidade.",
-   "genres": [
-    "Sci-Fi & Fantasy"
+   "name": "The Man with the Bag",
+   "cast": [
+    "Alan Ritchson",
+    "Arnold Schwarzenegger",
+    "Awkwafina"
    ],
-   "releaseInfo": "2026",
-   "status": "Upcoming",
+   "country": "United States",
+   "description": "Depois de o saco mágico do Pai Natal ser roubado, ele recorre à sua lista de crianças malcriadas para encontrar Vance, um ladrão, que o ajudará a recuperá-lo. Juntamente com a sua filha, o próprio Pai Natal e um grupo de inadaptados, Vance terá de realizar o maior roubo da sua vida para salvar o Natal.",
+   "director": [
+    "Adam Shankman"
+   ],
+   "genre": [
+    "Action",
+    "Comedy",
+    "Family"
+   ],
+   "imdbRating": "5.8",
+   "released": "2026-12-02T00:00:00.000Z",
+   "writer": [
+    "Allan Rice"
+   ],
+   "year": "2026",
+   "runtime": "113 min",
    "trailers": [
     {
-     "source": "vfTiEyJTcjU",
+     "source": "PEVkJHLq4rQ",
      "type": "Trailer"
     }
    ],
-   "cast": [
-    "Hunter Schafer",
-    "Michelle Yeoh",
-    "Dimitri Abold"
+   "logo": "https://images.metahub.space/logo/medium/tt16995302/img",
+   "background": "https://images.metahub.space/background/medium/tt16995302/img",
+   "id": "tt16995302",
+   "genres": [
+    "Família",
+    "Comédia",
+    "Ação"
    ],
-   "credits_cast": [
+   "releaseInfo": "2026",
+   "trailerStreams": [
     {
-     "character": "Cora",
-     "name": "Hunter Schafer",
-     "profile_path": "/AilBKow2NuvPBQbvGRx69RxKUBi.jpg",
-     "id": 2340180
-    },
-    {
-     "character": "Olwen",
-     "name": "Michelle Yeoh",
-     "profile_path": "/i6fHvGt7Rb8oVyjjdQVV6vEHB94.jpg",
-     "id": 1620
-    },
-    {
-     "character": "",
-     "name": "Dimitri Abold",
-     "profile_path": "/aMWxgEAyDIvV9GtbKaMxqOsGCxG.jpg",
-     "id": 2478417
-    },
-    {
-     "character": "",
-     "name": "Lewis Gribben",
-     "profile_path": "/EpYHJL9DlxVpPDMSwi2wFZwaBd.jpg",
-     "id": 2240655
+     "title": "The Man with the Bag",
+     "ytId": "PEVkJHLq4rQ"
     }
    ],
-   "credits_crew": [],
-   "director": [],
-   "language": "English",
-   "country": "United States, Czech Republic",
+   "links": [
+    {
+     "name": "The Man with the Bag",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/the-man-with-the-bag-16995302"
+    },
+    {
+     "name": "Action",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
+    },
+    {
+     "name": "Comedy",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
+    },
+    {
+     "name": "Family",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Family"
+    },
+    {
+     "name": "Alan Ritchson",
+     "category": "Cast",
+     "url": "stremio:///search?search=Alan%20Ritchson"
+    },
+    {
+     "name": "Arnold Schwarzenegger",
+     "category": "Cast",
+     "url": "stremio:///search?search=Arnold%20Schwarzenegger"
+    },
+    {
+     "name": "Awkwafina",
+     "category": "Cast",
+     "url": "stremio:///search?search=Awkwafina"
+    },
+    {
+     "name": "Allan Rice",
+     "category": "Writers",
+     "url": "stremio:///search?search=Allan%20Rice"
+    },
+    {
+     "name": "Adam Shankman",
+     "category": "Directors",
+     "url": "stremio:///search?search=Adam%20Shankman"
+    }
+   ],
    "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
+    "defaultVideoId": "tt16995302",
+    "hasScheduledVideos": false
    },
-   "type": "series",
+   "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt18224594.jpg",
-   "imdbRating": "6.1"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt16995302.jpg"
   },
   {
    "name": "Whalefall",
@@ -318,7 +357,7 @@
     "Drama",
     "Horror"
    ],
-   "imdbRating": "6.5",
+   "imdbRating": "6.4",
    "released": "2026-10-15T00:00:00.000Z",
    "writer": [
     "Brian Duffield",
@@ -428,6 +467,171 @@
    "type": "movie",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt28535715.jpg"
+  },
+  {
+   "id": "tt18224594",
+   "logo": "https://live.metahub.space/logo/medium/tt18224594/img",
+   "background": "https://live.metahub.space/background/medium/tt18224594/img",
+   "name": "Blade Runner 2099",
+   "description": "Cinquenta anos após os acontecimentos de Blade Runner 2049, Los Angeles renasceu, mas não pelas mãos da humanidade. Cora, uma fugitiva numa última tentativa de parar de correr, assume uma identidade final: a de Blade Runner. Forçada a unir-se a Olwen, uma replicante à beira da morte, caça uma fugitiva que esconde uma verdade que pode destruir a sua frágil cidade.",
+   "genres": [
+    "Sci-Fi & Fantasy"
+   ],
+   "releaseInfo": "2026",
+   "status": "Upcoming",
+   "trailers": [
+    {
+     "source": "vfTiEyJTcjU",
+     "type": "Trailer"
+    }
+   ],
+   "cast": [
+    "Hunter Schafer",
+    "Michelle Yeoh",
+    "Dimitri Abold"
+   ],
+   "credits_cast": [
+    {
+     "character": "Cora",
+     "name": "Hunter Schafer",
+     "profile_path": "/AilBKow2NuvPBQbvGRx69RxKUBi.jpg",
+     "id": 2340180
+    },
+    {
+     "character": "Olwen",
+     "name": "Michelle Yeoh",
+     "profile_path": "/i6fHvGt7Rb8oVyjjdQVV6vEHB94.jpg",
+     "id": 1620
+    },
+    {
+     "character": "",
+     "name": "Dimitri Abold",
+     "profile_path": "/aMWxgEAyDIvV9GtbKaMxqOsGCxG.jpg",
+     "id": 2478417
+    },
+    {
+     "character": "",
+     "name": "Lewis Gribben",
+     "profile_path": "/EpYHJL9DlxVpPDMSwi2wFZwaBd.jpg",
+     "id": 2240655
+    }
+   ],
+   "credits_crew": [],
+   "director": [],
+   "language": "English",
+   "country": "United States, Czech Republic",
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt18224594.jpg",
+   "imdbRating": "6.2"
+  },
+  {
+   "name": "You Can See Everything",
+   "cast": [
+    "Billy Evans",
+    "Nathan Fielder",
+    "Elizabeth Holmes"
+   ],
+   "country": "United States",
+   "description": "Trinta e quatro dias antes de ser enviada para a prisão, a notória fundadora do Silicon Valley, Elizabeth Holmes, convida uma equipa de filmagem cética para documentar todos os seus passos. O que começa como um retrato íntimo de uma criminosa enigmática transforma-se numa viagem alucinante de três anos ao abismo.",
+   "director": [
+    "Nathan Fielder",
+    "Lance Oppenheim"
+   ],
+   "genre": [
+    "Documentary",
+    "Biography"
+   ],
+   "imdbRating": "8.7",
+   "released": "2026-10-16T00:00:00.000Z",
+   "year": "2026",
+   "runtime": "175 min",
+   "trailers": [
+    {
+     "source": "IEx8D1Wb__U",
+     "type": "Trailer"
+    },
+    {
+     "source": "HvW_N5p1q44",
+     "type": "Trailer"
+    }
+   ],
+   "writer": [],
+   "background": "https://images.metahub.space/background/medium/tt45368240/img",
+   "logo": "https://images.metahub.space/logo/medium/tt45368240/img",
+   "id": "tt45368240",
+   "genres": [
+    "Documentário"
+   ],
+   "releaseInfo": "2026",
+   "trailerStreams": [
+    {
+     "title": "You Can See Everything",
+     "ytId": "IEx8D1Wb__U"
+    },
+    {
+     "title": "You Can See Everything",
+     "ytId": "HvW_N5p1q44"
+    }
+   ],
+   "links": [
+    {
+     "name": "7.9",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt45368240"
+    },
+    {
+     "name": "You Can See Everything",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/you-can-see-everything-45368240"
+    },
+    {
+     "name": "Documentary",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Documentary"
+    },
+    {
+     "name": "Biography",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Biography"
+    },
+    {
+     "name": "Billy Evans",
+     "category": "Cast",
+     "url": "stremio:///search?search=Billy%20Evans"
+    },
+    {
+     "name": "Nathan Fielder",
+     "category": "Cast",
+     "url": "stremio:///search?search=Nathan%20Fielder"
+    },
+    {
+     "name": "Elizabeth Holmes",
+     "category": "Cast",
+     "url": "stremio:///search?search=Elizabeth%20Holmes"
+    },
+    {
+     "name": "Nathan Fielder",
+     "category": "Directors",
+     "url": "stremio:///search?search=Nathan%20Fielder"
+    },
+    {
+     "name": "Lance Oppenheim",
+     "category": "Directors",
+     "url": "stremio:///search?search=Lance%20Oppenheim"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt45368240",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt45368240.jpg"
   },
   {
    "name": "Heart of the Beast",
@@ -550,208 +754,62 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt7526136.jpg"
   },
   {
-   "name": "The Man with the Bag",
-   "cast": [
-    "Alan Ritchson",
-    "Arnold Schwarzenegger",
-    "Awkwafina"
-   ],
-   "country": "United States",
-   "description": "Depois de o saco mágico do Pai Natal ser roubado, ele recorre à sua lista de crianças malcriadas para encontrar Vance, um ladrão, que o ajudará a recuperá-lo. Juntamente com a sua filha, o próprio Pai Natal e um grupo de inadaptados, Vance terá de realizar o maior roubo da sua vida para salvar o Natal.",
-   "director": [
-    "Adam Shankman"
-   ],
-   "genre": [
-    "Action",
-    "Comedy",
-    "Family"
-   ],
-   "imdbRating": "",
-   "released": "2026-12-02T00:00:00.000Z",
-   "writer": [
-    "Allan Rice"
-   ],
-   "year": "2026",
-   "runtime": "113 min",
-   "trailers": [
-    {
-     "source": "PEVkJHLq4rQ",
-     "type": "Trailer"
-    }
-   ],
-   "logo": "https://images.metahub.space/logo/medium/tt16995302/img",
-   "background": "https://images.metahub.space/background/medium/tt16995302/img",
-   "id": "tt16995302",
+   "id": "tt37433759",
+   "logo": "https://live.metahub.space/logo/medium/tt37433759/img",
+   "background": "https://live.metahub.space/background/medium/tt37433759/img",
+   "name": "TRINITY",
+   "description": "Uma oficial da marinha se envolve com o carismático secretário de defesa, mas descobre que ele pode fazer parte de uma conspiração perigosa.",
    "genres": [
-    "Família",
-    "Comédia",
-    "Ação"
+    "Drama",
+    "War & Politics",
+    "Crime"
    ],
    "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "The Man with the Bag",
-     "ytId": "PEVkJHLq4rQ"
-    }
-   ],
-   "links": [
-    {
-     "name": "The Man with the Bag",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/the-man-with-the-bag-16995302"
-    },
-    {
-     "name": "Action",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
-    },
-    {
-     "name": "Comedy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
-    },
-    {
-     "name": "Family",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Family"
-    },
-    {
-     "name": "Alan Ritchson",
-     "category": "Cast",
-     "url": "stremio:///search?search=Alan%20Ritchson"
-    },
-    {
-     "name": "Arnold Schwarzenegger",
-     "category": "Cast",
-     "url": "stremio:///search?search=Arnold%20Schwarzenegger"
-    },
-    {
-     "name": "Awkwafina",
-     "category": "Cast",
-     "url": "stremio:///search?search=Awkwafina"
-    },
-    {
-     "name": "Allan Rice",
-     "category": "Writers",
-     "url": "stremio:///search?search=Allan%20Rice"
-    },
-    {
-     "name": "Adam Shankman",
-     "category": "Directors",
-     "url": "stremio:///search?search=Adam%20Shankman"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt16995302",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt16995302.jpg"
-  },
-  {
-   "name": "You Can See Everything",
+   "status": "Upcoming",
+   "trailers": [],
    "cast": [
-    "Billy Evans",
-    "Nathan Fielder",
-    "Elizabeth Holmes"
+    "Gugu Mbatha-Raw",
+    "Richard Madden",
+    "Marcia Gay Harden"
    ],
+   "credits_cast": [
+    {
+     "character": "Commander Katherine Decker",
+     "name": "Gugu Mbatha-Raw",
+     "profile_path": "/sHAnv0kw5JHzWBOP7gAezwqgl8J.jpg",
+     "id": 1216606
+    },
+    {
+     "character": "Secretary of Defense Webb Preston",
+     "name": "Richard Madden",
+     "profile_path": "/9QQFfVZ6PLe3WVmOL56wGNOnbGL.jpg",
+     "id": 512991
+    },
+    {
+     "character": "Margaret Vandenburg",
+     "name": "Marcia Gay Harden",
+     "profile_path": "/5vxcHIHABJxqhweAsTiXVOhT4SE.jpg",
+     "id": 4726
+    },
+    {
+     "character": "Lt. Cmdr. Tom Reyes",
+     "name": "J. D. Pardo",
+     "profile_path": "/uS616imhPsa4kt8veloLGQffx6f.jpg",
+     "id": 81391
+    }
+   ],
+   "credits_crew": [],
+   "director": [],
+   "language": "English",
    "country": "United States",
-   "description": "Trinta e quatro dias antes de ser enviada para a prisão, a notória fundadora do Silicon Valley, Elizabeth Holmes, convida uma equipa de filmagem cética para documentar todos os seus passos. O que começa como um retrato íntimo de uma criminosa enigmática transforma-se numa viagem alucinante de três anos ao abismo.",
-   "director": [
-    "Nathan Fielder",
-    "Lance Oppenheim"
-   ],
-   "genre": [
-    "Documentary",
-    "Biography"
-   ],
-   "imdbRating": "8.8",
-   "released": "2026-10-16T00:00:00.000Z",
-   "year": "2026",
-   "runtime": "175 min",
-   "trailers": [
-    {
-     "source": "IEx8D1Wb__U",
-     "type": "Trailer"
-    },
-    {
-     "source": "HvW_N5p1q44",
-     "type": "Trailer"
-    }
-   ],
-   "writer": [],
-   "background": "https://images.metahub.space/background/medium/tt45368240/img",
-   "logo": "https://images.metahub.space/logo/medium/tt45368240/img",
-   "id": "tt45368240",
-   "genres": [
-    "Documentário"
-   ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "You Can See Everything",
-     "ytId": "IEx8D1Wb__U"
-    },
-    {
-     "title": "You Can See Everything",
-     "ytId": "HvW_N5p1q44"
-    }
-   ],
-   "links": [
-    {
-     "name": "7.9",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt45368240"
-    },
-    {
-     "name": "You Can See Everything",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/you-can-see-everything-45368240"
-    },
-    {
-     "name": "Documentary",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Documentary"
-    },
-    {
-     "name": "Biography",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Biography"
-    },
-    {
-     "name": "Billy Evans",
-     "category": "Cast",
-     "url": "stremio:///search?search=Billy%20Evans"
-    },
-    {
-     "name": "Nathan Fielder",
-     "category": "Cast",
-     "url": "stremio:///search?search=Nathan%20Fielder"
-    },
-    {
-     "name": "Elizabeth Holmes",
-     "category": "Cast",
-     "url": "stremio:///search?search=Elizabeth%20Holmes"
-    },
-    {
-     "name": "Nathan Fielder",
-     "category": "Directors",
-     "url": "stremio:///search?search=Nathan%20Fielder"
-    },
-    {
-     "name": "Lance Oppenheim",
-     "category": "Directors",
-     "url": "stremio:///search?search=Lance%20Oppenheim"
-    }
-   ],
    "behaviorHints": {
-    "defaultVideoId": "tt45368240",
-    "hasScheduledVideos": false
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
    },
-   "type": "movie",
+   "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt45368240.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37433759.jpg",
+   "imdbRating": "5.0"
   },
   {
    "name": "Resident Evil",
@@ -866,64 +924,6 @@
    "type": "movie",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt35538033.jpg"
-  },
-  {
-   "id": "tt37433759",
-   "logo": "https://live.metahub.space/logo/medium/tt37433759/img",
-   "background": "https://live.metahub.space/background/medium/tt37433759/img",
-   "name": "TRINITY",
-   "description": "Uma oficial da marinha se envolve com o carismático secretário de defesa, mas descobre que ele pode fazer parte de uma conspiração perigosa.",
-   "genres": [
-    "Drama",
-    "War & Politics",
-    "Crime"
-   ],
-   "releaseInfo": "2026",
-   "status": "Upcoming",
-   "trailers": [],
-   "cast": [
-    "Gugu Mbatha-Raw",
-    "Richard Madden",
-    "Marcia Gay Harden"
-   ],
-   "credits_cast": [
-    {
-     "character": "Commander Katherine Decker",
-     "name": "Gugu Mbatha-Raw",
-     "profile_path": "/sHAnv0kw5JHzWBOP7gAezwqgl8J.jpg",
-     "id": 1216606
-    },
-    {
-     "character": "Secretary of Defense Webb Preston",
-     "name": "Richard Madden",
-     "profile_path": "/9QQFfVZ6PLe3WVmOL56wGNOnbGL.jpg",
-     "id": 512991
-    },
-    {
-     "character": "Margaret Vandenburg",
-     "name": "Marcia Gay Harden",
-     "profile_path": "/5vxcHIHABJxqhweAsTiXVOhT4SE.jpg",
-     "id": 4726
-    },
-    {
-     "character": "Lt. Cmdr. Tom Reyes",
-     "name": "J. D. Pardo",
-     "profile_path": "/uS616imhPsa4kt8veloLGQffx6f.jpg",
-     "id": 81391
-    }
-   ],
-   "credits_crew": [],
-   "director": [],
-   "language": "English",
-   "country": "United States",
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37433759.jpg",
-   "imdbRating": "5.2"
   },
   {
    "name": "Steps",
@@ -1247,6 +1247,128 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37267166.jpg"
   },
   {
+   "name": "Hope",
+   "cast": [
+    "Hwang Jung-min",
+    "Zo In-sung",
+    "Hoyeon"
+   ],
+   "country": "South Korea",
+   "description": "Na remota aldeia sul-coreana de Hope Harbor, o chefe da polícia Bum-seok e a agente Sung-ae tentam proteger os habitantes de uma criatura desconhecida que semeia o caos. Com as comunicações cortadas e as equipas de socorro mobilizadas para combater incêndios, a comunidade fica isolada. Entretanto, Sung-ki e um grupo de moradores aventuram-se pelas montanhas à procura da criatura, mas depressa descobrem que passaram de caçadores a presas. À medida que o medo e os mal-entendidos alimentam os conflitos, o que parecia ser uma ameaça local transforma-se numa tragédia de proporções cósmicas.",
+   "director": [
+    "Na Hong-jin"
+   ],
+   "genre": [
+    "Action",
+    "Drama",
+    "Horror"
+   ],
+   "imdbRating": "6.5",
+   "released": "2026-09-09T00:00:00.000Z",
+   "writer": [
+    "Na Hong-jin"
+   ],
+   "year": "2026",
+   "runtime": "157 min",
+   "trailers": [
+    {
+     "source": "OFaJzL83y0Q",
+     "type": "Trailer"
+    },
+    {
+     "source": "R5jcEBVBEbQ",
+     "type": "Trailer"
+    },
+    {
+     "source": "ODnHr2Emnf0",
+     "type": "Trailer"
+    }
+   ],
+   "awards": "2 nominations total",
+   "background": "https://images.metahub.space/background/medium/tt27369017/img",
+   "logo": "https://images.metahub.space/logo/medium/tt27369017/img",
+   "id": "tt27369017",
+   "genres": [
+    "Ficção científica",
+    "Mistério",
+    "Ação"
+   ],
+   "releaseInfo": "2026",
+   "trailerStreams": [
+    {
+     "title": "Hope",
+     "ytId": "OFaJzL83y0Q"
+    },
+    {
+     "title": "Hope",
+     "ytId": "R5jcEBVBEbQ"
+    },
+    {
+     "title": "Hope",
+     "ytId": "ODnHr2Emnf0"
+    }
+   ],
+   "links": [
+    {
+     "name": "6.9",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt27369017"
+    },
+    {
+     "name": "Hope",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/hope-27369017"
+    },
+    {
+     "name": "Action",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
+    },
+    {
+     "name": "Horror",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Horror"
+    },
+    {
+     "name": "Hwang Jung-min",
+     "category": "Cast",
+     "url": "stremio:///search?search=Hwang%20Jung-min"
+    },
+    {
+     "name": "Zo In-sung",
+     "category": "Cast",
+     "url": "stremio:///search?search=Zo%20In-sung"
+    },
+    {
+     "name": "Hoyeon",
+     "category": "Cast",
+     "url": "stremio:///search?search=Hoyeon"
+    },
+    {
+     "name": "Na Hong-jin",
+     "category": "Writers",
+     "url": "stremio:///search?search=Na%20Hong-jin"
+    },
+    {
+     "name": "Na Hong-jin",
+     "category": "Directors",
+     "url": "stremio:///search?search=Na%20Hong-jin"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt27369017",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt27369017.jpg"
+  },
+  {
    "name": "The Mosquito Bowl",
    "cast": [
     "Nicholas Galitzine",
@@ -1465,6 +1587,112 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37287335.jpg"
   },
   {
+   "name": "In a Holidaze",
+   "cast": [
+    "Rob Lowe",
+    "Maddie Ziegler",
+    "Graham Phillips"
+   ],
+   "country": "United States",
+   "description": "Depois de cometer um erro romântico de proporções épicas, uma jovem de vinte e poucos anos sem rumo vê-se presa num loop temporal de Natal, forçada a reviver o mesmo Natal na cabana da sua família até descobrir o que realmente a faz feliz.",
+   "director": [
+    "Tiffany Paulsen"
+   ],
+   "genre": [
+    "Comedy",
+    "Romance"
+   ],
+   "imdbRating": "5.8",
+   "released": null,
+   "writer": [
+    "Lauren Billings",
+    "Christina Hobbs",
+    "Tiffany Paulsen"
+   ],
+   "year": "2026",
+   "runtime": "107 min",
+   "trailers": [
+    {
+     "source": "5f1H5Rk9l4o",
+     "type": "Trailer"
+    }
+   ],
+   "logo": "https://images.metahub.space/logo/medium/tt34691287/img",
+   "background": "https://images.metahub.space/background/medium/tt34691287/img",
+   "id": "tt34691287",
+   "genres": [
+    "Romance",
+    "Comédia",
+    "Fantasia"
+   ],
+   "releaseInfo": "2026",
+   "trailerStreams": [
+    {
+     "title": "In a Holidaze",
+     "ytId": "5f1H5Rk9l4o"
+    }
+   ],
+   "links": [
+    {
+     "name": "In a Holidaze",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/in-a-holidaze-34691287"
+    },
+    {
+     "name": "Comedy",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
+    },
+    {
+     "name": "Romance",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Romance"
+    },
+    {
+     "name": "Rob Lowe",
+     "category": "Cast",
+     "url": "stremio:///search?search=Rob%20Lowe"
+    },
+    {
+     "name": "Maddie Ziegler",
+     "category": "Cast",
+     "url": "stremio:///search?search=Maddie%20Ziegler"
+    },
+    {
+     "name": "Graham Phillips",
+     "category": "Cast",
+     "url": "stremio:///search?search=Graham%20Phillips"
+    },
+    {
+     "name": "Lauren Billings",
+     "category": "Writers",
+     "url": "stremio:///search?search=Lauren%20Billings"
+    },
+    {
+     "name": "Christina Hobbs",
+     "category": "Writers",
+     "url": "stremio:///search?search=Christina%20Hobbs"
+    },
+    {
+     "name": "Tiffany Paulsen",
+     "category": "Writers",
+     "url": "stremio:///search?search=Tiffany%20Paulsen"
+    },
+    {
+     "name": "Tiffany Paulsen",
+     "category": "Directors",
+     "url": "stremio:///search?search=Tiffany%20Paulsen"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt34691287",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt34691287.jpg"
+  },
+  {
    "name": "Breeder",
    "cast": [
     "Daniel Doheny",
@@ -1556,69 +1784,6 @@
    "type": "movie",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt9213874.jpg"
-  },
-  {
-   "id": "tt43613803",
-   "logo": "https://live.metahub.space/logo/medium/tt43613803/img",
-   "background": "https://live.metahub.space/background/medium/tt43613803/img",
-   "name": "Fool Night",
-   "description": "Em um mundo sombrio e sem esperança, um homem resolve virar uma flor, assim como outros humanos que decidiram se transformar em plantas. Será que ele deve continuar vivendo como humano ou é melhor se libertar da dor e começar uma vida nova como planta? O que você faria no lugar dele?",
-   "genres": [
-    "Animação",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "releaseInfo": "2026",
-   "status": "Upcoming",
-   "trailers": [],
-   "cast": [
-    "Koki Uchiyama",
-    "Minako Kotobuki",
-    "Junya Enoki"
-   ],
-   "credits_cast": [
-    {
-     "character": "Toshiro Kamiya (voice)",
-     "name": "Koki Uchiyama",
-     "profile_path": "/sllSm3iZZWVLTBrDZQRtWrZUfEj.jpg",
-     "id": 1254052
-    },
-    {
-     "character": "Yomiko Horai (voice)",
-     "name": "Minako Kotobuki",
-     "profile_path": "/puocmMfvql6X1AvhFTolaV6Vh2r.jpg",
-     "id": 1249310
-    },
-    {
-     "character": "Akira Yatsuka (voice)",
-     "name": "Junya Enoki",
-     "profile_path": "/vBnNL3Jqy0zkS3ZgsXZmvDM9Dfz.jpg",
-     "id": 1606164
-    },
-    {
-     "character": "Saeko Kanaeno (voice)",
-     "name": "Aya Endo",
-     "profile_path": "/s59Lip4dPC7rI3cz1pHs9vSmuvf.jpg",
-     "id": 223687
-    },
-    {
-     "character": "Jin Hiragishi (voice)",
-     "name": "Kiyomitsu Mizuuchi",
-     "profile_path": "/f1h0nw9CX7g5gZK42YdEsE12YSq.jpg",
-     "id": 1243645
-    }
-   ],
-   "credits_crew": [],
-   "director": [],
-   "country": "Japan",
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43613803.jpg",
-   "imdbRating": "8.1"
   },
   {
    "name": "Wicker",
@@ -1761,365 +1926,171 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt29611136.jpg"
   },
   {
-   "name": "La bola negra",
-   "awards": "4 wins & 6 nominations total",
-   "cast": [
-    "Penélope Cruz",
-    "Glenn Close",
-    "Miguel Bernardeau"
-   ],
-   "country": "Spain, France",
-   "description": "As vidas entrelaçadas de três homens em três eras diferentes, três vidas intimamente ligadas pela sexualidade e pelo desejo, pela dor e pelo legado.",
-   "director": [
-    "Javier Ambrossi",
-    "Javier Calvo"
-   ],
-   "genre": [
-    "Drama",
-    "History",
-    "Musical"
-   ],
-   "imdbRating": "8.2",
-   "released": "2026-12-02T00:00:00.000Z",
-   "writer": [
-    "Javier Ambrossi",
-    "Javier Calvo",
-    "Alberto Conejero"
-   ],
-   "year": "2026",
-   "runtime": "159 min",
-   "trailers": [
-    {
-     "source": "lBVxKt0gKDY",
-     "type": "Trailer"
-    }
-   ],
-   "background": "https://images.metahub.space/background/medium/tt35511966/img",
-   "logo": "https://images.metahub.space/logo/medium/tt35511966/img",
-   "id": "tt35511966",
+   "id": "tt43613803",
+   "logo": "https://live.metahub.space/logo/medium/tt43613803/img",
+   "background": "https://live.metahub.space/background/medium/tt43613803/img",
+   "name": "Fool Night",
+   "description": "Em um mundo sombrio e sem esperança, um homem resolve virar uma flor, assim como outros humanos que decidiram se transformar em plantas. Será que ele deve continuar vivendo como humano ou é melhor se libertar da dor e começar uma vida nova como planta? O que você faria no lugar dele?",
    "genres": [
+    "Animação",
     "Drama",
-    "Guerra"
+    "Sci-Fi & Fantasy"
    ],
    "releaseInfo": "2026",
-   "trailerStreams": [
+   "status": "Upcoming",
+   "trailers": [],
+   "cast": [
+    "Koki Uchiyama",
+    "Minako Kotobuki",
+    "Junya Enoki"
+   ],
+   "credits_cast": [
     {
-     "title": "La bola negra",
-     "ytId": "lBVxKt0gKDY"
+     "character": "Toshiro Kamiya (voice)",
+     "name": "Koki Uchiyama",
+     "profile_path": "/sllSm3iZZWVLTBrDZQRtWrZUfEj.jpg",
+     "id": 1254052
+    },
+    {
+     "character": "Yomiko Horai (voice)",
+     "name": "Minako Kotobuki",
+     "profile_path": "/puocmMfvql6X1AvhFTolaV6Vh2r.jpg",
+     "id": 1249310
+    },
+    {
+     "character": "Akira Yatsuka (voice)",
+     "name": "Junya Enoki",
+     "profile_path": "/vBnNL3Jqy0zkS3ZgsXZmvDM9Dfz.jpg",
+     "id": 1606164
+    },
+    {
+     "character": "Saeko Kanaeno (voice)",
+     "name": "Aya Endo",
+     "profile_path": "/s59Lip4dPC7rI3cz1pHs9vSmuvf.jpg",
+     "id": 223687
+    },
+    {
+     "character": "Jin Hiragishi (voice)",
+     "name": "Kiyomitsu Mizuuchi",
+     "profile_path": "/f1h0nw9CX7g5gZK42YdEsE12YSq.jpg",
+     "id": 1243645
     }
    ],
-   "links": [
-    {
-     "name": "7.0",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt35511966"
-    },
-    {
-     "name": "La bola negra",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/la-bola-negra-35511966"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
-    },
-    {
-     "name": "History",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=History"
-    },
-    {
-     "name": "Musical",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Musical"
-    },
-    {
-     "name": "Penélope Cruz",
-     "category": "Cast",
-     "url": "stremio:///search?search=Pen%C3%A9lope%20Cruz"
-    },
-    {
-     "name": "Glenn Close",
-     "category": "Cast",
-     "url": "stremio:///search?search=Glenn%20Close"
-    },
-    {
-     "name": "Miguel Bernardeau",
-     "category": "Cast",
-     "url": "stremio:///search?search=Miguel%20Bernardeau"
-    },
-    {
-     "name": "Javier Ambrossi",
-     "category": "Writers",
-     "url": "stremio:///search?search=Javier%20Ambrossi"
-    },
-    {
-     "name": "Javier Calvo",
-     "category": "Writers",
-     "url": "stremio:///search?search=Javier%20Calvo"
-    },
-    {
-     "name": "Alberto Conejero",
-     "category": "Writers",
-     "url": "stremio:///search?search=Alberto%20Conejero"
-    },
-    {
-     "name": "Javier Ambrossi",
-     "category": "Directors",
-     "url": "stremio:///search?search=Javier%20Ambrossi"
-    },
-    {
-     "name": "Javier Calvo",
-     "category": "Directors",
-     "url": "stremio:///search?search=Javier%20Calvo"
-    }
-   ],
+   "credits_crew": [],
+   "director": [],
+   "country": "Japan",
    "behaviorHints": {
-    "defaultVideoId": "tt35511966",
-    "hasScheduledVideos": false
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
    },
-   "type": "movie",
+   "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt35511966.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43613803.jpg",
+   "imdbRating": "8.1"
   },
   {
-   "name": "The Social Reckoning",
-   "cast": [
-    "Billy Magnussen",
-    "Betty Gilpin",
-    "Jeremy Allen White"
-   ],
-   "country": "United States",
-   "description": "Acompanha Frances Haugen, uma jovem engenheira do Facebook, que recorreu à ajuda de Jeff Horwitz, um repórter do Wall Street Journal, para denunciar os segredos mais bem guardados da rede social.",
-   "director": [
-    "Aaron Sorkin"
-   ],
-   "genre": [
-    "Biography",
+   "id": "tt36475261",
+   "logo": "https://live.metahub.space/logo/medium/tt36475261/img",
+   "background": "https://live.metahub.space/background/medium/tt36475261/img",
+   "name": "Pride and Prejudice",
+   "description": "Elizabeth Bennet is an unmarried woman and the second of five daughters of Mr and Mrs Bennet from Hertfordshire, near London. The Bennet home can only be inherited by males in the family, so the pressure is on for the daughters to marry well or risk losing everything. While out in society, Elizabeth interacts with single men like Mr Darcy, an outwardly, misunderstood curmudgeon.",
+   "genres": [
     "Drama"
    ],
-   "imdbRating": "6.5",
-   "released": "2026-10-09T00:00:00.000Z",
-   "writer": [
-    "Jeff Horwitz",
-    "Aaron Sorkin"
-   ],
-   "year": "2026",
-   "runtime": "113 min",
+   "releaseInfo": "2026",
+   "status": "Upcoming",
    "trailers": [
     {
-     "source": "R8ANzYpaZaY",
-     "type": "Trailer"
-    },
-    {
-     "source": "MfHEZw7Xw_c",
-     "type": "Trailer"
-    },
-    {
-     "source": "gM4LkaXwGuY",
+     "source": "KuRYRhP6kag",
      "type": "Trailer"
     }
    ],
-   "background": "https://images.metahub.space/background/medium/tt37510326/img",
-   "logo": "https://images.metahub.space/logo/medium/tt37510326/img",
-   "id": "tt37510326",
-   "genres": [
-    "Drama",
-    "Thriller"
-   ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "The Social Reckoning",
-     "ytId": "R8ANzYpaZaY"
-    },
-    {
-     "title": "The Social Reckoning",
-     "ytId": "MfHEZw7Xw_c"
-    },
-    {
-     "title": "The Social Reckoning",
-     "ytId": "gM4LkaXwGuY"
-    }
-   ],
-   "links": [
-    {
-     "name": "The Social Reckoning",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/the-social-reckoning-37510326"
-    },
-    {
-     "name": "Biography",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Biography"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
-    },
-    {
-     "name": "Billy Magnussen",
-     "category": "Cast",
-     "url": "stremio:///search?search=Billy%20Magnussen"
-    },
-    {
-     "name": "Betty Gilpin",
-     "category": "Cast",
-     "url": "stremio:///search?search=Betty%20Gilpin"
-    },
-    {
-     "name": "Jeremy Allen White",
-     "category": "Cast",
-     "url": "stremio:///search?search=Jeremy%20Allen%20White"
-    },
-    {
-     "name": "Jeff Horwitz",
-     "category": "Writers",
-     "url": "stremio:///search?search=Jeff%20Horwitz"
-    },
-    {
-     "name": "Aaron Sorkin",
-     "category": "Writers",
-     "url": "stremio:///search?search=Aaron%20Sorkin"
-    },
-    {
-     "name": "Aaron Sorkin",
-     "category": "Directors",
-     "url": "stremio:///search?search=Aaron%20Sorkin"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt37510326",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37510326.jpg"
-  },
-  {
-   "name": "Fall 2: Deadpoint",
    "cast": [
-    "Harriet Slater",
-    "Arsema Thomas",
-    "Tom Brittney"
+    "Emma Corrin",
+    "Jack Lowden",
+    "Olivia Colman"
    ],
-   "country": "Thailand, United Kingdom, United States",
-   "description": "Continuação do thriller de sobrevivência em altura, com novas personagens confrontadas com medo, isolamento e vertigem.",
-   "director": [
-    "Michael Spierig",
-    "Peter Spierig"
-   ],
-   "genre": [
-    "Adventure",
-    "Drama",
-    "Thriller"
-   ],
-   "imdbRating": "5.3",
-   "released": "2026-09-02T00:00:00.000Z",
-   "writer": [
-    "Jonathan Frank",
-    "Scott Mann"
-   ],
-   "year": "2026",
-   "runtime": "98 min",
-   "trailers": [
+   "credits_cast": [
     {
-     "source": "Krs0VDIjhmE",
-     "type": "Trailer"
+     "character": "Elizabeth Bennet",
+     "name": "Emma Corrin",
+     "profile_path": "/miSbXJBlq6S3dVvOr7OoNL4axW6.jpg",
+     "id": 2324569
     },
     {
-     "source": "Rsztt5qDj_A",
-     "type": "Trailer"
+     "character": "Mr Darcy",
+     "name": "Jack Lowden",
+     "profile_path": "/mQeiB35UBxjcO1D0pc8ZHKJW5dP.jpg",
+     "id": 1334638
+    },
+    {
+     "character": "Mrs Bennet",
+     "name": "Olivia Colman",
+     "profile_path": "/lawJUdbLb1YW0niaYjiVGR9IBG8.jpg",
+     "id": 39187
+    },
+    {
+     "character": "Mr Bennet",
+     "name": "Rufus Sewell",
+     "profile_path": "/yc2EWyg45GO03YqDttaEhjvegiE.jpg",
+     "id": 17328
+    },
+    {
+     "character": "Lady Catherine de Bourg",
+     "name": "Fiona Shaw",
+     "profile_path": "/8X7fZybxtwh2nTvYk6kjRYo9RIY.jpg",
+     "id": 10981
+    },
+    {
+     "character": "Mr Wickham",
+     "name": "Louis Partridge",
+     "profile_path": "/Q6X8fZQchv1gWjI9pWU58yZ0wb.jpg",
+     "id": 1558986
+    },
+    {
+     "character": "Charlotte Lucas",
+     "name": "Jasmine Blackborow",
+     "profile_path": "/4jbrrgJ2Em1fFe72alhavnDERja.jpg",
+     "id": 2375414
+    },
+    {
+     "character": "Mr Bingley",
+     "name": "Daryl McCormack",
+     "profile_path": "/uxBEREn7HCDzhSNJaFw8MPdvXxo.jpg",
+     "id": 1829245
+    },
+    {
+     "character": "Mr Collins",
+     "name": "Jamie Demetriou",
+     "profile_path": "/txvWmokZ7KytXO1Ke1GEWoAQ9to.jpg",
+     "id": 1470911
+    },
+    {
+     "character": "Mrs Long",
+     "name": "Ella Smith",
+     "profile_path": "/8RoDJCbeIQqiju6wmhWFL3qzmWm.jpg",
+     "id": 118036
     }
    ],
-   "background": "https://images.metahub.space/background/medium/tt31192372/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31192372/img",
-   "id": "tt31192372",
-   "genres": [
-    "Thriller"
-   ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
+   "credits_crew": [
     {
-     "title": "Fall 2: Deadpoint",
-     "ytId": "Krs0VDIjhmE"
-    },
-    {
-     "title": "Fall 2: Deadpoint",
-     "ytId": "Rsztt5qDj_A"
+     "department": "Production",
+     "job": "Producer",
+     "name": "Lisa Osborne",
+     "profile_path": null,
+     "id": 1244502
     }
    ],
-   "links": [
-    {
-     "name": "5.7",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt31192372"
-    },
-    {
-     "name": "Fall 2: Deadpoint",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/fall-2-deadpoint-31192372"
-    },
-    {
-     "name": "Adventure",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Adventure"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
-    },
-    {
-     "name": "Thriller",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Thriller"
-    },
-    {
-     "name": "Harriet Slater",
-     "category": "Cast",
-     "url": "stremio:///search?search=Harriet%20Slater"
-    },
-    {
-     "name": "Arsema Thomas",
-     "category": "Cast",
-     "url": "stremio:///search?search=Arsema%20Thomas"
-    },
-    {
-     "name": "Tom Brittney",
-     "category": "Cast",
-     "url": "stremio:///search?search=Tom%20Brittney"
-    },
-    {
-     "name": "Jonathan Frank",
-     "category": "Writers",
-     "url": "stremio:///search?search=Jonathan%20Frank"
-    },
-    {
-     "name": "Scott Mann",
-     "category": "Writers",
-     "url": "stremio:///search?search=Scott%20Mann"
-    },
-    {
-     "name": "Michael Spierig",
-     "category": "Directors",
-     "url": "stremio:///search?search=Michael%20Spierig"
-    },
-    {
-     "name": "Peter Spierig",
-     "category": "Directors",
-     "url": "stremio:///search?search=Peter%20Spierig"
-    }
-   ],
+   "director": [],
+   "language": "English",
+   "country": "United Kingdom",
    "behaviorHints": {
-    "defaultVideoId": "tt31192372",
-    "hasScheduledVideos": false
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
    },
-   "type": "movie",
+   "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31192372.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt36475261.jpg"
   }
  ]
 }
