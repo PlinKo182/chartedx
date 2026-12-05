@@ -181,14 +181,6 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt2044056.jpg"
   },
   {
-   "id": "tt23552982",
-   "type": "series",
-   "name": "U.S. Navy SEALs",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt23552982.jpg",
-   "imdbRating": "8.1"
-  },
-  {
    "id": "tt48343927",
    "logo": "https://live.metahub.space/logo/medium/tt48343927/img",
    "background": "https://live.metahub.space/background/medium/tt48343927/img",
@@ -242,7 +234,15 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt48343927.jpg",
-   "imdbRating": "5.8"
+   "imdbRating": "6.0"
+  },
+  {
+   "id": "tt23552982",
+   "type": "series",
+   "name": "U.S. Navy SEALs",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt23552982.jpg",
+   "imdbRating": "8.1"
   },
   {
    "id": "tt50986405",
@@ -290,7 +290,110 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50986405.jpg",
-   "imdbRating": "7.5"
+   "imdbRating": "7.6"
+  },
+  {
+   "awards": null,
+   "cast": [
+    "Travis Lively"
+   ],
+   "country": "United States",
+   "description": "A Six Hour Series for The Discovery Channel that follows 80 candidates of Class 234 and their efforts to become US NAVY SEALS. You WILL feel the pain after watching the physical and mental challenges these candidates are faced with.",
+   "director": null,
+   "dvdRelease": null,
+   "genre": [
+    "Documentary",
+    "Action"
+   ],
+   "imdbRating": "8.4",
+   "name": "Navy SEALs: BUDS Class 234",
+   "released": "2000-10-15T00:00:00.000Z",
+   "runtime": null,
+   "writer": null,
+   "year": "2000–2002",
+   "status": "Ended",
+   "background": "https://images.metahub.space/background/medium/tt0426761/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0426761/img",
+   "id": "tt0426761",
+   "genres": [
+    "Documentário"
+   ],
+   "releaseInfo": "2000",
+   "links": [
+    {
+     "name": "8.4",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt0426761"
+    },
+    {
+     "name": "Navy SEALs: BUDS Class 234",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/navy-seals-buds-class-234-0426761"
+    },
+    {
+     "name": "Documentary",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Documentary"
+    },
+    {
+     "name": "Action",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Action"
+    },
+    {
+     "name": "Travis Lively",
+     "category": "Cast",
+     "url": "stremio:///search?search=Travis%20Lively"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0426761.jpg"
+  },
+  {
+   "id": "tt33004920",
+   "logo": "https://live.metahub.space/logo/medium/tt33004920/img",
+   "background": "https://live.metahub.space/background/medium/tt33004920/img",
+   "name": "The Trials of Karen Read",
+   "description": "An accident, a deadly fight or an elaborate cover-up? This true-crime series digs into the murder trials of Karen Read that sparked viral conspiracies.",
+   "genres": [
+    "Crime",
+    "Documentário",
+    "Drama"
+   ],
+   "releaseInfo": "2026",
+   "status": "Upcoming",
+   "trailers": [
+    {
+     "source": "cya18nTNMzI",
+     "type": "Trailer"
+    }
+   ],
+   "cast": [
+    "Karen Read"
+   ],
+   "credits_cast": [
+    {
+     "character": "Self",
+     "name": "Karen Read",
+     "profile_path": null,
+     "id": 6590859
+    }
+   ],
+   "credits_crew": [],
+   "director": [],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt33004920.jpg",
+   "imdbRating": "6.3"
   },
   {
    "name": "Once Upon a Time in... Hollywood",
@@ -414,63 +517,68 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt7131622.jpg"
   },
   {
-   "id": "tt33004920",
-   "logo": "https://live.metahub.space/logo/medium/tt33004920/img",
-   "background": "https://live.metahub.space/background/medium/tt33004920/img",
-   "name": "The Trials of Karen Read",
-   "description": "An accident, a deadly fight or an elaborate cover-up? This true-crime series digs into the murder trials of Karen Read that sparked viral conspiracies.",
-   "genres": [
-    "Crime",
-    "Documentário",
-    "Drama"
-   ],
-   "releaseInfo": "2026",
-   "status": "Upcoming",
-   "trailers": [
-    {
-     "source": "cya18nTNMzI",
-     "type": "Trailer"
-    }
-   ],
-   "cast": [
-    "Karen Read"
-   ],
-   "credits_cast": [
-    {
-     "character": "Self",
-     "name": "Karen Read",
-     "profile_path": null,
-     "id": 6590859
-    }
-   ],
-   "credits_crew": [],
-   "director": [],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt33004920.jpg",
-   "imdbRating": "6.3"
-  },
-  {
-   "status": "Continuing",
-   "id": "tt52573030",
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "name": "The Art of Deception",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52573030.jpg",
-   "description": "Série documental em três partes sobre os crimes de Joanna Segelström, que comandou um esquema de pirâmide milionário sob a aparência de um império de galerias de arte na Polônia, Suécia, Espanha e Estados Unidos.",
-   "releaseInfo": "2026",
+   "id": "tt39132432",
+   "logo": "https://live.metahub.space/logo/medium/tt39132432/img",
+   "background": "https://live.metahub.space/background/medium/tt39132432/img",
+   "name": "Seized",
+   "description": "Documentário da HBO que examina a controversa operação policial contra o jornal de uma pequena cidade do Kansas, em 2023, sob o olhar de um jovem jornalista de Nova York e de um grupo variado de moradores da cidade.",
    "genres": [
     "Documentário"
    ],
-   "imdbRating": "6.2"
+   "releaseInfo": "2026",
+   "runtime": "94 min",
+   "trailers": [
+    {
+     "source": "jMkq-h5QF0g",
+     "type": "Trailer"
+    }
+   ],
+   "cast": [],
+   "credits_cast": [],
+   "credits_crew": [
+    {
+     "department": "Directing",
+     "job": "Director",
+     "name": "Sharon Liese",
+     "profile_path": null,
+     "id": 1573264
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Sasha Alpert",
+     "profile_path": null,
+     "id": 587824
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Paul Matyasovsky",
+     "profile_path": null,
+     "id": 2621804
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Sharon Liese",
+     "profile_path": null,
+     "id": 1573264
+    }
+   ],
+   "director": [
+    "Sharon Liese"
+   ],
+   "imdbRating": "7.3",
+   "language": "English",
+   "country": "United States",
+   "awards": "1 nomination total",
+   "behaviorHints": {
+    "defaultVideoId": "tt39132432",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39132432.jpg"
   },
   {
    "id": "tt45117594",
@@ -585,71 +693,7 @@
    "type": "movie",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt45117594.jpg",
-   "imdbRating": "7.9"
-  },
-  {
-   "id": "tt39132432",
-   "logo": "https://live.metahub.space/logo/medium/tt39132432/img",
-   "background": "https://live.metahub.space/background/medium/tt39132432/img",
-   "name": "Seized",
-   "description": "Documentário da HBO que examina a controversa operação policial contra o jornal de uma pequena cidade do Kansas, em 2023, sob o olhar de um jovem jornalista de Nova York e de um grupo variado de moradores da cidade.",
-   "genres": [
-    "Documentário"
-   ],
-   "releaseInfo": "2026",
-   "runtime": "94 min",
-   "trailers": [
-    {
-     "source": "jMkq-h5QF0g",
-     "type": "Trailer"
-    }
-   ],
-   "cast": [],
-   "credits_cast": [],
-   "credits_crew": [
-    {
-     "department": "Directing",
-     "job": "Director",
-     "name": "Sharon Liese",
-     "profile_path": null,
-     "id": 1573264
-    },
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "Sasha Alpert",
-     "profile_path": null,
-     "id": 587824
-    },
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "Paul Matyasovsky",
-     "profile_path": null,
-     "id": 2621804
-    },
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "Sharon Liese",
-     "profile_path": null,
-     "id": 1573264
-    }
-   ],
-   "director": [
-    "Sharon Liese"
-   ],
-   "imdbRating": "7.4",
-   "language": "English",
-   "country": "United States",
-   "awards": "1 nomination total",
-   "behaviorHints": {
-    "defaultVideoId": "tt39132432",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39132432.jpg"
+   "imdbRating": "7.8"
   }
  ]
 }

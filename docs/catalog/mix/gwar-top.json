@@ -223,7 +223,7 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50986405.jpg",
-   "imdbRating": "7.5"
+   "imdbRating": "7.6"
   },
   {
    "awards": "Nominated for 4 Oscars. 9 nominations total",
@@ -344,67 +344,58 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0073341.jpg"
   },
   {
-   "name": "Years and Years",
+   "name": "The Diplomat",
    "cast": [
-    "Anne Reid",
-    "Rory Kinnear",
-    "Jessica Hynes"
+    "Keri Russell",
+    "Rufus Sewell",
+    "David Gyasi"
    ],
    "country": "United Kingdom, United States",
-   "description": "“Years and Years” segue os Lyon, uma atarefada família de Manchester.",
-   "imdbRating": "8.2",
-   "released": "2019-06-24T00:00:00.000Z",
-   "year": "2019",
-   "status": "Ended",
-   "director": [],
+   "description": "Durante uma crise internacional, uma diplomata dos EUA concilia o seu trabalho como embaixadora no Reino Unido com o seu tenso casamento com um político conceituado.",
    "genre": [
     "Drama",
-    "Sci-Fi"
+    "Thriller"
    ],
+   "imdbRating": "8.1",
+   "released": "2023-04-20T00:00:00.000Z",
    "writer": [
-    "Russell T. Davies"
+    "Debora Cahn"
    ],
-   "runtime": "60 min",
-   "background": "https://images.metahub.space/background/medium/tt8694364/img",
-   "logo": "https://images.metahub.space/logo/medium/tt8694364/img",
-   "awards": "1 win & 17 nominations total",
+   "year": "2023–",
    "trailers": [
     {
-     "source": "SY41jhIP_xI",
-     "type": "Trailer"
-    },
-    {
-     "source": "lSOo4_7Pccg",
+     "source": "lV6sJlBbhPs",
      "type": "Trailer"
     }
    ],
-   "id": "tt8694364",
+   "director": [],
+   "runtime": "49 min",
+   "status": "Continuing",
+   "background": "https://images.metahub.space/background/medium/tt17491088/img",
+   "logo": "https://images.metahub.space/logo/medium/tt17491088/img",
+   "awards": "Nominated for 3 Primetime Emmys. 6 wins & 56 nominations total",
+   "id": "tt17491088",
    "genres": [
     "Drama",
-    "War & Politics",
-    "Sci-Fi & Fantasy"
+    "War & Politics"
    ],
-   "releaseInfo": "2019",
+   "releaseInfo": "2023",
    "trailerStreams": [
     {
-     "title": "Years and Years",
-     "ytId": "SY41jhIP_xI"
-    },
-    {
-     "title": "Years and Years",
-     "ytId": "lSOo4_7Pccg"
+     "title": "The Diplomat",
+     "ytId": "lV6sJlBbhPs"
     }
    ],
    "links": [
     {
-     "name": "8.3",
+     "name": "8.0",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt8694364"
+     "url": "https://imdb.com/title/tt17491088"
     },
     {
-     "name": "Years and Years",
+     "name": "The Diplomat",
      "category": "share",
-     "url": "https://www.strem.io/s/series/years-and-years-8694364"
+     "url": "https://www.strem.io/s/series/the-diplomat-17491088"
     },
     {
      "name": "Drama",
@@ -412,29 +403,29 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
     },
     {
-     "name": "Sci-Fi",
+     "name": "Thriller",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Sci-Fi"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Thriller"
     },
     {
-     "name": "Anne Reid",
+     "name": "Keri Russell",
      "category": "Cast",
-     "url": "stremio:///search?search=Anne%20Reid"
+     "url": "stremio:///search?search=Keri%20Russell"
     },
     {
-     "name": "Rory Kinnear",
+     "name": "Rufus Sewell",
      "category": "Cast",
-     "url": "stremio:///search?search=Rory%20Kinnear"
+     "url": "stremio:///search?search=Rufus%20Sewell"
     },
     {
-     "name": "Jessica Hynes",
+     "name": "David Gyasi",
      "category": "Cast",
-     "url": "stremio:///search?search=Jessica%20Hynes"
+     "url": "stremio:///search?search=David%20Gyasi"
     },
     {
-     "name": "Russell T. Davies",
+     "name": "Debora Cahn",
      "category": "Writers",
-     "url": "stremio:///search?search=Russell%20T.%20Davies"
+     "url": "stremio:///search?search=Debora%20Cahn"
     }
    ],
    "behaviorHints": {
@@ -443,7 +434,7 @@
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt8694364.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt17491088.jpg"
   },
   {
    "name": "The Great Escaper",
@@ -550,6 +541,108 @@
    "type": "movie",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt14124080.jpg"
+  },
+  {
+   "name": "Years and Years",
+   "cast": [
+    "Anne Reid",
+    "Rory Kinnear",
+    "Jessica Hynes"
+   ],
+   "country": "United Kingdom, United States",
+   "description": "“Years and Years” segue os Lyon, uma atarefada família de Manchester.",
+   "imdbRating": "8.2",
+   "released": "2019-06-24T00:00:00.000Z",
+   "year": "2019",
+   "status": "Ended",
+   "director": [],
+   "genre": [
+    "Drama",
+    "Sci-Fi"
+   ],
+   "writer": [
+    "Russell T. Davies"
+   ],
+   "runtime": "60 min",
+   "background": "https://images.metahub.space/background/medium/tt8694364/img",
+   "logo": "https://images.metahub.space/logo/medium/tt8694364/img",
+   "awards": "1 win & 17 nominations total",
+   "trailers": [
+    {
+     "source": "SY41jhIP_xI",
+     "type": "Trailer"
+    },
+    {
+     "source": "lSOo4_7Pccg",
+     "type": "Trailer"
+    }
+   ],
+   "id": "tt8694364",
+   "genres": [
+    "Drama",
+    "War & Politics",
+    "Sci-Fi & Fantasy"
+   ],
+   "releaseInfo": "2019",
+   "trailerStreams": [
+    {
+     "title": "Years and Years",
+     "ytId": "SY41jhIP_xI"
+    },
+    {
+     "title": "Years and Years",
+     "ytId": "lSOo4_7Pccg"
+    }
+   ],
+   "links": [
+    {
+     "name": "8.3",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt8694364"
+    },
+    {
+     "name": "Years and Years",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/years-and-years-8694364"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
+    },
+    {
+     "name": "Sci-Fi",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Sci-Fi"
+    },
+    {
+     "name": "Anne Reid",
+     "category": "Cast",
+     "url": "stremio:///search?search=Anne%20Reid"
+    },
+    {
+     "name": "Rory Kinnear",
+     "category": "Cast",
+     "url": "stremio:///search?search=Rory%20Kinnear"
+    },
+    {
+     "name": "Jessica Hynes",
+     "category": "Cast",
+     "url": "stremio:///search?search=Jessica%20Hynes"
+    },
+    {
+     "name": "Russell T. Davies",
+     "category": "Writers",
+     "url": "stremio:///search?search=Russell%20T.%20Davies"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt8694364.jpg"
   },
   {
    "awards": "Nominated for 1 BAFTA Award. 1 nomination total",
@@ -769,123 +862,6 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt7772588.jpg"
-  },
-  {
-   "name": "Warfare",
-   "cast": [
-    "D&apos;Pharaoh Woon-A-Tai",
-    "Will Poulter",
-    "Cosmo Jarvis"
-   ],
-   "country": "United States, United Kingdom",
-   "description": "Uma missão de vigilância das forças especiais da Marinha dos EUA resulta numa emboscada em território inimigo no Iraque.",
-   "director": [
-    "Alex Garland",
-    "Ray Mendoza"
-   ],
-   "genre": [
-    "Action",
-    "Drama",
-    "War"
-   ],
-   "imdbRating": "7.1",
-   "released": "2025-04-11T00:00:00.000Z",
-   "writer": [
-    "Ray Mendoza",
-    "Alex Garland"
-   ],
-   "year": "2025",
-   "runtime": "95 min",
-   "trailers": [
-    {
-     "source": "JER0Fkyy3tw",
-     "type": "Trailer"
-    }
-   ],
-   "background": "https://images.metahub.space/background/medium/tt31434639/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31434639/img",
-   "awards": "Nominated for 1 BAFTA Award. 7 wins & 30 nominations total",
-   "id": "tt31434639",
-   "genres": [
-    "Guerra",
-    "Ação"
-   ],
-   "releaseInfo": "2025",
-   "trailerStreams": [
-    {
-     "title": "Warfare",
-     "ytId": "JER0Fkyy3tw"
-    }
-   ],
-   "links": [
-    {
-     "name": "7.1",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt31434639"
-    },
-    {
-     "name": "Warfare",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/warfare-31434639"
-    },
-    {
-     "name": "Action",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
-    },
-    {
-     "name": "War",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=War"
-    },
-    {
-     "name": "D&apos;Pharaoh Woon-A-Tai",
-     "category": "Cast",
-     "url": "stremio:///search?search=D%26apos%3BPharaoh%20Woon-A-Tai"
-    },
-    {
-     "name": "Will Poulter",
-     "category": "Cast",
-     "url": "stremio:///search?search=Will%20Poulter"
-    },
-    {
-     "name": "Cosmo Jarvis",
-     "category": "Cast",
-     "url": "stremio:///search?search=Cosmo%20Jarvis"
-    },
-    {
-     "name": "Ray Mendoza",
-     "category": "Writers",
-     "url": "stremio:///search?search=Ray%20Mendoza"
-    },
-    {
-     "name": "Alex Garland",
-     "category": "Writers",
-     "url": "stremio:///search?search=Alex%20Garland"
-    },
-    {
-     "name": "Alex Garland",
-     "category": "Directors",
-     "url": "stremio:///search?search=Alex%20Garland"
-    },
-    {
-     "name": "Ray Mendoza",
-     "category": "Directors",
-     "url": "stremio:///search?search=Ray%20Mendoza"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt31434639",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31434639.jpg"
   },
   {
    "awards": "Won 6 Primetime Emmys. 34 wins & 26 nominations total",
