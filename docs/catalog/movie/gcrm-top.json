@@ -1025,67 +1025,127 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt1527793.jpg"
   },
   {
-   "name": "The Gallerist",
-   "country": "United States",
-   "description": "Desesperada por salvar a sua carreira, uma galerista oportunista faz passar um cadáver por uma obra de arte na Art Basel Miami, atraindo a atenção de influenciadores e da polícia.",
+   "name": "The Poison Rose",
+   "country": "Italy, United States",
+   "description": "A história de Carson Philips, uma antiga estrela do futebol americano que agora sobrevive como detective privado. Após aceitar o banal caso do desaparecimento de uma pessoa, é obrigado a regressar à sua terra natal, onde se vê envolvido numa complexa rede de crimes e assassinatos.  Quando descobre que a filha é um dos principais suspeitos, será forçado a entrar nos segredos mais perigosos e obscuros da cidade, para conseguir provar que ela é inocente.",
+   "director": [
+    "Francesco Cinquemani",
+    "George Gallo"
+   ],
    "genre": [
+    "Crime",
+    "Mystery",
     "Thriller"
    ],
-   "imdbRating": "5.1",
-   "released": null,
-   "year": "2026",
-   "runtime": "94 min",
+   "imdbRating": "4.8",
+   "released": "2020-09-11T00:00:00.000Z",
+   "writer": [
+    "Francesco Cinquemani",
+    "Luca Giliberto",
+    "Richard Salvatore"
+   ],
+   "year": "2020",
    "trailers": [
     {
-     "source": "2ZW9QDB_PHA",
+     "source": "a-EiwzB_DBg",
      "type": "Trailer"
     }
    ],
    "cast": [
-    "Natalie Portman",
-    "Jenna Ortega",
-    "Youssef Kerkour",
-    "Zach Galifianakis",
-    "Da'Vine Joy Randolph",
-    "Lucie Fleming",
-    "Ciaran Cresswell",
-    "Lexie Baker"
+    "John Travolta",
+    "Morgan Freeman",
+    "Brendan Fraser"
    ],
-   "director": [],
-   "writer": [],
-   "logo": "https://images.metahub.space/logo/medium/tt34382912/img",
-   "background": "https://images.metahub.space/background/medium/tt34382912/img",
-   "id": "tt34382912",
+   "background": "https://images.metahub.space/background/medium/tt5862166/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5862166/img",
+   "dvdRelease": "2019-05-24T00:00:00.000Z",
+   "runtime": "98 min",
+   "id": "tt5862166",
    "genres": [
-    "Comédia",
-    "Drama"
+    "Thriller",
+    "Crime"
    ],
-   "releaseInfo": "2026",
+   "releaseInfo": "2019",
    "trailerStreams": [
     {
-     "title": "The Gallerist",
-     "ytId": "2ZW9QDB_PHA"
+     "title": "The Poison Rose",
+     "ytId": "a-EiwzB_DBg"
     }
    ],
    "links": [
     {
-     "name": "The Gallerist",
+     "name": "4.8",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt5862166"
+    },
+    {
+     "name": "The Poison Rose",
      "category": "share",
-     "url": "https://www.strem.io/s/movie/the-gallerist-34382912"
+     "url": "https://www.strem.io/s/movie/the-poison-rose-5862166"
+    },
+    {
+     "name": "Crime",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Crime"
+    },
+    {
+     "name": "Mystery",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Mystery"
     },
     {
      "name": "Thriller",
      "category": "Genres",
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Thriller"
+    },
+    {
+     "name": "John Travolta",
+     "category": "Cast",
+     "url": "stremio:///search?search=John%20Travolta"
+    },
+    {
+     "name": "Morgan Freeman",
+     "category": "Cast",
+     "url": "stremio:///search?search=Morgan%20Freeman"
+    },
+    {
+     "name": "Brendan Fraser",
+     "category": "Cast",
+     "url": "stremio:///search?search=Brendan%20Fraser"
+    },
+    {
+     "name": "Francesco Cinquemani",
+     "category": "Writers",
+     "url": "stremio:///search?search=Francesco%20Cinquemani"
+    },
+    {
+     "name": "Luca Giliberto",
+     "category": "Writers",
+     "url": "stremio:///search?search=Luca%20Giliberto"
+    },
+    {
+     "name": "Richard Salvatore",
+     "category": "Writers",
+     "url": "stremio:///search?search=Richard%20Salvatore"
+    },
+    {
+     "name": "Francesco Cinquemani",
+     "category": "Directors",
+     "url": "stremio:///search?search=Francesco%20Cinquemani"
+    },
+    {
+     "name": "George Gallo",
+     "category": "Directors",
+     "url": "stremio:///search?search=George%20Gallo"
     }
    ],
    "behaviorHints": {
-    "defaultVideoId": "tt34382912",
+    "defaultVideoId": "tt5862166",
     "hasScheduledVideos": false
    },
    "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt34382912.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt5862166.jpg"
   }
  ]
 }
