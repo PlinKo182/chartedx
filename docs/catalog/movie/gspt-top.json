@@ -238,66 +238,195 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt5580036.jpg"
   },
   {
-   "name": "Marty Supreme",
+   "awards": "3 nominations total",
    "cast": [
-    "Timothée Chalamet",
-    "Gwyneth Paltrow",
-    "Odessa A&apos;zion"
+    "Kevin James",
+    "Salma Hayek",
+    "Henry Winkler"
    ],
-   "country": "United States, Finland",
-   "description": "Ambientado no mundo da cultura do ténis de mesa dos anos 1950. Marty Mauser, um jovem com um sonho que ninguém respeita, vai ao inferno e volta em busca da grandeza.",
+   "country": "United States, Canada",
+   "description": "Scott Voss, antigo praticante universitário de Luta Livre, é agora um apático professor de liceu de 42 anos. Quando cortes orçamentais ameaçam cancelar alguns dos programas escolares e prescindir dos serviços do professor de Música, Scott cria um esquema para arranjar dinheiro, fazendo um part-time como lutador de artes marciais bem variadas. Toda a gente pensa que Scott está louco - em especial a enfermeira da escola, Bella. Mas na sua missão, Scott conquista algo que nunca esperou, inspirando os seus alunos e tornando-se um fenómeno que se propaga a toda a escola.",
    "director": [
-    "Josh Safdie"
+    "Frank Coraci"
    ],
+   "dvdRelease": "2014-09-07T00:00:00.000Z",
    "genre": [
+    "Action",
     "Comedy",
-    "Drama",
     "Sport"
    ],
-   "imdbRating": "7.5",
-   "released": "2025-12-25T00:00:00.000Z",
-   "writer": [
-    "Ronald Bronstein",
-    "Josh Safdie"
-   ],
-   "year": "2025",
-   "runtime": "150 min",
-   "background": "https://images.metahub.space/background/medium/tt32916440/img",
-   "logo": "https://images.metahub.space/logo/medium/tt32916440/img",
+   "imdbRating": "6.4",
+   "name": "Here Comes the Boom",
+   "released": "2012-10-12T00:00:00.000Z",
+   "runtime": "105 min",
    "trailers": [
     {
-     "source": "s9gSuKaKcqM",
+     "source": "fkgdeh_hzQs",
+     "type": "Trailer"
+    },
+    {
+     "source": "M4L6ruTF5qE",
      "type": "Trailer"
     }
    ],
-   "awards": "Nominated for 9 Oscars. 44 wins & 302 nominations total",
-   "id": "tt32916440",
-   "genres": [
-    "Drama",
-    "Thriller"
+   "writer": [
+    "Allan Loeb",
+    "Kevin James",
+    "Rock Reuben"
    ],
-   "releaseInfo": "2025",
+   "year": "2012",
+   "background": "https://images.metahub.space/background/medium/tt1648179/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1648179/img",
+   "id": "tt1648179",
+   "genres": [
+    "Comédia",
+    "Ação",
+    "Drama"
+   ],
+   "releaseInfo": "2012",
    "trailerStreams": [
     {
-     "title": "Marty Supreme",
-     "ytId": "s9gSuKaKcqM"
+     "title": "Here Comes the Boom",
+     "ytId": "fkgdeh_hzQs"
+    },
+    {
+     "title": "Here Comes the Boom",
+     "ytId": "M4L6ruTF5qE"
     }
    ],
    "links": [
     {
-     "name": "7.5",
+     "name": "6.4",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt32916440"
+     "url": "https://imdb.com/title/tt1648179"
     },
     {
-     "name": "Marty Supreme",
+     "name": "Here Comes the Boom",
      "category": "share",
-     "url": "https://www.strem.io/s/movie/marty-supreme-32916440"
+     "url": "https://www.strem.io/s/movie/here-comes-the-boom-1648179"
+    },
+    {
+     "name": "Action",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
     },
     {
      "name": "Comedy",
      "category": "Genres",
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
+    },
+    {
+     "name": "Sport",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Sport"
+    },
+    {
+     "name": "Kevin James",
+     "category": "Cast",
+     "url": "stremio:///search?search=Kevin%20James"
+    },
+    {
+     "name": "Salma Hayek",
+     "category": "Cast",
+     "url": "stremio:///search?search=Salma%20Hayek"
+    },
+    {
+     "name": "Henry Winkler",
+     "category": "Cast",
+     "url": "stremio:///search?search=Henry%20Winkler"
+    },
+    {
+     "name": "Allan Loeb",
+     "category": "Writers",
+     "url": "stremio:///search?search=Allan%20Loeb"
+    },
+    {
+     "name": "Kevin James",
+     "category": "Writers",
+     "url": "stremio:///search?search=Kevin%20James"
+    },
+    {
+     "name": "Rock Reuben",
+     "category": "Writers",
+     "url": "stremio:///search?search=Rock%20Reuben"
+    },
+    {
+     "name": "Frank Coraci",
+     "category": "Directors",
+     "url": "stremio:///search?search=Frank%20Coraci"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt1648179",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt1648179.jpg"
+  },
+  {
+   "awards": "4 nominations total",
+   "cast": [
+    "Sylvester Stallone",
+    "Antonio Tarver",
+    "Milo Ventimiglia"
+   ],
+   "country": "United States",
+   "description": "Quando sai derrotado de um combate virtual, altamente publicitado, contra o ex-campeão Rocky Balboa, o actual campeão de pesos-pesados Mason Dixon retalia, desafiando o grande italiano para um combate de 10 rounds, transmitido a nível nacional. Para surpresa do seu filho e seus amigos, Rocky aceita sair da sua reforma e enfrentar um adversário mais rápido, mais forte e trinta anos mais novo. Com a estatística contra ele, Rocky acaba por levar Dixon até ao maior, mais violento e agressivo combate na história do boxing.",
+   "director": [
+    "Sylvester Stallone"
+   ],
+   "dvdRelease": "2015-10-31T00:00:00.000Z",
+   "genre": [
+    "Drama",
+    "Sport"
+   ],
+   "imdbRating": "7.1",
+   "name": "Rocky Balboa",
+   "released": "2006-12-20T00:00:00.000Z",
+   "runtime": "102 min",
+   "trailers": [
+    {
+     "source": "K_z4bNupt1A",
+     "type": "Trailer"
+    },
+    {
+     "source": "8tab8fK2_3w",
+     "type": "Trailer"
+    }
+   ],
+   "writer": [
+    "Sylvester Stallone"
+   ],
+   "year": "2006",
+   "background": "https://images.metahub.space/background/medium/tt0479143/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0479143/img",
+   "id": "tt0479143",
+   "genres": [
+    "Drama",
+    "Ação"
+   ],
+   "releaseInfo": "2006",
+   "trailerStreams": [
+    {
+     "title": "Rocky Balboa",
+     "ytId": "K_z4bNupt1A"
+    },
+    {
+     "title": "Rocky Balboa",
+     "ytId": "8tab8fK2_3w"
+    }
+   ],
+   "links": [
+    {
+     "name": "7.1",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt0479143"
+    },
+    {
+     "name": "Rocky Balboa",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/rocky-balboa-0479143"
     },
     {
      "name": "Drama",
@@ -310,43 +439,38 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Sport"
     },
     {
-     "name": "Timothée Chalamet",
+     "name": "Sylvester Stallone",
      "category": "Cast",
-     "url": "stremio:///search?search=Timoth%C3%A9e%20Chalamet"
+     "url": "stremio:///search?search=Sylvester%20Stallone"
     },
     {
-     "name": "Gwyneth Paltrow",
+     "name": "Antonio Tarver",
      "category": "Cast",
-     "url": "stremio:///search?search=Gwyneth%20Paltrow"
+     "url": "stremio:///search?search=Antonio%20Tarver"
     },
     {
-     "name": "Odessa A&apos;zion",
+     "name": "Milo Ventimiglia",
      "category": "Cast",
-     "url": "stremio:///search?search=Odessa%20A%26apos%3Bzion"
+     "url": "stremio:///search?search=Milo%20Ventimiglia"
     },
     {
-     "name": "Ronald Bronstein",
+     "name": "Sylvester Stallone",
      "category": "Writers",
-     "url": "stremio:///search?search=Ronald%20Bronstein"
+     "url": "stremio:///search?search=Sylvester%20Stallone"
     },
     {
-     "name": "Josh Safdie",
-     "category": "Writers",
-     "url": "stremio:///search?search=Josh%20Safdie"
-    },
-    {
-     "name": "Josh Safdie",
+     "name": "Sylvester Stallone",
      "category": "Directors",
-     "url": "stremio:///search?search=Josh%20Safdie"
+     "url": "stremio:///search?search=Sylvester%20Stallone"
     }
    ],
    "behaviorHints": {
-    "defaultVideoId": "tt32916440",
+    "defaultVideoId": "tt0479143",
     "hasScheduledVideos": false
    },
    "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt32916440.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0479143.jpg"
   },
   {
    "name": "F1: The Movie",
@@ -609,68 +733,66 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0075148.jpg"
   },
   {
-   "awards": "4 nominations total",
+   "name": "Marty Supreme",
    "cast": [
-    "Sylvester Stallone",
-    "Antonio Tarver",
-    "Milo Ventimiglia"
+    "Timothée Chalamet",
+    "Gwyneth Paltrow",
+    "Odessa A&apos;zion"
    ],
-   "country": "United States",
-   "description": "Quando sai derrotado de um combate virtual, altamente publicitado, contra o ex-campeão Rocky Balboa, o actual campeão de pesos-pesados Mason Dixon retalia, desafiando o grande italiano para um combate de 10 rounds, transmitido a nível nacional. Para surpresa do seu filho e seus amigos, Rocky aceita sair da sua reforma e enfrentar um adversário mais rápido, mais forte e trinta anos mais novo. Com a estatística contra ele, Rocky acaba por levar Dixon até ao maior, mais violento e agressivo combate na história do boxing.",
+   "country": "United States, Finland",
+   "description": "Ambientado no mundo da cultura do ténis de mesa dos anos 1950. Marty Mauser, um jovem com um sonho que ninguém respeita, vai ao inferno e volta em busca da grandeza.",
    "director": [
-    "Sylvester Stallone"
+    "Josh Safdie"
    ],
-   "dvdRelease": "2015-10-31T00:00:00.000Z",
    "genre": [
+    "Comedy",
     "Drama",
     "Sport"
    ],
-   "imdbRating": "7.1",
-   "name": "Rocky Balboa",
-   "released": "2006-12-20T00:00:00.000Z",
-   "runtime": "102 min",
+   "imdbRating": "7.5",
+   "released": "2025-12-25T00:00:00.000Z",
+   "writer": [
+    "Ronald Bronstein",
+    "Josh Safdie"
+   ],
+   "year": "2025",
+   "runtime": "150 min",
+   "background": "https://images.metahub.space/background/medium/tt32916440/img",
+   "logo": "https://images.metahub.space/logo/medium/tt32916440/img",
    "trailers": [
     {
-     "source": "K_z4bNupt1A",
-     "type": "Trailer"
-    },
-    {
-     "source": "8tab8fK2_3w",
+     "source": "s9gSuKaKcqM",
      "type": "Trailer"
     }
    ],
-   "writer": [
-    "Sylvester Stallone"
-   ],
-   "year": "2006",
-   "background": "https://images.metahub.space/background/medium/tt0479143/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0479143/img",
-   "id": "tt0479143",
+   "awards": "Nominated for 9 Oscars. 44 wins & 302 nominations total",
+   "id": "tt32916440",
    "genres": [
     "Drama",
-    "Ação"
+    "Thriller"
    ],
-   "releaseInfo": "2006",
+   "releaseInfo": "2025",
    "trailerStreams": [
     {
-     "title": "Rocky Balboa",
-     "ytId": "K_z4bNupt1A"
-    },
-    {
-     "title": "Rocky Balboa",
-     "ytId": "8tab8fK2_3w"
+     "title": "Marty Supreme",
+     "ytId": "s9gSuKaKcqM"
     }
    ],
    "links": [
     {
-     "name": "7.1",
+     "name": "7.5",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt0479143"
+     "url": "https://imdb.com/title/tt32916440"
     },
     {
-     "name": "Rocky Balboa",
+     "name": "Marty Supreme",
      "category": "share",
-     "url": "https://www.strem.io/s/movie/rocky-balboa-0479143"
+     "url": "https://www.strem.io/s/movie/marty-supreme-32916440"
+    },
+    {
+     "name": "Comedy",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
     },
     {
      "name": "Drama",
@@ -683,38 +805,200 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Sport"
     },
     {
-     "name": "Sylvester Stallone",
+     "name": "Timothée Chalamet",
      "category": "Cast",
-     "url": "stremio:///search?search=Sylvester%20Stallone"
+     "url": "stremio:///search?search=Timoth%C3%A9e%20Chalamet"
     },
     {
-     "name": "Antonio Tarver",
+     "name": "Gwyneth Paltrow",
      "category": "Cast",
-     "url": "stremio:///search?search=Antonio%20Tarver"
+     "url": "stremio:///search?search=Gwyneth%20Paltrow"
     },
     {
-     "name": "Milo Ventimiglia",
+     "name": "Odessa A&apos;zion",
      "category": "Cast",
-     "url": "stremio:///search?search=Milo%20Ventimiglia"
+     "url": "stremio:///search?search=Odessa%20A%26apos%3Bzion"
     },
     {
-     "name": "Sylvester Stallone",
+     "name": "Ronald Bronstein",
      "category": "Writers",
-     "url": "stremio:///search?search=Sylvester%20Stallone"
+     "url": "stremio:///search?search=Ronald%20Bronstein"
     },
     {
-     "name": "Sylvester Stallone",
+     "name": "Josh Safdie",
+     "category": "Writers",
+     "url": "stremio:///search?search=Josh%20Safdie"
+    },
+    {
+     "name": "Josh Safdie",
      "category": "Directors",
-     "url": "stremio:///search?search=Sylvester%20Stallone"
+     "url": "stremio:///search?search=Josh%20Safdie"
     }
    ],
    "behaviorHints": {
-    "defaultVideoId": "tt0479143",
+    "defaultVideoId": "tt32916440",
     "hasScheduledVideos": false
    },
    "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0479143.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt32916440.jpg"
+  },
+  {
+   "id": "tt24818230",
+   "logo": "https://live.metahub.space/logo/medium/tt24818230/img",
+   "background": "https://live.metahub.space/background/medium/tt24818230/img",
+   "name": "Madden",
+   "description": "Relata o percurso incrível de John Madden ao lado do seu melhor amigo e figura verdadeiramente singular, Al Davis — desde uma parceria com os Raiders que culminou na conquista de um Super Bowl, passando pela sua afirmação como a voz mais reconhecível do futebol americano, até à criação da série de videojogos Madden NFL, de alcance mundial.",
+   "genres": [
+    "Drama",
+    "História"
+   ],
+   "releaseInfo": "2026",
+   "runtime": "110 min",
+   "trailers": [
+    {
+     "source": "xzh7HzLXXpk",
+     "type": "Trailer"
+    }
+   ],
+   "cast": [
+    "Nicolas Cage",
+    "Christian Bale",
+    "John Mulaney"
+   ],
+   "credits_cast": [
+    {
+     "character": "John Madden",
+     "name": "Nicolas Cage",
+     "profile_path": "/y1RtezurZYveYkVNRht7CwEgSYY.jpg",
+     "id": 2963
+    },
+    {
+     "character": "Al Davis",
+     "name": "Christian Bale",
+     "profile_path": "/7Pxez9J8fuPd2Mn9kex13YALrCQ.jpg",
+     "id": 3894
+    },
+    {
+     "character": "Trip Hawkins",
+     "name": "John Mulaney",
+     "profile_path": "/i3dGv3WoIONVLSlOpW4NIaT8Fs2.jpg",
+     "id": 933558
+    },
+    {
+     "character": "Virginia Madden",
+     "name": "Kathryn Hahn",
+     "profile_path": "/9sVllAKfEls3SJD3GoPm2JEZoa5.jpg",
+     "id": 17696
+    },
+    {
+     "character": "Carol Davis",
+     "name": "Sienna Miller",
+     "profile_path": "/lq2mEeDbL98bSz0H7xcHA3F2Rrb.jpg",
+     "id": 23459
+    },
+    {
+     "character": "",
+     "name": "Shane Gillis",
+     "profile_path": "/ijRXBDjfazwne2jxjWEaaWqPw2.jpg",
+     "id": 3231008
+    },
+    {
+     "character": "",
+     "name": "Sergio Duque",
+     "profile_path": "/4eqMzJUTpAnE6MCM9tj1ustTFTn.jpg",
+     "id": 3138960
+    },
+    {
+     "character": "Trainer Tony",
+     "name": "David Lengel",
+     "profile_path": "/paRZPvkTXF3oc1UbHTFB2syEe9M.jpg",
+     "id": 118236
+    },
+    {
+     "character": "Neighbor",
+     "name": "Shawn Alexander Thompson",
+     "profile_path": "/iFkEg38hL9We4PqCQiAC1mhKkG2.jpg",
+     "id": 3037265
+    },
+    {
+     "character": "Football Player",
+     "name": "Hasani Vibez Comer",
+     "profile_path": "/zZSOP3WrKF6Fv3b7Ylr9TsXSnEY.jpg",
+     "id": 5387161
+    }
+   ],
+   "credits_crew": [
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Jason Blumenthal",
+     "profile_path": "/jKQVixsfqCctzgoj4BhSkfFZgwZ.jpg",
+     "id": 51613
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Steve Tisch",
+     "profile_path": "/1qXa4o8gSQqxXSRp0X0lvRM018O.jpg",
+     "id": 29
+    },
+    {
+     "department": "Directing",
+     "job": "Director",
+     "name": "David O. Russell",
+     "profile_path": "/ve5hLHeUc3bi3yT25VKuPejfrMg.jpg",
+     "id": 17883
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Todd Black",
+     "profile_path": "/9FlceLtsRtPZRgTjzEMxGuVkVXq.jpg",
+     "id": 51612
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Jonathan Shukat",
+     "profile_path": null,
+     "id": 3119851
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "David O. Russell",
+     "profile_path": "/ve5hLHeUc3bi3yT25VKuPejfrMg.jpg",
+     "id": 17883
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Matthew Budman",
+     "profile_path": null,
+     "id": 1279645
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Colin Wilson",
+     "profile_path": null,
+     "id": 490
+    }
+   ],
+   "director": [
+    "David O. Russell"
+   ],
+   "language": "English",
+   "country": "United States",
+   "behaviorHints": {
+    "defaultVideoId": "tt24818230",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt24818230.jpg",
+   "imdbRating": "5.5"
   },
   {
    "awards": "Nominated for 1 Oscar. 2 wins & 6 nominations total",
@@ -952,263 +1236,6 @@
    "type": "movie",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0083284.jpg"
-  },
-  {
-   "id": "tt24818230",
-   "logo": "https://live.metahub.space/logo/medium/tt24818230/img",
-   "background": "https://live.metahub.space/background/medium/tt24818230/img",
-   "name": "Madden",
-   "description": "Relata o percurso incrível de John Madden ao lado do seu melhor amigo e figura verdadeiramente singular, Al Davis — desde uma parceria com os Raiders que culminou na conquista de um Super Bowl, passando pela sua afirmação como a voz mais reconhecível do futebol americano, até à criação da série de videojogos Madden NFL, de alcance mundial.",
-   "genres": [
-    "Drama",
-    "História"
-   ],
-   "releaseInfo": "2026",
-   "runtime": "110 min",
-   "trailers": [
-    {
-     "source": "xzh7HzLXXpk",
-     "type": "Trailer"
-    }
-   ],
-   "cast": [
-    "Nicolas Cage",
-    "Christian Bale",
-    "John Mulaney"
-   ],
-   "credits_cast": [
-    {
-     "character": "John Madden",
-     "name": "Nicolas Cage",
-     "profile_path": "/y1RtezurZYveYkVNRht7CwEgSYY.jpg",
-     "id": 2963
-    },
-    {
-     "character": "Al Davis",
-     "name": "Christian Bale",
-     "profile_path": "/7Pxez9J8fuPd2Mn9kex13YALrCQ.jpg",
-     "id": 3894
-    },
-    {
-     "character": "Trip Hawkins",
-     "name": "John Mulaney",
-     "profile_path": "/i3dGv3WoIONVLSlOpW4NIaT8Fs2.jpg",
-     "id": 933558
-    },
-    {
-     "character": "Virginia Madden",
-     "name": "Kathryn Hahn",
-     "profile_path": "/9sVllAKfEls3SJD3GoPm2JEZoa5.jpg",
-     "id": 17696
-    },
-    {
-     "character": "Carol Davis",
-     "name": "Sienna Miller",
-     "profile_path": "/lq2mEeDbL98bSz0H7xcHA3F2Rrb.jpg",
-     "id": 23459
-    },
-    {
-     "character": "",
-     "name": "Shane Gillis",
-     "profile_path": "/ijRXBDjfazwne2jxjWEaaWqPw2.jpg",
-     "id": 3231008
-    },
-    {
-     "character": "",
-     "name": "Sergio Duque",
-     "profile_path": "/4eqMzJUTpAnE6MCM9tj1ustTFTn.jpg",
-     "id": 3138960
-    },
-    {
-     "character": "Trainer Tony",
-     "name": "David Lengel",
-     "profile_path": "/paRZPvkTXF3oc1UbHTFB2syEe9M.jpg",
-     "id": 118236
-    },
-    {
-     "character": "Neighbor",
-     "name": "Shawn Alexander Thompson",
-     "profile_path": "/iFkEg38hL9We4PqCQiAC1mhKkG2.jpg",
-     "id": 3037265
-    },
-    {
-     "character": "Football Player",
-     "name": "Hasani Vibez Comer",
-     "profile_path": "/zZSOP3WrKF6Fv3b7Ylr9TsXSnEY.jpg",
-     "id": 5387161
-    }
-   ],
-   "credits_crew": [
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "Jason Blumenthal",
-     "profile_path": "/jKQVixsfqCctzgoj4BhSkfFZgwZ.jpg",
-     "id": 51613
-    },
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "Steve Tisch",
-     "profile_path": "/1qXa4o8gSQqxXSRp0X0lvRM018O.jpg",
-     "id": 29
-    },
-    {
-     "department": "Directing",
-     "job": "Director",
-     "name": "David O. Russell",
-     "profile_path": "/ve5hLHeUc3bi3yT25VKuPejfrMg.jpg",
-     "id": 17883
-    },
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "Todd Black",
-     "profile_path": "/9FlceLtsRtPZRgTjzEMxGuVkVXq.jpg",
-     "id": 51612
-    },
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "Jonathan Shukat",
-     "profile_path": null,
-     "id": 3119851
-    },
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "David O. Russell",
-     "profile_path": "/ve5hLHeUc3bi3yT25VKuPejfrMg.jpg",
-     "id": 17883
-    },
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "Matthew Budman",
-     "profile_path": null,
-     "id": 1279645
-    },
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "Colin Wilson",
-     "profile_path": null,
-     "id": 490
-    }
-   ],
-   "director": [
-    "David O. Russell"
-   ],
-   "language": "English",
-   "country": "United States",
-   "behaviorHints": {
-    "defaultVideoId": "tt24818230",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt24818230.jpg",
-   "imdbRating": "5.5"
-  },
-  {
-   "awards": "Nominated for 1 Oscar. 3 wins & 9 nominations total",
-   "cast": [
-    "Sylvester Stallone",
-    "Talia Shire",
-    "Burt Young"
-   ],
-   "country": "United States",
-   "description": "Três anos depois e vencedor de dez combates consecutivos após a derrota de Apollo Creed, do qual se tornou amigo, Rocky Balboa é adorado por milhões de fãs. Porém, no combate pelo título mundial com o poderoso Clubber Lang, que acidentalmente provoca a morte do seu treinador, Rocky sofre um humilhante knockout e decide abandonar as luvas. Mas Apollo Creed encoraja-o e começa a treiná-lo para um acerto de contas com Lang e recuperar o título de volta.",
-   "director": [
-    "Sylvester Stallone"
-   ],
-   "dvdRelease": "2015-10-31T00:00:00.000Z",
-   "genre": [
-    "Drama",
-    "Sport"
-   ],
-   "imdbRating": "6.9",
-   "name": "Rocky III",
-   "released": "1982-05-28T00:00:00.000Z",
-   "runtime": "100 min",
-   "trailers": [
-    {
-     "source": "o7vbDPUMWDc",
-     "type": "Trailer"
-    }
-   ],
-   "writer": [
-    "Sylvester Stallone"
-   ],
-   "year": "1982",
-   "background": "https://images.metahub.space/background/medium/tt0084602/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0084602/img",
-   "id": "tt0084602",
-   "genres": [
-    "Drama",
-    "Ação"
-   ],
-   "releaseInfo": "1982",
-   "trailerStreams": [
-    {
-     "title": "Rocky III",
-     "ytId": "o7vbDPUMWDc"
-    }
-   ],
-   "links": [
-    {
-     "name": "6.9",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt0084602"
-    },
-    {
-     "name": "Rocky III",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/rocky-iii-0084602"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
-    },
-    {
-     "name": "Sport",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Sport"
-    },
-    {
-     "name": "Sylvester Stallone",
-     "category": "Cast",
-     "url": "stremio:///search?search=Sylvester%20Stallone"
-    },
-    {
-     "name": "Talia Shire",
-     "category": "Cast",
-     "url": "stremio:///search?search=Talia%20Shire"
-    },
-    {
-     "name": "Burt Young",
-     "category": "Cast",
-     "url": "stremio:///search?search=Burt%20Young"
-    },
-    {
-     "name": "Sylvester Stallone",
-     "category": "Writers",
-     "url": "stremio:///search?search=Sylvester%20Stallone"
-    },
-    {
-     "name": "Sylvester Stallone",
-     "category": "Directors",
-     "url": "stremio:///search?search=Sylvester%20Stallone"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt0084602",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0084602.jpg"
   }
  ]
 }
