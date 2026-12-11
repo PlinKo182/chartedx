@@ -76,6 +76,45 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37676171.jpg"
   },
   {
+   "cast": [
+    "Samuel Naor",
+    "Giovanna Cremonezi",
+    "Traplaudo",
+    "MC Chaverin",
+    "MC Drika",
+    "Mc GP",
+    "Nath Fischer",
+    "Nilo"
+   ],
+   "id": "tt52075430",
+   "type": "series",
+   "name": "Grifters",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52075430.jpg",
+   "description": "Farto de estar sem dinheiro e enterrado em dívidas familiares, Gabriel sente-se tentado a juntar-se aos seus amigos vigaristas, que cometem burlas online e levam uma vida de luxo.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "Crime"
+   ]
+  },
+  {
+   "status": "Continuing",
+   "id": "tt43610460",
+   "name": "Gabby's Dollhouse: Makers and Bakers Holiday",
+   "releaseInfo": "2026–",
+   "description": "Follows young baker-and-maker duos as they compete in baking and crafting challenges that bring the Dollhouse to life.",
+   "language": "English",
+   "country": "United States",
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43610460.jpg"
+  },
+  {
    "id": "tt39444596",
    "logo": "https://live.metahub.space/logo/medium/tt39444596/img",
    "background": "https://live.metahub.space/background/medium/tt39444596/img",
@@ -175,7 +214,7 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39444596.jpg",
-   "imdbRating": "7.5"
+   "imdbRating": "7.4"
   },
   {
    "cast": [
@@ -269,164 +308,6 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt8014982.jpg"
-  },
-  {
-   "awards": "7 wins total",
-   "cast": [
-    "Jerry Lawler",
-    "Michael Coulthard",
-    "Paul Levesque"
-   ],
-   "country": "United States",
-   "description": "Um programa regular, em direto, durante todo o ano, com a participação de algumas das maiores Superstars da WWE.",
-   "director": null,
-   "dvdRelease": null,
-   "genre": [
-    "Action",
-    "Sport"
-   ],
-   "imdbRating": "7.7",
-   "name": "WWE Monday Night RAW",
-   "released": "1993-01-11T00:00:00.000Z",
-   "runtime": "106 min",
-   "status": "Continuing",
-   "writer": [
-    "Vince McMahon",
-    "Dusty Rhodes"
-   ],
-   "year": "1993–",
-   "background": "https://images.metahub.space/background/medium/tt0185103/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0185103/img",
-   "trailers": [
-    {
-     "source": "FVO6mUQMon8",
-     "type": "Trailer"
-    }
-   ],
-   "id": "tt0185103",
-   "genres": [
-    "Reality"
-   ],
-   "releaseInfo": "1993",
-   "trailerStreams": [
-    {
-     "title": "WWE Monday Night RAW",
-     "ytId": "FVO6mUQMon8"
-    }
-   ],
-   "links": [
-    {
-     "name": "7.7",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt0185103"
-    },
-    {
-     "name": "WWE Monday Night RAW",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/wwe-monday-night-raw-0185103"
-    },
-    {
-     "name": "Action",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Action"
-    },
-    {
-     "name": "Sport",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Sport"
-    },
-    {
-     "name": "Jerry Lawler",
-     "category": "Cast",
-     "url": "stremio:///search?search=Jerry%20Lawler"
-    },
-    {
-     "name": "Michael Coulthard",
-     "category": "Cast",
-     "url": "stremio:///search?search=Michael%20Coulthard"
-    },
-    {
-     "name": "Paul Levesque",
-     "category": "Cast",
-     "url": "stremio:///search?search=Paul%20Levesque"
-    },
-    {
-     "name": "Vince McMahon",
-     "category": "Writers",
-     "url": "stremio:///search?search=Vince%20McMahon"
-    },
-    {
-     "name": "Dusty Rhodes",
-     "category": "Writers",
-     "url": "stremio:///search?search=Dusty%20Rhodes"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0185103.jpg"
-  },
-  {
-   "id": "tt50366235",
-   "logo": "https://live.metahub.space/logo/medium/tt50366235/img",
-   "background": "https://live.metahub.space/background/medium/tt50366235/img",
-   "name": "Salish's 12 Games of Christmas",
-   "description": "Salish Matter e os amigos disputam um monte de presentes neste concurso épico… enquanto tentam evitar que um impostor fique com tudo.",
-   "genres": [
-    "Reality"
-   ],
-   "releaseInfo": "2026",
-   "status": "Continuing",
-   "trailers": [
-    {
-     "source": "ylYSnvZEH0Y",
-     "type": "Trailer"
-    }
-   ],
-   "cast": [
-    "Salish Matter",
-    "Jordan Matter",
-    "Payton Myler"
-   ],
-   "credits_cast": [
-    {
-     "character": "Herself",
-     "name": "Salish Matter",
-     "profile_path": "/zXY0z0G2An4v2pkWvpw0oEM37MZ.jpg",
-     "id": 5696958
-    },
-    {
-     "character": "Himself",
-     "name": "Jordan Matter",
-     "profile_path": null,
-     "id": 3653486
-    },
-    {
-     "character": "Herself",
-     "name": "Payton Myler",
-     "profile_path": "/mVXKT6Z3Pa3LnT0rjyjS6wXFQ80.jpg",
-     "id": 2888908
-    },
-    {
-     "character": "Herself",
-     "name": "Elliana Walmsley",
-     "profile_path": "/MDBK7nWrYWwOYr85vmuMzmqnJu.jpg",
-     "id": 2138541
-    }
-   ],
-   "credits_crew": [],
-   "director": [],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50366235.jpg",
-   "imdbRating": "3.7"
   },
   {
    "name": "From",
@@ -775,49 +656,113 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt9817298.jpg"
   },
   {
-   "id": "tt2531336",
-   "logo": "https://live.metahub.space/logo/medium/tt2531336/img",
-   "background": "https://live.metahub.space/background/medium/tt2531336/img",
-   "name": "Lupin",
-   "description": "Inspirado pelas aventuras de Arsène Lupin, o ladrão de casaca Assane Diop está decidido a vingar o pai por uma injustiça acometida por uma família abastada.",
+   "id": "tt38681839",
+   "logo": "https://live.metahub.space/logo/medium/tt38681839/img",
+   "background": "https://live.metahub.space/background/medium/tt38681839/img",
+   "name": "The Riot",
+   "description": "Chaos erupts as inmates seize control during Poland's largest post-war prison uprising. Amid violence and political scheming, two ex-cellmates now on opposing sides race to stop a looming bloodbath and save lives.",
    "genres": [
-    "Crime",
-    "Drama",
-    "Mistério"
+    "Drama"
    ],
-   "releaseInfo": "2021",
+   "releaseInfo": "2026",
    "status": "Continuing",
-   "trailers": [
-    {
-     "source": "ga0iTWXCGa0",
-     "type": "Trailer"
-    }
-   ],
+   "trailers": [],
    "cast": [
-    "Omar Sy"
+    "Borys Szyc",
+    "Filip Pławiak",
+    "Anita Szepelska"
    ],
    "credits_cast": [
     {
-     "character": "Assane Diop",
-     "name": "Omar Sy",
-     "profile_path": "/Uuy6WuizieB4fOIGFp0gY90Yq2.jpg",
-     "id": 78423
+     "character": "'Reagan'",
+     "name": "Borys Szyc",
+     "profile_path": "/6QhzSLWevLMRckCtXDNMcpHfPeH.jpg",
+     "id": 95105
+    },
+    {
+     "character": "Janek",
+     "name": "Filip Pławiak",
+     "profile_path": "/pJCpBzyQExOPT4OTaghy86Zez3C.jpg",
+     "id": 1331786
+    },
+    {
+     "character": "",
+     "name": "Anita Szepelska",
+     "profile_path": "/1aJdROd0sA39pVzdpPY5TmFVnIx.jpg",
+     "id": 3122151
+    },
+    {
+     "character": "",
+     "name": "Artur Kujawa",
+     "profile_path": null,
+     "id": 4617124
+    },
+    {
+     "character": "",
+     "name": "Ryszard Kakietek",
+     "profile_path": null,
+     "id": 3646618
+    },
+    {
+     "character": "",
+     "name": "Michał Pietrzak",
+     "profile_path": null,
+     "id": 4369330
+    },
+    {
+     "character": "",
+     "name": "Michał Felczak",
+     "profile_path": "/hj70DdmHOaxQL6KdPuTaEq2SoWW.jpg",
+     "id": 4082015
+    },
+    {
+     "character": "",
+     "name": "Jacek Poniedziałek",
+     "profile_path": "/ldpW5eOVzFE0rdqDvkxMAFLGha8.jpg",
+     "id": 1535030
+    },
+    {
+     "character": "",
+     "name": "Rafał Maćkowiak",
+     "profile_path": "/1U3F59N8lgdO18CtoZgHp7EKosr.jpg",
+     "id": 1041345
+    },
+    {
+     "character": "",
+     "name": "Winicjusz Bartków",
+     "profile_path": null,
+     "id": 4864793
     }
    ],
-   "credits_crew": [],
-   "director": [],
-   "imdbRating": "7.5",
-   "runtime": "231 min",
-   "language": "French",
-   "country": "France, United States",
-   "awards": "Nominated for 1 BAFTA Award4 wins & 22 nominations total",
+   "credits_crew": [
+    {
+     "department": "Directing",
+     "job": "Director",
+     "name": "Mateusz Rakowicz",
+     "profile_path": "/7XhAoAQalMGuvwwyDthmO9lIdBh.jpg",
+     "id": 2207538
+    },
+    {
+     "department": "Directing",
+     "job": "Director",
+     "name": "Marek Lechki",
+     "profile_path": "/fp0tsr6AQD8tWIgCivLiOkKb7H4.jpg",
+     "id": 1668451
+    }
+   ],
+   "director": [
+    "Mateusz Rakowicz",
+    "Marek Lechki"
+   ],
+   "language": "Polish",
+   "country": "Poland",
    "behaviorHints": {
     "defaultVideoId": null,
     "hasScheduledVideos": true
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt2531336.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38681839.jpg"
   }
  ]
 }
