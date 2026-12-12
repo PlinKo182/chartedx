@@ -108,46 +108,72 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt8962124.jpg"
   },
   {
-   "awards": "Won 4 Primetime Emmys. 90 wins & 253 nominations total",
+   "name": "The Crown",
+   "status": "Ended",
    "cast": [
-    "Ellen Pompeo",
-    "Chandra Wilson",
-    "James Pickens Jr."
+    "Claire Foy",
+    "Olivia Colman",
+    "Imelda Staunton"
    ],
-   "country": "United States",
-   "description": "Os médicos do Grey Sloan Memorial Hospital lidam com consequências de vida ou morte todos os dias - é uns nos outros que encontram conforto, amizade e, por vezes, mais do que amizade. Juntos, descobrem que nem a medicina nem as relações humanas são a preto e branco. A vida real tem vários tons de cinzento.",
    "director": null,
-   "dvdRelease": null,
    "genre": [
+    "Biography",
     "Drama",
-    "Romance"
+    "History"
    ],
-   "imdbRating": "7.6",
-   "name": "Grey's Anatomy",
-   "released": "2005-03-27T00:00:00.000Z",
-   "runtime": "43 min",
-   "status": "Continuing",
    "writer": [
-    "Shonda Rhimes"
+    "Peter Morgan"
    ],
-   "year": "2005–",
-   "background": "https://images.metahub.space/background/medium/tt0413573/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0413573/img",
-   "id": "tt0413573",
+   "year": "2016–2023",
+   "runtime": "55 min",
+   "released": "2016-11-04T00:00:00.000Z",
+   "imdbRating": "8.6",
+   "description": "Este drama segue as rivalidades políticas e intrigas românticas do reinado da Rainha Elizabeth II, e os eventos que moldaram a segunda metade do século XX.",
+   "country": "United Kingdom, United States",
+   "awards": "Won 24 Primetime Emmys. 158 wins & 431 nominations total",
+   "dvdRelease": null,
+   "background": "https://images.metahub.space/background/medium/tt4786824/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4786824/img",
+   "trailers": [
+    {
+     "source": "JWtnJjn6ng0",
+     "type": "Trailer"
+    },
+    {
+     "source": "n8Q0bJ_zO7w",
+     "type": "Trailer"
+    }
+   ],
+   "id": "tt4786824",
    "genres": [
     "Drama"
    ],
-   "releaseInfo": "2005",
-   "links": [
+   "releaseInfo": "2016",
+   "trailerStreams": [
     {
-     "name": "7.6",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt0413573"
+     "title": "The Crown",
+     "ytId": "JWtnJjn6ng0"
     },
     {
-     "name": "Grey's Anatomy",
+     "title": "The Crown",
+     "ytId": "n8Q0bJ_zO7w"
+    }
+   ],
+   "links": [
+    {
+     "name": "8.6",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt4786824"
+    },
+    {
+     "name": "The Crown",
      "category": "share",
-     "url": "https://www.strem.io/s/series/greys-anatomy-0413573"
+     "url": "https://www.strem.io/s/series/the-crown-4786824"
+    },
+    {
+     "name": "Biography",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Biography"
     },
     {
      "name": "Drama",
@@ -155,29 +181,29 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
     },
     {
-     "name": "Romance",
+     "name": "History",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Romance"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=History"
     },
     {
-     "name": "Ellen Pompeo",
+     "name": "Claire Foy",
      "category": "Cast",
-     "url": "stremio:///search?search=Ellen%20Pompeo"
+     "url": "stremio:///search?search=Claire%20Foy"
     },
     {
-     "name": "Chandra Wilson",
+     "name": "Olivia Colman",
      "category": "Cast",
-     "url": "stremio:///search?search=Chandra%20Wilson"
+     "url": "stremio:///search?search=Olivia%20Colman"
     },
     {
-     "name": "James Pickens Jr.",
+     "name": "Imelda Staunton",
      "category": "Cast",
-     "url": "stremio:///search?search=James%20Pickens%20Jr."
+     "url": "stremio:///search?search=Imelda%20Staunton"
     },
     {
-     "name": "Shonda Rhimes",
+     "name": "Peter Morgan",
      "category": "Writers",
-     "url": "stremio:///search?search=Shonda%20Rhimes"
+     "url": "stremio:///search?search=Peter%20Morgan"
     }
    ],
    "behaviorHints": {
@@ -186,7 +212,393 @@
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0413573.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt4786824.jpg"
+  },
+  {
+   "id": "tt43613803",
+   "logo": "https://live.metahub.space/logo/medium/tt43613803/img",
+   "background": "https://live.metahub.space/background/medium/tt43613803/img",
+   "name": "Fool Night",
+   "description": "Em um mundo sombrio e sem esperança, um homem resolve virar uma flor, assim como outros humanos que decidiram se transformar em plantas. Será que ele deve continuar vivendo como humano ou é melhor se libertar da dor e começar uma vida nova como planta? O que você faria no lugar dele?",
+   "genres": [
+    "Animação",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "releaseInfo": "2026",
+   "status": "Upcoming",
+   "trailers": [],
+   "cast": [
+    "Koki Uchiyama",
+    "Minako Kotobuki",
+    "Junya Enoki"
+   ],
+   "credits_cast": [
+    {
+     "character": "Toshiro Kamiya (voice)",
+     "name": "Koki Uchiyama",
+     "profile_path": "/sllSm3iZZWVLTBrDZQRtWrZUfEj.jpg",
+     "id": 1254052
+    },
+    {
+     "character": "Yomiko Horai (voice)",
+     "name": "Minako Kotobuki",
+     "profile_path": "/puocmMfvql6X1AvhFTolaV6Vh2r.jpg",
+     "id": 1249310
+    },
+    {
+     "character": "Akira Yatsuka (voice)",
+     "name": "Junya Enoki",
+     "profile_path": "/vBnNL3Jqy0zkS3ZgsXZmvDM9Dfz.jpg",
+     "id": 1606164
+    },
+    {
+     "character": "Saeko Kanaeno (voice)",
+     "name": "Aya Endo",
+     "profile_path": "/s59Lip4dPC7rI3cz1pHs9vSmuvf.jpg",
+     "id": 223687
+    },
+    {
+     "character": "Jin Hiragishi (voice)",
+     "name": "Kiyomitsu Mizuuchi",
+     "profile_path": "/f1h0nw9CX7g5gZK42YdEsE12YSq.jpg",
+     "id": 1243645
+    }
+   ],
+   "credits_crew": [],
+   "director": [],
+   "country": "Japan",
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43613803.jpg",
+   "imdbRating": "8.1"
+  },
+  {
+   "awards": "Nominated for 2 Primetime Emmys. 18 wins & 59 nominations total",
+   "cast": [
+    "Dominic West",
+    "Lance Reddick",
+    "Sonja Sohn"
+   ],
+   "country": "United States",
+   "description": "Esta série realista segue uma investigação única sobre o crime e o mundo da droga nas ruas de Baltimore. \"The Wire\" capta um universo onde as diferenças entre o bem e o mal, crime e punição são questionadas a cada momento.",
+   "director": null,
+   "dvdRelease": null,
+   "genre": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "imdbRating": "9.3",
+   "name": "The Wire",
+   "released": "2002-06-02T00:00:00.000Z",
+   "runtime": "59 min",
+   "status": "Ended",
+   "writer": [
+    "David Simon"
+   ],
+   "year": "2002–2008",
+   "background": "https://images.metahub.space/background/medium/tt0306414/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0306414/img",
+   "trailers": [
+    {
+     "source": "uDcQbk78CSw",
+     "type": "Trailer"
+    }
+   ],
+   "id": "tt0306414",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "releaseInfo": "2002",
+   "trailerStreams": [
+    {
+     "title": "The Wire",
+     "ytId": "uDcQbk78CSw"
+    }
+   ],
+   "links": [
+    {
+     "name": "9.3",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt0306414"
+    },
+    {
+     "name": "The Wire",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/the-wire-0306414"
+    },
+    {
+     "name": "Crime",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Crime"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
+    },
+    {
+     "name": "Thriller",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Thriller"
+    },
+    {
+     "name": "Dominic West",
+     "category": "Cast",
+     "url": "stremio:///search?search=Dominic%20West"
+    },
+    {
+     "name": "Lance Reddick",
+     "category": "Cast",
+     "url": "stremio:///search?search=Lance%20Reddick"
+    },
+    {
+     "name": "Sonja Sohn",
+     "category": "Cast",
+     "url": "stremio:///search?search=Sonja%20Sohn"
+    },
+    {
+     "name": "David Simon",
+     "category": "Writers",
+     "url": "stremio:///search?search=David%20Simon"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0306414.jpg"
+  },
+  {
+   "awards": "42 wins & 88 nominations total",
+   "cast": [
+    "Jessie James Grelle",
+    "Bryce Papenbrook",
+    "Trina Nishimura"
+   ],
+   "country": "Japan",
+   "description": "Há cem anos, gigantes grotescos, conhecidos por Titãs, apareceram e consumiram quase toda a humanidade. Os sobreviventes refugiaram-se em cidades protegidas por muros de 50 metros de altura. Hoje, a ameaça dos Titãs não passa de uma memória distante e um rapaz chamado Eren deseja explorar o mundo para lá das muralhas. Mas o sonho transforma-se em pesadelo quando os Titãs regressam e a humanidade encontra-se, mais uma vez, à beira da extinção.",
+   "director": null,
+   "dvdRelease": null,
+   "genre": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "imdbRating": "9.1",
+   "name": "Attack on Titan",
+   "released": "2013-09-28T00:00:00.000Z",
+   "runtime": "25 min",
+   "status": "Ended",
+   "writer": [
+    "Yasuko Kobayashi",
+    "Hiroshi Seko"
+   ],
+   "year": "2013–2023",
+   "background": "https://images.metahub.space/background/medium/tt2560140/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2560140/img",
+   "trailers": [
+    {
+     "source": "HJaUvV9Hwgs",
+     "type": "Trailer"
+    },
+    {
+     "source": "luYOt2-c2TI",
+     "type": "Trailer"
+    }
+   ],
+   "id": "tt2560140",
+   "genres": [
+    "Animação",
+    "Sci-Fi & Fantasy",
+    "Action & Adventure"
+   ],
+   "releaseInfo": "2013",
+   "trailerStreams": [
+    {
+     "title": "Attack on Titan",
+     "ytId": "HJaUvV9Hwgs"
+    },
+    {
+     "title": "Attack on Titan",
+     "ytId": "luYOt2-c2TI"
+    }
+   ],
+   "links": [
+    {
+     "name": "9.1",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt2560140"
+    },
+    {
+     "name": "Attack on Titan",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/attack-on-titan-2560140"
+    },
+    {
+     "name": "Animation",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Animation"
+    },
+    {
+     "name": "Action",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Action"
+    },
+    {
+     "name": "Adventure",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Adventure"
+    },
+    {
+     "name": "Jessie James Grelle",
+     "category": "Cast",
+     "url": "stremio:///search?search=Jessie%20James%20Grelle"
+    },
+    {
+     "name": "Bryce Papenbrook",
+     "category": "Cast",
+     "url": "stremio:///search?search=Bryce%20Papenbrook"
+    },
+    {
+     "name": "Trina Nishimura",
+     "category": "Cast",
+     "url": "stremio:///search?search=Trina%20Nishimura"
+    },
+    {
+     "name": "Yasuko Kobayashi",
+     "category": "Writers",
+     "url": "stremio:///search?search=Yasuko%20Kobayashi"
+    },
+    {
+     "name": "Hiroshi Seko",
+     "category": "Writers",
+     "url": "stremio:///search?search=Hiroshi%20Seko"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt2560140.jpg"
+  },
+  {
+   "name": "The Apothecary Diaries",
+   "cast": [
+    "Aoi Yûki",
+    "Emi Lo",
+    "Takeo Otsuka"
+   ],
+   "country": "Japan",
+   "description": "Maomao levava uma vida tranquila ao lado de seu pai, um boticário renomado. No entanto, sua vida muda da noite pro dia quando ela é vendida como uma simples serva no palácio do imperador. Incapaz de se adaptar à vida na realeza, Maomao decide tomar medidas drásticas quando os herdeiros imperiais adoecem, embarcando numa missão para encontrar a cura. Sua audácia chama a atenção de Jinshi, um belo funcionário do palácio que decide apoiá-la. Agora, Maomao se envolve em intrigas médicas enquanto sua fama se espalha pelos corredores do palácio!",
+   "genre": [
+    "Animation",
+    "Drama",
+    "History"
+   ],
+   "imdbRating": "8.6",
+   "released": "2023-10-21T00:00:00.000Z",
+   "year": "2023–",
+   "trailers": [
+    {
+     "source": "3lfb_KeqdEM",
+     "type": "Trailer"
+    },
+    {
+     "source": "XYNGkSvFT8c",
+     "type": "Trailer"
+    }
+   ],
+   "director": [],
+   "writer": [
+    "Natsu Hyûga"
+   ],
+   "runtime": "24 min",
+   "status": "Continuing",
+   "background": "https://images.metahub.space/background/medium/tt26743760/img",
+   "logo": "https://images.metahub.space/logo/medium/tt26743760/img",
+   "awards": "24 wins & 53 nominations total",
+   "id": "tt26743760",
+   "genres": [
+    "Animação",
+    "Drama",
+    "Mistério"
+   ],
+   "releaseInfo": "2023",
+   "trailerStreams": [
+    {
+     "title": "The Apothecary Diaries",
+     "ytId": "3lfb_KeqdEM"
+    },
+    {
+     "title": "The Apothecary Diaries",
+     "ytId": "XYNGkSvFT8c"
+    }
+   ],
+   "links": [
+    {
+     "name": "8.6",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt26743760"
+    },
+    {
+     "name": "The Apothecary Diaries",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/the-apothecary-diaries-26743760"
+    },
+    {
+     "name": "Animation",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Animation"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
+    },
+    {
+     "name": "History",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=History"
+    },
+    {
+     "name": "Aoi Yûki",
+     "category": "Cast",
+     "url": "stremio:///search?search=Aoi%20Y%C3%BBki"
+    },
+    {
+     "name": "Emi Lo",
+     "category": "Cast",
+     "url": "stremio:///search?search=Emi%20Lo"
+    },
+    {
+     "name": "Takeo Otsuka",
+     "category": "Cast",
+     "url": "stremio:///search?search=Takeo%20Otsuka"
+    },
+    {
+     "name": "Natsu Hyûga",
+     "category": "Writers",
+     "url": "stremio:///search?search=Natsu%20Hy%C3%BBga"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt26743760.jpg"
   },
   {
    "id": "tt52829160",
@@ -200,7 +612,114 @@
     "Documentário",
     "Crime"
    ],
-   "imdbRating": "6.2"
+   "imdbRating": "6.0"
+  },
+  {
+   "awards": "Won 6 Primetime Emmys. 79 wins & 231 nominations total",
+   "cast": [
+    "Jennifer Aniston",
+    "Courteney Cox",
+    "Lisa Kudrow"
+   ],
+   "country": "United States",
+   "description": "Ross, Rachel, Mônica, Chandler, Joey e Phoebe formam um grupo de seis amigos que lutam para se sobressair e progredir na competitiva vida de Manhattan. Seu humor inteligente e apoio mútuo incondicional fazem com sua amizade seja cada vez mais forte, superando assim todos os obstáculos que a vida lhes apresenta. Trabalho, família, responsabilidade, dinheiro, sexo, compromisso e, sobretudo, amor e amizade, são alguns dos temas que preocupam e, ás vezes, divertem esses personagens. Não foi à toa que o sofá do Central Perk, o café onde se reúnem para conversar, foi trocado duas vezes por excesso de uso. Esta série foi filmada por dez temporadas, conquistando um sucesso após o outro. Sua trilha sonora promocional, \"I'll Be There for You\" (Rembrandts), é tão famosa quanto o programa, pois a sua mensagem e o refrão definem perfeitamente o significado da existência da série.",
+   "director": null,
+   "dvdRelease": "2005-11-22T00:00:00.000Z",
+   "genre": [
+    "Comedy",
+    "Romance"
+   ],
+   "imdbRating": "8.8",
+   "name": "Friends",
+   "released": "1994-09-22T00:00:00.000Z",
+   "runtime": "22 min",
+   "status": "Ended",
+   "writer": [
+    "David Crane",
+    "Marta Kauffman"
+   ],
+   "year": "1994–2004",
+   "background": "https://images.metahub.space/background/medium/tt0108778/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0108778/img",
+   "trailers": [
+    {
+     "source": "H29XSxoKp80",
+     "type": "Trailer"
+    },
+    {
+     "source": "7BLgQ-vRcjs",
+     "type": "Trailer"
+    }
+   ],
+   "id": "tt0108778",
+   "genres": [
+    "Comédia"
+   ],
+   "releaseInfo": "1994",
+   "trailerStreams": [
+    {
+     "title": "Friends",
+     "ytId": "H29XSxoKp80"
+    },
+    {
+     "title": "Friends",
+     "ytId": "7BLgQ-vRcjs"
+    }
+   ],
+   "links": [
+    {
+     "name": "8.8",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt0108778"
+    },
+    {
+     "name": "Friends",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/friends-0108778"
+    },
+    {
+     "name": "Comedy",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Comedy"
+    },
+    {
+     "name": "Romance",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Romance"
+    },
+    {
+     "name": "Jennifer Aniston",
+     "category": "Cast",
+     "url": "stremio:///search?search=Jennifer%20Aniston"
+    },
+    {
+     "name": "Courteney Cox",
+     "category": "Cast",
+     "url": "stremio:///search?search=Courteney%20Cox"
+    },
+    {
+     "name": "Lisa Kudrow",
+     "category": "Cast",
+     "url": "stremio:///search?search=Lisa%20Kudrow"
+    },
+    {
+     "name": "David Crane",
+     "category": "Writers",
+     "url": "stremio:///search?search=David%20Crane"
+    },
+    {
+     "name": "Marta Kauffman",
+     "category": "Writers",
+     "url": "stremio:///search?search=Marta%20Kauffman"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0108778.jpg"
   },
   {
    "country": "United States",
@@ -401,516 +920,6 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt11691774.jpg"
-  },
-  {
-   "name": "Carrie",
-   "cast": [
-    "Summer H. Howell",
-    "Matthew Lillard",
-    "Amber Midthunder"
-   ],
-   "country": "Canada, United States",
-   "description": "Após a morte súbita e prematura do pai, Carrie vê-se atirada para o ambiente implacável do ensino secundário público, onde é obrigada a lidar com um escândalo de bullying que se torna viral e abala toda a sua comunidade, com a pressão incessante e a crueldade banal da era das redes sociais e com o despertar de misteriosos poderes telecinéticos que surgem à medida que entra na adolescência.",
-   "genre": [
-    "Drama",
-    "Horror"
-   ],
-   "imdbRating": "7.8",
-   "released": "2026-10-07T00:00:00.000Z",
-   "writer": [
-    "Mike Flanagan"
-   ],
-   "year": "2026–",
-   "runtime": "52 min",
-   "status": "Continuing",
-   "trailers": [
-    {
-     "source": "jkUw2nh6fT0",
-     "type": "Trailer"
-    }
-   ],
-   "director": [],
-   "logo": "https://images.metahub.space/logo/medium/tt11540908/img",
-   "background": "https://images.metahub.space/background/medium/tt11540908/img",
-   "id": "tt11540908",
-   "genres": [
-    "Mistério",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "Carrie",
-     "ytId": "jkUw2nh6fT0"
-    }
-   ],
-   "links": [
-    {
-     "name": "7.6",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt11540908"
-    },
-    {
-     "name": "Carrie",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/carrie-11540908"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
-    },
-    {
-     "name": "Horror",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Horror"
-    },
-    {
-     "name": "Summer H. Howell",
-     "category": "Cast",
-     "url": "stremio:///search?search=Summer%20H.%20Howell"
-    },
-    {
-     "name": "Matthew Lillard",
-     "category": "Cast",
-     "url": "stremio:///search?search=Matthew%20Lillard"
-    },
-    {
-     "name": "Amber Midthunder",
-     "category": "Cast",
-     "url": "stremio:///search?search=Amber%20Midthunder"
-    },
-    {
-     "name": "Mike Flanagan",
-     "category": "Writers",
-     "url": "stremio:///search?search=Mike%20Flanagan"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt11540908.jpg"
-  },
-  {
-   "name": "C.B. Strike",
-   "year": "2017–",
-   "genre": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "released": "2018-06-01T00:00:00.000Z",
-   "cast": [
-    "Tom Burke",
-    "Holliday Grainger",
-    "Kerr Logan"
-   ],
-   "imdbRating": "7.9",
-   "description": "A história centra-se em Cormoran Strike, que perdeu parte da perna direita no Afeganistão e regressou da guerra para abrir uma firma de detectives.",
-   "country": "United Kingdom",
-   "runtime": "58 min",
-   "director": [],
-   "writer": [],
-   "status": "Continuing",
-   "background": "https://images.metahub.space/background/medium/tt4276618/img",
-   "logo": "https://images.metahub.space/logo/medium/tt4276618/img",
-   "trailers": [
-    {
-     "source": "tM8TECB9GAk",
-     "type": "Trailer"
-    },
-    {
-     "source": "IVrOvY-APH8",
-     "type": "Trailer"
-    }
-   ],
-   "awards": "1 nomination total",
-   "id": "tt4276618",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mistério"
-   ],
-   "releaseInfo": "2017",
-   "trailerStreams": [
-    {
-     "title": "C.B. Strike",
-     "ytId": "tM8TECB9GAk"
-    },
-    {
-     "title": "C.B. Strike",
-     "ytId": "IVrOvY-APH8"
-    }
-   ],
-   "links": [
-    {
-     "name": "7.9",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt4276618"
-    },
-    {
-     "name": "C.B. Strike",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/cb-strike-4276618"
-    },
-    {
-     "name": "Crime",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Crime"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
-    },
-    {
-     "name": "Mystery",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Mystery"
-    },
-    {
-     "name": "Tom Burke",
-     "category": "Cast",
-     "url": "stremio:///search?search=Tom%20Burke"
-    },
-    {
-     "name": "Holliday Grainger",
-     "category": "Cast",
-     "url": "stremio:///search?search=Holliday%20Grainger"
-    },
-    {
-     "name": "Kerr Logan",
-     "category": "Cast",
-     "url": "stremio:///search?search=Kerr%20Logan"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt4276618.jpg"
-  },
-  {
-   "name": "The Day of the Jackal",
-   "cast": [
-    "Eddie Redmayne",
-    "Lashana Lynch",
-    "Eleanor Matsuura"
-   ],
-   "country": "United Kingdom, United States",
-   "description": "O Chacal, um assassino solitário inigualável e altamente esquivo, encontra o seu adversário num tenaz agente dos serviços secretos britânicos que o persegue por toda a Europa.",
-   "genre": [
-    "Action",
-    "Crime",
-    "Drama"
-   ],
-   "imdbRating": "8.1",
-   "released": "2024-11-14T00:00:00.000Z",
-   "year": "2024–",
-   "runtime": "51 min",
-   "status": "Continuing",
-   "trailers": [
-    {
-     "source": "EUb_04MdnMI",
-     "type": "Trailer"
-    },
-    {
-     "source": "qXJ2HKqFbE0",
-     "type": "Trailer"
-    }
-   ],
-   "director": [],
-   "writer": [
-    "Ronan Bennett"
-   ],
-   "background": "https://images.metahub.space/background/medium/tt24053860/img",
-   "logo": "https://images.metahub.space/logo/medium/tt24053860/img",
-   "awards": "Nominated for 1 Primetime Emmy. 25 nominations total",
-   "id": "tt24053860",
-   "genres": [
-    "Drama",
-    "Action & Adventure",
-    "Mistério"
-   ],
-   "releaseInfo": "2024",
-   "trailerStreams": [
-    {
-     "title": "The Day of the Jackal",
-     "ytId": "EUb_04MdnMI"
-    },
-    {
-     "title": "The Day of the Jackal",
-     "ytId": "qXJ2HKqFbE0"
-    }
-   ],
-   "links": [
-    {
-     "name": "8.1",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt24053860"
-    },
-    {
-     "name": "The Day of the Jackal",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/the-day-of-the-jackal-24053860"
-    },
-    {
-     "name": "Action",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Action"
-    },
-    {
-     "name": "Crime",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Crime"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
-    },
-    {
-     "name": "Eddie Redmayne",
-     "category": "Cast",
-     "url": "stremio:///search?search=Eddie%20Redmayne"
-    },
-    {
-     "name": "Lashana Lynch",
-     "category": "Cast",
-     "url": "stremio:///search?search=Lashana%20Lynch"
-    },
-    {
-     "name": "Eleanor Matsuura",
-     "category": "Cast",
-     "url": "stremio:///search?search=Eleanor%20Matsuura"
-    },
-    {
-     "name": "Ronan Bennett",
-     "category": "Writers",
-     "url": "stremio:///search?search=Ronan%20Bennett"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt24053860.jpg"
-  },
-  {
-   "id": "tt38681839",
-   "logo": "https://live.metahub.space/logo/medium/tt38681839/img",
-   "background": "https://live.metahub.space/background/medium/tt38681839/img",
-   "name": "The Riot",
-   "description": "Chaos erupts as inmates seize control during Poland's largest post-war prison uprising. Amid violence and political scheming, two ex-cellmates now on opposing sides race to stop a looming bloodbath and save lives.",
-   "genres": [
-    "Drama"
-   ],
-   "releaseInfo": "2026",
-   "status": "Continuing",
-   "trailers": [],
-   "cast": [
-    "Borys Szyc",
-    "Filip Pławiak",
-    "Anita Szepelska"
-   ],
-   "credits_cast": [
-    {
-     "character": "'Reagan'",
-     "name": "Borys Szyc",
-     "profile_path": "/6QhzSLWevLMRckCtXDNMcpHfPeH.jpg",
-     "id": 95105
-    },
-    {
-     "character": "Janek",
-     "name": "Filip Pławiak",
-     "profile_path": "/pJCpBzyQExOPT4OTaghy86Zez3C.jpg",
-     "id": 1331786
-    },
-    {
-     "character": "",
-     "name": "Anita Szepelska",
-     "profile_path": "/1aJdROd0sA39pVzdpPY5TmFVnIx.jpg",
-     "id": 3122151
-    },
-    {
-     "character": "",
-     "name": "Artur Kujawa",
-     "profile_path": null,
-     "id": 4617124
-    },
-    {
-     "character": "",
-     "name": "Ryszard Kakietek",
-     "profile_path": null,
-     "id": 3646618
-    },
-    {
-     "character": "",
-     "name": "Michał Pietrzak",
-     "profile_path": null,
-     "id": 4369330
-    },
-    {
-     "character": "",
-     "name": "Michał Felczak",
-     "profile_path": "/hj70DdmHOaxQL6KdPuTaEq2SoWW.jpg",
-     "id": 4082015
-    },
-    {
-     "character": "",
-     "name": "Jacek Poniedziałek",
-     "profile_path": "/ldpW5eOVzFE0rdqDvkxMAFLGha8.jpg",
-     "id": 1535030
-    },
-    {
-     "character": "",
-     "name": "Rafał Maćkowiak",
-     "profile_path": "/1U3F59N8lgdO18CtoZgHp7EKosr.jpg",
-     "id": 1041345
-    },
-    {
-     "character": "",
-     "name": "Winicjusz Bartków",
-     "profile_path": null,
-     "id": 4864793
-    }
-   ],
-   "credits_crew": [
-    {
-     "department": "Directing",
-     "job": "Director",
-     "name": "Mateusz Rakowicz",
-     "profile_path": "/7XhAoAQalMGuvwwyDthmO9lIdBh.jpg",
-     "id": 2207538
-    },
-    {
-     "department": "Directing",
-     "job": "Director",
-     "name": "Marek Lechki",
-     "profile_path": "/fp0tsr6AQD8tWIgCivLiOkKb7H4.jpg",
-     "id": 1668451
-    }
-   ],
-   "director": [
-    "Mateusz Rakowicz",
-    "Marek Lechki"
-   ],
-   "language": "Polish",
-   "country": "Poland",
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38681839.jpg",
-   "imdbRating": "7.4"
-  },
-  {
-   "name": "Maxton Hall: The World Between Us",
-   "cast": [
-    "Harriet Herbig-Matten",
-    "Damian Hardung",
-    "Sonja Weißer"
-   ],
-   "country": "Germany",
-   "description": "Quando Ruby testemunha, sem querer, um segredo explosivo na escola particular de Maxton Hall, o arrogante e milionário herdeiro James Beaufort tem que lidar, para seu desgosto, com a perspicaz estudante bolsista, e está determinado a silenciar Ruby. A apaixonada troca de insultos entre eles surpreendentemente acende uma faísca...",
-   "genre": [
-    "Drama",
-    "Romance"
-   ],
-   "imdbRating": "7.5",
-   "released": "2024-05-09T00:00:00.000Z",
-   "year": "2024–2026",
-   "trailers": [
-    {
-     "source": "nAdH1yyUAbc",
-     "type": "Trailer"
-    }
-   ],
-   "runtime": "48 min",
-   "status": "Continuing",
-   "director": [],
-   "writer": [
-    "Tarek Roehlinger",
-    "Martin Schreier"
-   ],
-   "background": "https://images.metahub.space/background/medium/tt27792190/img",
-   "logo": "https://images.metahub.space/logo/medium/tt27792190/img",
-   "awards": "3 wins & 5 nominations total",
-   "id": "tt27792190",
-   "genres": [
-    "Drama"
-   ],
-   "releaseInfo": "2024",
-   "trailerStreams": [
-    {
-     "title": "Maxton Hall: The World Between Us",
-     "ytId": "nAdH1yyUAbc"
-    }
-   ],
-   "links": [
-    {
-     "name": "7.5",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt27792190"
-    },
-    {
-     "name": "Maxton Hall: The World Between Us",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/maxton-hall-the-world-between-us-27792190"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
-    },
-    {
-     "name": "Romance",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Romance"
-    },
-    {
-     "name": "Harriet Herbig-Matten",
-     "category": "Cast",
-     "url": "stremio:///search?search=Harriet%20Herbig-Matten"
-    },
-    {
-     "name": "Damian Hardung",
-     "category": "Cast",
-     "url": "stremio:///search?search=Damian%20Hardung"
-    },
-    {
-     "name": "Sonja Weißer",
-     "category": "Cast",
-     "url": "stremio:///search?search=Sonja%20Wei%C3%9Fer"
-    },
-    {
-     "name": "Tarek Roehlinger",
-     "category": "Writers",
-     "url": "stremio:///search?search=Tarek%20Roehlinger"
-    },
-    {
-     "name": "Martin Schreier",
-     "category": "Writers",
-     "url": "stremio:///search?search=Martin%20Schreier"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt27792190.jpg"
   }
  ]
 }
