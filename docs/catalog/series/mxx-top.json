@@ -87,28 +87,6 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt4406178.jpg"
   },
   {
-   "status": "Ended",
-   "id": "tt50289581",
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "cast": [
-    "Andrew Tate",
-    "Tristan Tate"
-   ],
-   "type": "series",
-   "name": "Andrew Tate: Toxic Empire",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50289581.jpg",
-   "releaseInfo": "2026",
-   "genres": [
-    "Documentário",
-    "Crime"
-   ],
-   "imdbRating": "5.9"
-  },
-  {
    "name": "Georgie & Mandy's First Marriage",
    "cast": [
     "Montana Jordan",
@@ -318,6 +296,28 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt11041332.jpg"
+  },
+  {
+   "status": "Ended",
+   "id": "tt50289581",
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "cast": [
+    "Andrew Tate",
+    "Tristan Tate"
+   ],
+   "type": "series",
+   "name": "Andrew Tate: Toxic Empire",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50289581.jpg",
+   "releaseInfo": "2026",
+   "genres": [
+    "Documentário",
+    "Crime"
+   ],
+   "imdbRating": "5.9"
   },
   {
    "name": "C.B. Strike",
@@ -605,89 +605,65 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt27535062.jpg"
   },
   {
-   "name": "Harry Potter: Wizards of Baking",
-   "cast": [
-    "James Phelps",
-    "Oliver Phelps",
-    "Carla Hall"
-   ],
-   "country": "United Kingdom",
-   "description": "James e Oliver Phelps são os anfitriões e pasteleiros profissionais criam obras de arte comestíveis fascinantes nos cenários dos filmes Harry Potter.",
-   "genre": [
-    "Game-Show",
-    "Reality-TV"
-   ],
-   "imdbRating": "7.3",
-   "released": "2024-11-14T00:00:00.000Z",
-   "year": "2024–",
-   "trailers": [
-    {
-     "source": "vPnOJpqkXzQ",
-     "type": "Trailer"
-    }
-   ],
-   "runtime": "49 min",
-   "status": "Continuing",
-   "director": [],
-   "writer": [],
-   "background": "https://images.metahub.space/background/medium/tt32374361/img",
-   "logo": "https://images.metahub.space/logo/medium/tt32374361/img",
-   "awards": "1 nomination total",
-   "id": "tt32374361",
+   "id": "tt38961437",
+   "logo": "https://live.metahub.space/logo/medium/tt38961437/img",
+   "background": "https://live.metahub.space/background/medium/tt38961437/img",
+   "name": "Silent Night",
+   "description": "Inspirado em uma história real, este drama narra as consequências de um crime brutal ocorrido na véspera de Natal de 1976, na Polônia. A mãe de duas das vítimas e um investigador desafiam a versão oficial e buscam descobrir a verdade.",
    "genres": [
-    "Reality"
+    "Crime",
+    "Drama",
+    "Mistério"
    ],
-   "releaseInfo": "2024",
-   "trailerStreams": [
+   "releaseInfo": "2026",
+   "status": "Continuing",
+   "trailers": [],
+   "cast": [
+    "Tomasz Schuchardt",
+    "Adam Woronowicz",
+    "Justyna Wasilewska",
+    "Tomasz Włosok",
+    "Dariusz Chojnacki",
+    "Łukasz Simlat",
+    "Jędrzej Hycnar",
+    "Ewelina Starejki"
+   ],
+   "credits_cast": [],
+   "credits_crew": [
     {
-     "title": "Harry Potter: Wizards of Baking",
-     "ytId": "vPnOJpqkXzQ"
+     "department": "Production",
+     "job": "Producer",
+     "name": "Olga Czerkaska",
+     "profile_path": null,
+     "id": 5805898
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Bartosz Czerkaski",
+     "profile_path": null,
+     "id": 5805899
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Katarzyna Czarnecka",
+     "profile_path": null,
+     "id": 4414292
     }
    ],
-   "links": [
-    {
-     "name": "7.3",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt32374361"
-    },
-    {
-     "name": "Harry Potter: Wizards of Baking",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/harry-potter-wizards-of-baking-32374361"
-    },
-    {
-     "name": "Game-Show",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Game-Show"
-    },
-    {
-     "name": "Reality-TV",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Reality-TV"
-    },
-    {
-     "name": "James Phelps",
-     "category": "Cast",
-     "url": "stremio:///search?search=James%20Phelps"
-    },
-    {
-     "name": "Oliver Phelps",
-     "category": "Cast",
-     "url": "stremio:///search?search=Oliver%20Phelps"
-    },
-    {
-     "name": "Carla Hall",
-     "category": "Cast",
-     "url": "stremio:///search?search=Carla%20Hall"
-    }
-   ],
+   "director": [],
+   "language": "Polish",
+   "country": "Poland",
+   "awards": "1 nomination total",
    "behaviorHints": {
     "defaultVideoId": null,
     "hasScheduledVideos": true
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt32374361.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38961437.jpg",
+   "imdbRating": "7.3"
   },
   {
    "id": "tt31842126",
@@ -776,82 +752,89 @@
    "imdbRating": "7.6"
   },
   {
-   "id": "tt39980704",
-   "logo": "https://live.metahub.space/logo/medium/tt39980704/img",
-   "background": "https://live.metahub.space/background/medium/tt39980704/img",
-   "name": "YAGA",
-   "description": "A história segue um investigador privado que investiga o desaparecimento de um jovem herdeiro de uma empresa de pesca, vendo-se em conflito com um detetive local, um professor carismático e um labirinto de suspeitos enigmáticos e magia antiga.",
-   "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "releaseInfo": "2026",
-   "status": "Upcoming",
-   "trailers": [],
+   "name": "Harry Potter: Wizards of Baking",
    "cast": [
-    "Carrie-Anne Moss",
-    "Clark Backo",
-    "Noah Reid"
+    "James Phelps",
+    "Oliver Phelps",
+    "Carla Hall"
    ],
-   "credits_cast": [
+   "country": "United Kingdom",
+   "description": "James e Oliver Phelps são os anfitriões e pasteleiros profissionais criam obras de arte comestíveis fascinantes nos cenários dos filmes Harry Potter.",
+   "genre": [
+    "Game-Show",
+    "Reality-TV"
+   ],
+   "imdbRating": "7.3",
+   "released": "2024-11-14T00:00:00.000Z",
+   "year": "2024–",
+   "trailers": [
     {
-     "character": "Katherine",
-     "name": "Carrie-Anne Moss",
-     "profile_path": "/9zya72vRZYBQILfetACsnmCBgdj.jpg",
-     "id": 530
-    },
-    {
-     "character": "Carson",
-     "name": "Clark Backo",
-     "profile_path": "/d24KKFxfoql6PBsBPsejFgzhSlH.jpg",
-     "id": 1861573
-    },
-    {
-     "character": "Rapp",
-     "name": "Noah Reid",
-     "profile_path": "/fMIRF0rPO7orxBSAAVhjJ5TAmBS.jpg",
-     "id": 199586
-    },
-    {
-     "character": "Henry Park",
-     "name": "Hudson Williams",
-     "profile_path": "/aUvrPx2xOqnPVpjiKGESCUItj85.jpg",
-     "id": 4194612
-    },
-    {
-     "character": "Pam",
-     "name": "Ezra Franky",
-     "profile_path": "/rPUN92bJFlwtJ7jEPsV4A4fwKcY.jpg",
-     "id": 3821010
-    },
-    {
-     "character": "Eckert",
-     "name": "Patrick Gilmore",
-     "profile_path": "/9jcnrVixk0KCIL4NB66ayMdGEfv.jpg",
-     "id": 76828
+     "source": "vPnOJpqkXzQ",
+     "type": "Trailer"
     }
    ],
-   "credits_crew": [
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "Charles Cooper",
-     "profile_path": "/8dsJIPGYtL7TfxCifPceK5hK1sD.jpg",
-     "id": 2313876
-    }
-   ],
+   "runtime": "49 min",
+   "status": "Continuing",
    "director": [],
-   "language": "English, Ukrainian",
-   "country": "Canada",
+   "writer": [],
+   "background": "https://images.metahub.space/background/medium/tt32374361/img",
+   "logo": "https://images.metahub.space/logo/medium/tt32374361/img",
    "awards": "1 nomination total",
+   "id": "tt32374361",
+   "genres": [
+    "Reality"
+   ],
+   "releaseInfo": "2024",
+   "trailerStreams": [
+    {
+     "title": "Harry Potter: Wizards of Baking",
+     "ytId": "vPnOJpqkXzQ"
+    }
+   ],
+   "links": [
+    {
+     "name": "7.3",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt32374361"
+    },
+    {
+     "name": "Harry Potter: Wizards of Baking",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/harry-potter-wizards-of-baking-32374361"
+    },
+    {
+     "name": "Game-Show",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Game-Show"
+    },
+    {
+     "name": "Reality-TV",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Reality-TV"
+    },
+    {
+     "name": "James Phelps",
+     "category": "Cast",
+     "url": "stremio:///search?search=James%20Phelps"
+    },
+    {
+     "name": "Oliver Phelps",
+     "category": "Cast",
+     "url": "stremio:///search?search=Oliver%20Phelps"
+    },
+    {
+     "name": "Carla Hall",
+     "category": "Cast",
+     "url": "stremio:///search?search=Carla%20Hall"
+    }
+   ],
    "behaviorHints": {
     "defaultVideoId": null,
     "hasScheduledVideos": true
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39980704.jpg",
-   "imdbRating": "6.4"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt32374361.jpg"
   }
  ]
 }

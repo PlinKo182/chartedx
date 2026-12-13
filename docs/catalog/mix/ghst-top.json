@@ -95,7 +95,7 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt41939482.jpg",
-   "imdbRating": "7.6"
+   "imdbRating": "7.1"
   },
   {
    "name": "Nuremberg",
@@ -621,6 +621,13 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt4378376.jpg"
   },
   {
+   "id": "tt8907334",
+   "type": "series",
+   "name": "The Lost Tapes",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt8907334.jpg"
+  },
+  {
    "awards": "2 wins & 1 nomination",
    "cast": [
     "Mark Cousins",
@@ -795,110 +802,136 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt13720112.jpg"
   },
   {
-   "id": "tt8907334",
-   "type": "series",
-   "name": "The Lost Tapes",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt8907334.jpg"
-  },
-  {
-   "name": "The Lowdown",
-   "cast": [
-    "Ethan Hawke",
-    "Keith David",
-    "Ryan Kiera Armstrong"
-   ],
-   "country": "United States",
-   "description": "O Lee Raybon, jornalista independente e \"historiador da verdade de Tulsa\", vive obcecado pela verdade. E essa obsessão traz-lhe constantemente sarilhos.",
+   "name": "First Man",
+   "year": "2018",
    "genre": [
     "Biography",
-    "Comedy",
-    "Crime"
+    "Drama",
+    "History"
+   ],
+   "released": "2018-10-12T00:00:00.000Z",
+   "director": [
+    "Damien Chazelle"
+   ],
+   "writer": [
+    "Josh Singer",
+    "James R. Hansen"
+   ],
+   "cast": [
+    "Ryan Gosling",
+    "Claire Foy",
+    "Jason Clarke"
    ],
    "imdbRating": "7.3",
-   "released": "2025-09-23T00:00:00.000Z",
-   "year": "2025–",
+   "description": "A história da primeira missão tripulada à lua, focando-se em Neil Armstrong e na década que antecedeu ao histórico voo espacial Apollo 11. Um relato visceral e intimo contado através da perspetiva de Armstrong, que explora os triunfos e os sacrifícios – de Armstrong, da sua família, companheiros e da própria nação – numa das missões mais perigosas da história da humanidade.",
+   "country": "China, Japan, United States, United Kingdom",
    "trailers": [
     {
-     "source": "cE9bq37W3Qo",
+     "source": "TVowQ4LgwLk",
+     "type": "Trailer"
+    },
+    {
+     "source": "w4GtJB5WAlQ",
+     "type": "Trailer"
+    },
+    {
+     "source": "O9Y7DTCn7Cc",
      "type": "Trailer"
     }
    ],
-   "runtime": "50 min",
-   "status": "Continuing",
-   "director": [],
-   "writer": [
-    "Sterlin Harjo"
-   ],
-   "background": "https://images.metahub.space/background/medium/tt31289994/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31289994/img",
-   "awards": "2 wins & 11 nominations total",
-   "id": "tt31289994",
+   "runtime": "141 min",
+   "affiliates": {
+    "fandango_embed": "<p><a href=\"http://www.qksrv.net/click-7949808-10576760?url=http%3a%2f%2fwww.fandango.com%2ffirstman_206882%2fmovieoverview%3fwssaffid%3d11840%26wssac%3d123\"><img src=\"https://images.fandango.com/r1.0.538/ImageRenderer/111/168/images/no_image_111x168.jpg/206882/images/masterrepository/fandango/206882/fmn_tsr1sheet10_rgb_1.jpg\" alt=\"First Man\" title=\"First Man\" border=\"0\" /></a> Now Playing</p><p><a href=\"http://www.qksrv.net/click-7949808-10576760?url=http%3a%2f%2fwww.fandango.com%2ffirstman_206882%2fmovieoverview%3fwssaffid%3d11840%26wssac%3d123\">Movie Details</a> <a href=\"http://www.qksrv.net/click-7949808-10576760?url=http%3a%2f%2fwww.fandango.com%2fmovie-trailer%2ffirstman-trailer%2f206882%3fwssaffid%3d11840%26wssac%3d123\">Play Trailers</a></p><p><a href=\"http://www.qksrv.net/click-7949808-10576760?url=http%3a%2f%2fwww.fandango.com%2ffirstman_206882%2fmovietimes%3fwssaffid%3d11840%26wssac%3d123\"><img src=\"https://images.fandango.com/r1.0.538//images/global/buy_tickets.gif\" alt=\"Buy Tickets\" title=\"Click here to see showtimes and buy tickets!\" border=\"0\" /></a></p>",
+    "fandango_link": "http://www.qksrv.net/click-7949808-10576760?url=http%3a%2f%2fwww.fandango.com%2ffirstman_206882%2fmovieoverview%3fwssaffid%3d11840%26wssac%3d123"
+   },
+   "dvdRelease": "2019-01-08T00:00:00.000Z",
+   "background": "https://images.metahub.space/background/medium/tt1213641/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1213641/img",
+   "awards": "Won 1 Oscar. 32 wins & 193 nominations total",
+   "id": "tt1213641",
    "genres": [
-    "Crime",
+    "História",
     "Drama"
    ],
-   "releaseInfo": "2025",
+   "releaseInfo": "2018",
    "trailerStreams": [
     {
-     "title": "The Lowdown",
-     "ytId": "cE9bq37W3Qo"
+     "title": "First Man",
+     "ytId": "TVowQ4LgwLk"
+    },
+    {
+     "title": "First Man",
+     "ytId": "w4GtJB5WAlQ"
+    },
+    {
+     "title": "First Man",
+     "ytId": "O9Y7DTCn7Cc"
     }
    ],
    "links": [
     {
      "name": "7.3",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt31289994"
+     "url": "https://imdb.com/title/tt1213641"
     },
     {
-     "name": "The Lowdown",
+     "name": "First Man",
      "category": "share",
-     "url": "https://www.strem.io/s/series/the-lowdown-31289994"
+     "url": "https://www.strem.io/s/movie/first-man-1213641"
     },
     {
      "name": "Biography",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Biography"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Biography"
     },
     {
-     "name": "Comedy",
+     "name": "Drama",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Comedy"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
     },
     {
-     "name": "Crime",
+     "name": "History",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Crime"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=History"
     },
     {
-     "name": "Ethan Hawke",
+     "name": "Ryan Gosling",
      "category": "Cast",
-     "url": "stremio:///search?search=Ethan%20Hawke"
+     "url": "stremio:///search?search=Ryan%20Gosling"
     },
     {
-     "name": "Keith David",
+     "name": "Claire Foy",
      "category": "Cast",
-     "url": "stremio:///search?search=Keith%20David"
+     "url": "stremio:///search?search=Claire%20Foy"
     },
     {
-     "name": "Ryan Kiera Armstrong",
+     "name": "Jason Clarke",
      "category": "Cast",
-     "url": "stremio:///search?search=Ryan%20Kiera%20Armstrong"
+     "url": "stremio:///search?search=Jason%20Clarke"
     },
     {
-     "name": "Sterlin Harjo",
+     "name": "Josh Singer",
      "category": "Writers",
-     "url": "stremio:///search?search=Sterlin%20Harjo"
+     "url": "stremio:///search?search=Josh%20Singer"
+    },
+    {
+     "name": "James R. Hansen",
+     "category": "Writers",
+     "url": "stremio:///search?search=James%20R.%20Hansen"
+    },
+    {
+     "name": "Damien Chazelle",
+     "category": "Directors",
+     "url": "stremio:///search?search=Damien%20Chazelle"
     }
    ],
    "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
+    "defaultVideoId": "tt1213641",
+    "hasScheduledVideos": false
    },
-   "type": "series",
+   "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31289994.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt1213641.jpg"
   },
   {
    "name": "The Last Kingdom",
@@ -1034,72 +1067,105 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt4179452.jpg"
   },
   {
-   "id": "tt39749939",
-   "logo": "https://live.metahub.space/logo/medium/tt39749939/img",
-   "background": "https://live.metahub.space/background/medium/tt39749939/img",
-   "name": "Empress of Flames",
-   "description": "Born of royal blood, a fallen princess weaves through treachery and betrayal, trading her virtue for vengeance in a bid to reclaim her throne.",
-   "genres": [
-    "Drama"
-   ],
-   "releaseInfo": "2026",
-   "status": "Upcoming",
-   "trailers": [],
+   "name": "Vinland Saga",
    "cast": [
-    "Pimchanok Luevisadpaibul",
-    "Narilya Gulmongkolpech",
-    "Khemanit Jamikorn"
+    "Shin'ya Takahashi",
+    "Yûto Uemura",
+    "Mike Haimoto"
    ],
-   "credits_cast": [
+   "country": "Japan",
+   "description": "Baseado numa manga seinen histórica de acção escrita e ilustrada por Yukimura Makoto. Quando era criança, Thorfinn sentava-se aos pés do grande Leif Ericson e ficava fascinado com histórias selvagens de uma terra distante a oeste. Mas as suas fantasias juvenis foram destruídas por um ataque de mercenários. Criado pelos vikings que assassinaram a sua família, Thorfinn tornou-se um guerreiro aterrorizante, em busca de matar o líder do grupo, Askeladd, e vingar o seu pai. Sustentando Thorfinn durante a sua provação estão o seu orgulho pela sua família e os seus sonhos de uma terra fértil a ocidente, uma terra sem guerra ou escravatura... a terra que Leif chamou Vinland.",
+   "genre": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "imdbRating": "8.9",
+   "released": "2019-07-06T00:00:00.000Z",
+   "year": "2019–2023",
+   "status": "Ended",
+   "director": [],
+   "writer": [],
+   "runtime": "26 min",
+   "background": "https://images.metahub.space/background/medium/tt10233448/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10233448/img",
+   "awards": "10 wins & 40 nominations total",
+   "trailers": [
     {
-     "character": "",
-     "name": "Pimchanok Luevisadpaibul",
-     "profile_path": "/1dAa0G7gG3KbeF66HOof4DPXrpX.jpg",
-     "id": 127449
+     "source": "H3fS-bZ4e2E",
+     "type": "Trailer"
     },
     {
-     "character": "",
-     "name": "Narilya Gulmongkolpech",
-     "profile_path": "/eBa4fndcdfVcI4dNXi7ZFwMSXHL.jpg",
-     "id": 3131642
-    },
-    {
-     "character": "",
-     "name": "Khemanit Jamikorn",
-     "profile_path": "/jWnKARcHRRppqZWxelXWgFwARsq.jpg",
-     "id": 1259409
-    },
-    {
-     "character": "",
-     "name": "Prin Suparat",
-     "profile_path": "/lo6zChxhJrIGYaSZV46IG1K98Rw.jpg",
-     "id": 1256327
-    },
-    {
-     "character": "",
-     "name": "Pakorn Chatborirak",
-     "profile_path": "/91W248ta7g7htU9yTn7nxm4CMx6.jpg",
-     "id": 1339266
-    },
-    {
-     "character": "",
-     "name": "Amanda Chalisa Obdam",
-     "profile_path": "/3c3z0ErOaxWmxy7WWQSqEobTE08.jpg",
-     "id": 4118249
+     "source": "f8JrZ7Q_p-8",
+     "type": "Trailer"
     }
    ],
-   "credits_crew": [],
-   "director": [],
-   "language": "Thai",
-   "country": "Philippines, Thailand",
+   "id": "tt10233448",
+   "genres": [
+    "Animação",
+    "War & Politics",
+    "Action & Adventure"
+   ],
+   "releaseInfo": "2019",
+   "trailerStreams": [
+    {
+     "title": "Vinland Saga",
+     "ytId": "H3fS-bZ4e2E"
+    },
+    {
+     "title": "Vinland Saga",
+     "ytId": "f8JrZ7Q_p-8"
+    }
+   ],
+   "links": [
+    {
+     "name": "8.8",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt10233448"
+    },
+    {
+     "name": "Vinland Saga",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/vinland-saga-10233448"
+    },
+    {
+     "name": "Animation",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Animation"
+    },
+    {
+     "name": "Action",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Action"
+    },
+    {
+     "name": "Adventure",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Adventure"
+    },
+    {
+     "name": "Shin'ya Takahashi",
+     "category": "Cast",
+     "url": "stremio:///search?search=Shin'ya%20Takahashi"
+    },
+    {
+     "name": "Yûto Uemura",
+     "category": "Cast",
+     "url": "stremio:///search?search=Y%C3%BBto%20Uemura"
+    },
+    {
+     "name": "Mike Haimoto",
+     "category": "Cast",
+     "url": "stremio:///search?search=Mike%20Haimoto"
+    }
+   ],
    "behaviorHints": {
     "defaultVideoId": null,
     "hasScheduledVideos": true
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39749939.jpg",
-   "imdbRating": "5.8"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt10233448.jpg"
   }
  ]
 }
