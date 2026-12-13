@@ -59,90 +59,6 @@
    "imdbRating": "5.0"
   },
   {
-   "id": "tt35685457",
-   "logo": "https://live.metahub.space/logo/medium/tt35685457/img",
-   "background": "https://live.metahub.space/background/medium/tt35685457/img",
-   "name": "Tantara",
-   "description": "Durante anos de repressão e medo, o entretenimento na Coreia lutou por manter o sonho vivo e por um palco onde a determinação pudesse transformar-se em glória.",
-   "genres": [
-    "Drama",
-    "War & Politics"
-   ],
-   "releaseInfo": "2026",
-   "status": "Upcoming",
-   "trailers": [],
-   "cast": [
-    "Song Hye-kyo",
-    "Gong Yoo",
-    "Kim Seol-hyun"
-   ],
-   "credits_cast": [
-    {
-     "character": "Min-ja",
-     "name": "Song Hye-kyo",
-     "profile_path": "/tlAX3f82Mf5h0rznpVBVK7nD2om.jpg",
-     "id": 74421
-    },
-    {
-     "character": "Dong-gu",
-     "name": "Gong Yoo",
-     "profile_path": "/ocGoFb6TrK3uWGXt4WnuibUG1vD.jpg",
-     "id": 150903
-    },
-    {
-     "character": "Min-hee",
-     "name": "Kim Seol-hyun",
-     "profile_path": "/femMcHRxmj8wRTPP65pSdH0MxfW.jpg",
-     "id": 1374514
-    },
-    {
-     "character": "Gil-yeo",
-     "name": "Cha Seung-won",
-     "profile_path": "/zT9SINDaQylXoRTWMb9OdBjLjLt.jpg",
-     "id": 1248450
-    },
-    {
-     "character": "Yang-ja",
-     "name": "Lee Hanee",
-     "profile_path": "/yayAwtzM4ucEzakcVL0MGchesoc.jpg",
-     "id": 1364528
-    },
-    {
-     "character": "",
-     "name": "Na Moon-hee",
-     "profile_path": "/ly5hCJSjgCM0i2JQ0xeWqJZSliR.jpg",
-     "id": 123808
-    },
-    {
-     "character": "",
-     "name": "Kim Jung-woo",
-     "profile_path": "/csAAjpkDehFPlbmW9Bm43sLwrWp.jpg",
-     "id": 4062478
-    }
-   ],
-   "credits_crew": [
-    {
-     "department": "Directing",
-     "job": "Director",
-     "name": "Lee Yoon-jung",
-     "profile_path": "/vumqxz41XZKv2OkkVJLe1wY6e3M.jpg",
-     "id": 1803427
-    }
-   ],
-   "director": [
-    "Lee Yoon-jung"
-   ],
-   "language": "Korean",
-   "country": "South Korea",
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt35685457.jpg"
-  },
-  {
    "id": "tt41939482",
    "logo": "https://live.metahub.space/logo/medium/tt41939482/img",
    "background": "https://live.metahub.space/background/medium/tt41939482/img",
@@ -237,7 +153,116 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt41939482.jpg",
-   "imdbRating": "7.1"
+   "imdbRating": "7.3"
+  },
+  {
+   "id": "tt35685457",
+   "logo": "https://live.metahub.space/logo/medium/tt35685457/img",
+   "background": "https://live.metahub.space/background/medium/tt35685457/img",
+   "name": "Tantara",
+   "description": "Durante anos de repressão e medo, o entretenimento na Coreia lutou por manter o sonho vivo e por um palco onde a determinação pudesse transformar-se em glória.",
+   "genres": [
+    "Drama",
+    "War & Politics"
+   ],
+   "releaseInfo": "2026",
+   "status": "Upcoming",
+   "trailers": [],
+   "cast": [
+    "Song Hye-kyo",
+    "Gong Yoo",
+    "Kim Seol-hyun"
+   ],
+   "credits_cast": [
+    {
+     "character": "Min-ja",
+     "name": "Song Hye-kyo",
+     "profile_path": "/tlAX3f82Mf5h0rznpVBVK7nD2om.jpg",
+     "id": 74421
+    },
+    {
+     "character": "Dong-gu",
+     "name": "Gong Yoo",
+     "profile_path": "/ocGoFb6TrK3uWGXt4WnuibUG1vD.jpg",
+     "id": 150903
+    },
+    {
+     "character": "Min-hee",
+     "name": "Kim Seol-hyun",
+     "profile_path": "/femMcHRxmj8wRTPP65pSdH0MxfW.jpg",
+     "id": 1374514
+    },
+    {
+     "character": "Gil-yeo",
+     "name": "Cha Seung-won",
+     "profile_path": "/zT9SINDaQylXoRTWMb9OdBjLjLt.jpg",
+     "id": 1248450
+    },
+    {
+     "character": "Yang-ja",
+     "name": "Lee Hanee",
+     "profile_path": "/yayAwtzM4ucEzakcVL0MGchesoc.jpg",
+     "id": 1364528
+    },
+    {
+     "character": "",
+     "name": "Na Moon-hee",
+     "profile_path": "/ly5hCJSjgCM0i2JQ0xeWqJZSliR.jpg",
+     "id": 123808
+    },
+    {
+     "character": "",
+     "name": "Kim Jung-woo",
+     "profile_path": "/csAAjpkDehFPlbmW9Bm43sLwrWp.jpg",
+     "id": 4062478
+    }
+   ],
+   "credits_crew": [
+    {
+     "department": "Directing",
+     "job": "Director",
+     "name": "Lee Yoon-jung",
+     "profile_path": "/vumqxz41XZKv2OkkVJLe1wY6e3M.jpg",
+     "id": 1803427
+    }
+   ],
+   "director": [
+    "Lee Yoon-jung"
+   ],
+   "language": "Korean",
+   "country": "South Korea",
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt35685457.jpg",
+   "imdbRating": "8.5"
+  },
+  {
+   "cast": [
+    "Samuel Naor",
+    "Giovanna Cremonezi",
+    "Traplaudo",
+    "MC Chaverin",
+    "MC Drika",
+    "Mc GP",
+    "Nath Fischer",
+    "Nilo"
+   ],
+   "id": "tt52075430",
+   "type": "series",
+   "name": "Grifters",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52075430.jpg",
+   "description": "Farto de estar sem dinheiro e enterrado em dívidas familiares, Gabriel sente-se tentado a juntar-se aos seus amigos vigaristas, que cometem burlas online e levam uma vida de luxo.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "Crime"
+   ],
+   "imdbRating": "7.0"
   },
   {
    "id": "tt31614143",
@@ -330,31 +355,7 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31614143.jpg",
-   "imdbRating": "7.1"
-  },
-  {
-   "cast": [
-    "Samuel Naor",
-    "Giovanna Cremonezi",
-    "Traplaudo",
-    "MC Chaverin",
-    "MC Drika",
-    "Mc GP",
-    "Nath Fischer",
-    "Nilo"
-   ],
-   "id": "tt52075430",
-   "type": "series",
-   "name": "Grifters",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52075430.jpg",
-   "description": "Farto de estar sem dinheiro e enterrado em dívidas familiares, Gabriel sente-se tentado a juntar-se aos seus amigos vigaristas, que cometem burlas online e levam uma vida de luxo.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Drama",
-    "Crime"
-   ],
-   "imdbRating": "6.8"
+   "imdbRating": "7.0"
   },
   {
    "id": "tt36475261",
@@ -490,7 +491,7 @@
     "Sci-Fi & Fantasy",
     "Drama"
    ],
-   "imdbRating": "7.5"
+   "imdbRating": "7.6"
   },
   {
    "id": "tt39444596",
@@ -592,7 +593,7 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39444596.jpg",
-   "imdbRating": "7.4"
+   "imdbRating": "7.3"
   },
   {
    "id": "tt52101992",
@@ -645,7 +646,8 @@
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52101992.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52101992.jpg",
+   "imdbRating": "4.8"
   },
   {
    "id": "tt44082819",
@@ -701,7 +703,7 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt44082819.jpg",
-   "imdbRating": "7.0"
+   "imdbRating": "6.8"
   },
   {
    "cast": [
@@ -722,7 +724,8 @@
     "Animação",
     "Comédia",
     "Família"
-   ]
+   ],
+   "imdbRating": "8.0"
   },
   {
    "id": "tt39105696",
@@ -880,7 +883,7 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt47596904.jpg",
-   "imdbRating": "6.5"
+   "imdbRating": "6.3"
   },
   {
    "id": "tt38235612",
@@ -971,7 +974,7 @@
     }
    ],
    "director": [],
-   "imdbRating": "7.2",
+   "imdbRating": "7.1",
    "language": "French, English",
    "country": "France, Belgium, Canada",
    "behaviorHints": {
@@ -1086,7 +1089,7 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43728785.jpg",
-   "imdbRating": "4.9"
+   "imdbRating": "4.8"
   },
   {
    "cast": [
@@ -1204,7 +1207,7 @@
    "director": [
     "Stevie Cruz-Martin"
    ],
-   "imdbRating": "6.1",
+   "imdbRating": "6.2",
    "behaviorHints": {
     "defaultVideoId": null,
     "hasScheduledVideos": true
@@ -1239,7 +1242,7 @@
    "genres": [
     "Reality"
    ],
-   "imdbRating": "7.2"
+   "imdbRating": "7.3"
   }
  ]
 }

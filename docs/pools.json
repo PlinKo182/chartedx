@@ -473,11 +473,17 @@
    "rise": 36
   },
   {
-   "title": "The Mosquito Bowl",
-   "imdbId": "tt36413910",
+   "title": "How the Grinch Stole Christmas",
+   "imdbId": "tt0170016",
    "kind": "MOVIE",
    "pk": [
-    "nfx"
+    "nfx",
+    "prv",
+    "dnp",
+    "sst",
+    "sml",
+    "itu",
+    "amz"
    ],
    "rank": 22,
    "rise": 0
@@ -493,8 +499,8 @@
    "rise": 0
   },
   {
-   "title": "Possible Love",
-   "imdbId": "tt37803364",
+   "title": "The Mosquito Bowl",
+   "imdbId": "tt36413910",
    "kind": "MOVIE",
    "pk": [
     "nfx"
@@ -513,11 +519,11 @@
    "rise": 0
   },
   {
-   "title": "Avengers vs Doctor Doom",
-   "imdbId": "tt53055982",
+   "title": "Possible Love",
+   "imdbId": "tt37803364",
    "kind": "MOVIE",
    "pk": [
-    "dnp"
+    "nfx"
    ],
    "rank": 24,
    "rise": 0
@@ -534,12 +540,11 @@
    "rise": 0
   },
   {
-   "title": "American Pastoral",
-   "imdbId": "tt0376479",
+   "title": "Avengers vs Doctor Doom",
+   "imdbId": "tt53055982",
    "kind": "MOVIE",
    "pk": [
-    "mxx",
-    "wki"
+    "dnp"
    ],
    "rank": 25,
    "rise": 0
@@ -555,17 +560,12 @@
    "rise": 0
   },
   {
-   "title": "How the Grinch Stole Christmas",
-   "imdbId": "tt0170016",
+   "title": "American Pastoral",
+   "imdbId": "tt0376479",
    "kind": "MOVIE",
    "pk": [
-    "nfx",
-    "prv",
-    "dnp",
-    "sst",
-    "sml",
-    "itu",
-    "amz"
+    "mxx",
+    "wki"
    ],
    "rank": 26,
    "rise": 0
@@ -1286,12 +1286,12 @@
    "rise": 1
   },
   {
-   "title": "Dexter",
-   "imdbId": "tt0773262",
+   "title": "Breaking Bad",
+   "imdbId": "tt0903747",
    "kind": "SHOW",
    "pk": [
     "nfx",
-    "sst"
+    "amz"
    ],
    "rank": 56,
    "rise": 0
@@ -1475,14 +1475,15 @@
    "rise": 118
   },
   {
-   "title": "The Pitt",
-   "imdbId": "tt31938062",
+   "title": "Dexter",
+   "imdbId": "tt0773262",
    "kind": "SHOW",
    "pk": [
-    "mxx"
+    "nfx",
+    "sst"
    ],
    "rank": 64,
-   "rise": 29
+   "rise": 0
   },
   {
    "title": "Blade Runner 2049",
@@ -1498,15 +1499,14 @@
    "rise": 0
   },
   {
-   "title": "Breaking Bad",
-   "imdbId": "tt0903747",
+   "title": "The Pitt",
+   "imdbId": "tt31938062",
    "kind": "SHOW",
    "pk": [
-    "nfx",
-    "amz"
+    "mxx"
    ],
    "rank": 65,
-   "rise": 0
+   "rise": 29
   },
   {
    "title": "Hoosiers",
@@ -1913,14 +1913,16 @@
    "rise": 0
   },
   {
-   "title": "The Comeback",
-   "imdbId": "tt0434672",
+   "title": "Marshals",
+   "imdbId": "tt36849871",
    "kind": "SHOW",
    "pk": [
-    "mxx"
+    "sst",
+    "sml",
+    "amz"
    ],
    "rank": 83,
-   "rise": 86
+   "rise": 10
   },
   {
    "title": "Gangs of New York",
@@ -1936,16 +1938,15 @@
    "rise": 0
   },
   {
-   "title": "Marshals",
-   "imdbId": "tt36849871",
+   "title": "The Day of the Jackal",
+   "imdbId": "tt24053860",
    "kind": "SHOW",
    "pk": [
     "sst",
-    "sml",
     "amz"
    ],
    "rank": 84,
-   "rise": 10
+   "rise": 3
   },
   {
    "title": "Harry Potter and the Prisoner of Azkaban",
@@ -1962,15 +1963,14 @@
    "rise": 0
   },
   {
-   "title": "The Day of the Jackal",
-   "imdbId": "tt24053860",
+   "title": "Selling Sunset",
+   "imdbId": "tt9817298",
    "kind": "SHOW",
    "pk": [
-    "sst",
-    "amz"
+    "nfx"
    ],
    "rank": 85,
-   "rise": 3
+   "rise": 0
   },
   {
    "title": "The Brutalist",
@@ -1986,8 +1986,8 @@
    "rise": 0
   },
   {
-   "title": "Selling Sunset",
-   "imdbId": "tt9817298",
+   "title": "The Gentlemen",
+   "imdbId": "tt13210838",
    "kind": "SHOW",
    "pk": [
     "nfx"
@@ -2008,14 +2008,14 @@
    "rise": 0
   },
   {
-   "title": "The Gentlemen",
-   "imdbId": "tt13210838",
+   "title": "Silent Night",
+   "imdbId": "tt38961437",
    "kind": "SHOW",
    "pk": [
-    "nfx"
+    "mxx"
    ],
    "rank": 87,
-   "rise": 0
+   "rise": 4
   },
   {
    "title": "Once Upon a Time in... Hollywood",
@@ -2032,14 +2032,14 @@
    "rise": 37
   },
   {
-   "title": "Silent Night",
-   "imdbId": "tt38961437",
+   "title": "The Comeback",
+   "imdbId": "tt0434672",
    "kind": "SHOW",
    "pk": [
     "mxx"
    ],
    "rank": 88,
-   "rise": 4
+   "rise": 86
   },
   {
    "title": "Practical Magic",
@@ -2288,14 +2288,15 @@
    "rise": 1
   },
   {
-   "title": "True Detective",
-   "imdbId": "tt2356777",
+   "title": "Parks and Recreation",
+   "imdbId": "tt1266020",
    "kind": "SHOW",
    "pk": [
-    "mxx"
+    "prv",
+    "amz"
    ],
    "rank": 100,
-   "rise": 0
+   "rise": 1
   }
  ],
  "WEEKLY": [
@@ -3607,15 +3608,19 @@
    "rise": 0
   },
   {
-   "title": "I, Tonya",
-   "imdbId": "tt5580036",
+   "title": "Interstellar",
+   "imdbId": "tt0816692",
    "kind": "MOVIE",
    "pk": [
+    "nfx",
+    "prv",
     "mxx",
-    "wki"
+    "itu",
+    "wki",
+    "amz"
    ],
    "rank": 58,
-   "rise": 84
+   "rise": 42
   },
   {
    "title": "Furious",
@@ -3628,19 +3633,16 @@
    "rise": 174
   },
   {
-   "title": "Interstellar",
-   "imdbId": "tt0816692",
+   "title": "Spaceballs",
+   "imdbId": "tt0094012",
    "kind": "MOVIE",
    "pk": [
-    "nfx",
-    "prv",
-    "mxx",
+    "mgp",
     "itu",
-    "wki",
     "amz"
    ],
    "rank": 59,
-   "rise": 42
+   "rise": 590
   },
   {
    "title": "Black Clover",
@@ -3654,16 +3656,14 @@
    "rise": 0
   },
   {
-   "title": "Spaceballs",
-   "imdbId": "tt0094012",
+   "title": "Virtuous Women",
+   "imdbId": "tt33481268",
    "kind": "MOVIE",
    "pk": [
-    "mgp",
-    "itu",
-    "amz"
+    "nfx"
    ],
    "rank": 60,
-   "rise": 590
+   "rise": 0
   },
   {
    "title": "Chicago Fire",
@@ -3677,14 +3677,15 @@
    "rise": 16
   },
   {
-   "title": "Virtuous Women",
-   "imdbId": "tt33481268",
+   "title": "Insurgent",
+   "imdbId": "tt2908446",
    "kind": "MOVIE",
    "pk": [
-    "nfx"
+    "prv",
+    "mxx"
    ],
    "rank": 61,
-   "rise": 0
+   "rise": 1898
   },
   {
    "title": "Pride and Prejudice",
@@ -3698,15 +3699,15 @@
    "rise": 30
   },
   {
-   "title": "Insurgent",
-   "imdbId": "tt2908446",
+   "title": "Incendies",
+   "imdbId": "tt1255953",
    "kind": "MOVIE",
    "pk": [
     "prv",
-    "mxx"
+    "fil"
    ],
    "rank": 62,
-   "rise": 1898
+   "rise": 212
   },
   {
    "title": "Miami Vice",
@@ -3719,15 +3720,18 @@
    "rise": 241
   },
   {
-   "title": "Incendies",
-   "imdbId": "tt1255953",
+   "title": "Shutter Island",
+   "imdbId": "tt1130884",
    "kind": "MOVIE",
    "pk": [
-    "prv",
-    "fil"
+    "nfx",
+    "sst",
+    "sml",
+    "amz",
+    "itu"
    ],
    "rank": 63,
-   "rise": 212
+   "rise": 0
   },
   {
    "title": "The Good Daughter",
@@ -3740,18 +3744,14 @@
    "rise": 0
   },
   {
-   "title": "Shutter Island",
-   "imdbId": "tt1130884",
+   "title": "Friendship",
+   "imdbId": "tt30505698",
    "kind": "MOVIE",
    "pk": [
-    "nfx",
-    "sst",
-    "sml",
-    "amz",
-    "itu"
+    "nfx"
    ],
    "rank": 64,
-   "rise": 0
+   "rise": 900
   },
   {
    "title": "Widow's Bay",
@@ -3765,14 +3765,17 @@
    "rise": 0
   },
   {
-   "title": "Friendship",
-   "imdbId": "tt30505698",
+   "title": "Apocalypto",
+   "imdbId": "tt0472043",
    "kind": "MOVIE",
    "pk": [
-    "nfx"
+    "prv",
+    "alg",
+    "itu",
+    "amz"
    ],
    "rank": 65,
-   "rise": 900
+   "rise": 0
   },
   {
    "title": "Cape Fear",
@@ -3786,14 +3789,11 @@
    "rise": 0
   },
   {
-   "title": "Apocalypto",
-   "imdbId": "tt0472043",
+   "title": "The Hunchback, Soul of Paris",
+   "imdbId": "tt37267166",
    "kind": "MOVIE",
    "pk": [
-    "prv",
-    "alg",
-    "itu",
-    "amz"
+    "nfx"
    ],
    "rank": 66,
    "rise": 0
@@ -3812,14 +3812,18 @@
    "rise": 3
   },
   {
-   "title": "The Hunchback, Soul of Paris",
-   "imdbId": "tt37267166",
+   "title": "Marty Supreme",
+   "imdbId": "tt32916440",
    "kind": "MOVIE",
    "pk": [
-    "nfx"
+    "prv",
+    "itu",
+    "amz",
+    "fip",
+    "wki"
    ],
    "rank": 67,
-   "rise": 0
+   "rise": 43
   },
   {
    "title": "The Terminal List",
@@ -3832,18 +3836,17 @@
    "rise": 0
   },
   {
-   "title": "Marty Supreme",
-   "imdbId": "tt32916440",
+   "title": "Casino Royale",
+   "imdbId": "tt0381061",
    "kind": "MOVIE",
    "pk": [
     "prv",
     "itu",
-    "amz",
-    "fip",
-    "wki"
+    "wki",
+    "amz"
    ],
    "rank": 68,
-   "rise": 43
+   "rise": 0
   },
   {
    "title": "Outer Banks",
@@ -3856,17 +3859,15 @@
    "rise": 170
   },
   {
-   "title": "Casino Royale",
-   "imdbId": "tt0381061",
+   "title": "I, Tonya",
+   "imdbId": "tt5580036",
    "kind": "MOVIE",
    "pk": [
-    "prv",
-    "itu",
-    "wki",
-    "amz"
+    "mxx",
+    "wki"
    ],
    "rank": 69,
-   "rise": 0
+   "rise": 10
   },
   {
    "title": "Babylon Berlin",
@@ -3936,17 +3937,16 @@
    "rise": 116
   },
   {
-   "title": "Quantum of Solace",
-   "imdbId": "tt0830515",
+   "title": "Scrooged",
+   "imdbId": "tt0096061",
    "kind": "MOVIE",
    "pk": [
-    "prv",
-    "itu",
-    "wki",
+    "sst",
+    "sml",
     "amz"
    ],
    "rank": 73,
-   "rise": 55
+   "rise": 49
   },
   {
    "title": "Law & Order: Special Victims Unit",
@@ -3964,16 +3964,17 @@
    "rise": 43
   },
   {
-   "title": "Scrooged",
-   "imdbId": "tt0096061",
+   "title": "Quantum of Solace",
+   "imdbId": "tt0830515",
    "kind": "MOVIE",
    "pk": [
-    "sst",
-    "sml",
+    "prv",
+    "itu",
+    "wki",
     "amz"
    ],
    "rank": 74,
-   "rise": 49
+   "rise": 55
   },
   {
    "title": "Kimetsu no Yaiba",
@@ -7947,15 +7948,6 @@
    ]
   },
   {
-   "title": "Once Upon a Time",
-   "imdbId": "tt1843230",
-   "kind": "SHOW",
-   "pk": [
-    "dnp",
-    "prv"
-   ]
-  },
-  {
    "title": "The Sopranos",
    "imdbId": "tt0141842",
    "kind": "SHOW",
@@ -8243,6 +8235,15 @@
    "pk": [
     "sst",
     "sml"
+   ]
+  },
+  {
+   "title": "Once Upon a Time",
+   "imdbId": "tt1843230",
+   "kind": "SHOW",
+   "pk": [
+    "dnp",
+    "prv"
    ]
   },
   {
@@ -8961,6 +8962,15 @@
    ]
   },
   {
+   "title": "I, Tonya",
+   "imdbId": "tt5580036",
+   "kind": "MOVIE",
+   "pk": [
+    "mxx",
+    "wki"
+   ]
+  },
+  {
    "title": "Battlestar Galactica",
    "imdbId": "tt0407362",
    "kind": "SHOW",
@@ -9633,12 +9643,6 @@
    ]
   },
   {
-   "title": "Alfie",
-   "imdbId": "tt0060086",
-   "kind": "MOVIE",
-   "pk": []
-  },
-  {
    "title": "Tom Clancy's Jack Ryan",
    "imdbId": "tt5057054",
    "kind": "SHOW",
@@ -9690,15 +9694,6 @@
    "kind": "SHOW",
    "pk": [
     "dnp"
-   ]
-  },
-  {
-   "title": "I, Tonya",
-   "imdbId": "tt5580036",
-   "kind": "MOVIE",
-   "pk": [
-    "mxx",
-    "wki"
    ]
   },
   {
@@ -9931,6 +9926,12 @@
     "wki",
     "amz"
    ]
+  },
+  {
+   "title": "Alfie",
+   "imdbId": "tt0060086",
+   "kind": "MOVIE",
+   "pk": []
   },
   {
    "title": "Sharp Objects",
@@ -10274,17 +10275,6 @@
    ]
   },
   {
-   "title": "Going in Style",
-   "imdbId": "tt2568862",
-   "kind": "MOVIE",
-   "pk": [
-    "nfx",
-    "itu",
-    "wki",
-    "amz"
-   ]
-  },
-  {
    "title": "Shōgun",
    "imdbId": "tt2788316",
    "kind": "SHOW",
@@ -10517,14 +10507,6 @@
    "pk": []
   },
   {
-   "title": "The Lord of the Rings: The Rings of Power",
-   "imdbId": "tt7631058",
-   "kind": "SHOW",
-   "pk": [
-    "prv"
-   ]
-  },
-  {
    "title": "Is This Thing On?",
    "imdbId": "tt28083456",
    "kind": "MOVIE",
@@ -10651,6 +10633,14 @@
    ]
   },
   {
+   "title": "The Lord of the Rings: The Rings of Power",
+   "imdbId": "tt7631058",
+   "kind": "SHOW",
+   "pk": [
+    "prv"
+   ]
+  },
+  {
    "title": "The Shepherd and the Bear",
    "imdbId": "tt27623454",
    "kind": "MOVIE",
@@ -10702,6 +10692,17 @@
    ]
   },
   {
+   "title": "Going in Style",
+   "imdbId": "tt2568862",
+   "kind": "MOVIE",
+   "pk": [
+    "nfx",
+    "itu",
+    "wki",
+    "amz"
+   ]
+  },
+  {
    "title": "Sanditon",
    "imdbId": "tt8685324",
    "kind": "SHOW",
@@ -10723,14 +10724,6 @@
    "kind": "SHOW",
    "pk": [
     "nfx"
-   ]
-  },
-  {
-   "title": "Seized",
-   "imdbId": "tt39132432",
-   "kind": "MOVIE",
-   "pk": [
-    "mxx"
    ]
   },
   {
@@ -10760,6 +10753,14 @@
    "kind": "SHOW",
    "pk": [
     "dnp"
+   ]
+  },
+  {
+   "title": "Seized",
+   "imdbId": "tt39132432",
+   "kind": "MOVIE",
+   "pk": [
+    "mxx"
    ]
   },
   {
@@ -10851,6 +10852,14 @@
    "pk": []
   },
   {
+   "title": "WWE SmackDown",
+   "imdbId": "tt0227972",
+   "kind": "SHOW",
+   "pk": [
+    "nfx"
+   ]
+  },
+  {
    "title": "Gifted",
    "imdbId": "tt4481414",
    "kind": "MOVIE",
@@ -10859,14 +10868,6 @@
     "itu",
     "wki",
     "amz"
-   ]
-  },
-  {
-   "title": "WWE SmackDown",
-   "imdbId": "tt0227972",
-   "kind": "SHOW",
-   "pk": [
-    "nfx"
    ]
   },
   {
@@ -11556,20 +11557,20 @@
    ]
   },
   {
+   "title": "Vigil",
+   "imdbId": "tt11846996",
+   "kind": "SHOW",
+   "pk": [
+    "dnp"
+   ]
+  },
+  {
    "title": "A Knight of the Seven Kingdoms",
    "imdbId": "tt27497448",
    "kind": "SHOW",
    "pk": [
     "mxx",
     "amz"
-   ]
-  },
-  {
-   "title": "Vigil",
-   "imdbId": "tt11846996",
-   "kind": "SHOW",
-   "pk": [
-    "dnp"
    ]
   },
   {
@@ -12681,15 +12682,6 @@
    ]
   },
   {
-   "title": "Once Upon a Time",
-   "imdbId": "tt1843230",
-   "kind": "SHOW",
-   "pk": [
-    "dnp",
-    "prv"
-   ]
-  },
-  {
    "title": "Rick and Morty",
    "imdbId": "tt2861424",
    "kind": "SHOW",
@@ -13112,6 +13104,15 @@
     "itu",
     "amz",
     "wki"
+   ]
+  },
+  {
+   "title": "Once Upon a Time",
+   "imdbId": "tt1843230",
+   "kind": "SHOW",
+   "pk": [
+    "dnp",
+    "prv"
    ]
   },
   {
@@ -15233,6 +15234,14 @@
    ]
   },
   {
+   "title": "Crew Girl",
+   "imdbId": "tt38218082",
+   "kind": "SHOW",
+   "pk": [
+    "nfx"
+   ]
+  },
+  {
    "title": "Dragon Ball Super: Beerus",
    "imdbId": "tt39395275",
    "kind": "SHOW",
@@ -15240,14 +15249,6 @@
     "nfx",
     "cru",
     "cra"
-   ]
-  },
-  {
-   "title": "Crew Girl",
-   "imdbId": "tt38218082",
-   "kind": "SHOW",
-   "pk": [
-    "nfx"
    ]
   },
   {
@@ -15371,14 +15372,6 @@
    ]
   },
   {
-   "title": "Turn of the Tide",
-   "imdbId": "tt20268688",
-   "kind": "SHOW",
-   "pk": [
-    "nfx"
-   ]
-  },
-  {
    "title": "Star Trek: Strange New Worlds",
    "imdbId": "tt12327578",
    "kind": "SHOW",
@@ -15404,6 +15397,14 @@
    "kind": "SHOW",
    "pk": [
     "dnp"
+   ]
+  },
+  {
+   "title": "Turn of the Tide",
+   "imdbId": "tt20268688",
+   "kind": "SHOW",
+   "pk": [
+    "nfx"
    ]
   },
   {
@@ -15553,16 +15554,6 @@
    ]
   },
   {
-   "title": "SEAL Team",
-   "imdbId": "tt6473344",
-   "kind": "SHOW",
-   "pk": [
-    "nfx",
-    "sst",
-    "sml"
-   ]
-  },
-  {
    "title": "Hacks",
    "imdbId": "tt11815682",
    "kind": "SHOW",
@@ -15571,6 +15562,16 @@
     "sst",
     "sml",
     "amz"
+   ]
+  },
+  {
+   "title": "SEAL Team",
+   "imdbId": "tt6473344",
+   "kind": "SHOW",
+   "pk": [
+    "nfx",
+    "sst",
+    "sml"
    ]
   },
   {
@@ -15979,14 +15980,6 @@
    ]
   },
   {
-   "title": "Phony",
-   "imdbId": "tt21952924",
-   "kind": "SHOW",
-   "pk": [
-    "dnp"
-   ]
-  },
-  {
    "title": "28 Days Later",
    "imdbId": "tt0289043",
    "kind": "MOVIE",
@@ -15994,6 +15987,14 @@
     "amz",
     "itu",
     "wki"
+   ]
+  },
+  {
+   "title": "Phony",
+   "imdbId": "tt21952924",
+   "kind": "SHOW",
+   "pk": [
+    "dnp"
    ]
   },
   {
@@ -23284,16 +23285,16 @@
    ]
   },
   {
-   "title": "Chiranjeevi's Megaverse",
-   "imdbId": "tt50276390",
+   "title": "Raising the Cannons",
+   "imdbId": "tt43098190",
    "kind": "SHOW",
    "pk": [
     "nfx"
    ]
   },
   {
-   "title": "Raising the Cannons",
-   "imdbId": "tt43098190",
+   "title": "Chiranjeevi's Megaverse",
+   "imdbId": "tt50276390",
    "kind": "SHOW",
    "pk": [
     "nfx"
@@ -23380,8 +23381,8 @@
    ]
   },
   {
-   "title": "Boys of Tommen",
-   "imdbId": "tt39789523",
+   "title": "Last One Laughing: UK",
+   "imdbId": "tt35050741",
    "kind": "SHOW",
    "pk": [
     "prv"
@@ -23396,19 +23397,11 @@
    ]
   },
   {
-   "title": "Last One Laughing: UK",
-   "imdbId": "tt35050741",
+   "title": "Boys of Tommen",
+   "imdbId": "tt39789523",
    "kind": "SHOW",
    "pk": [
     "prv"
-   ]
-  },
-  {
-   "title": "Enfes Bir Aksam",
-   "imdbId": "tt34692051",
-   "kind": "SHOW",
-   "pk": [
-    "nfx"
    ]
   },
   {
@@ -23420,8 +23413,8 @@
    ]
   },
   {
-   "title": "The Twin",
-   "imdbId": "tt30495117",
+   "title": "Enfes Bir Aksam",
+   "imdbId": "tt34692051",
    "kind": "SHOW",
    "pk": [
     "nfx"
@@ -23436,8 +23429,8 @@
    ]
   },
   {
-   "title": "Monopoly",
-   "imdbId": "tt36460777",
+   "title": "The Twin",
+   "imdbId": "tt30495117",
    "kind": "SHOW",
    "pk": [
     "nfx"
@@ -23446,6 +23439,14 @@
   {
    "title": "Scooby-Doo: Origins",
    "imdbId": "tt32244582",
+   "kind": "SHOW",
+   "pk": [
+    "nfx"
+   ]
+  },
+  {
+   "title": "Monopoly",
+   "imdbId": "tt36460777",
    "kind": "SHOW",
    "pk": [
     "nfx"
@@ -23468,22 +23469,6 @@
    ]
   },
   {
-   "title": "The Asset",
-   "imdbId": "tt33293130",
-   "kind": "SHOW",
-   "pk": [
-    "nfx"
-   ]
-  },
-  {
-   "title": "Mark Rober's SCHOOLED!",
-   "imdbId": "tt37961042",
-   "kind": "SHOW",
-   "pk": [
-    "nfx"
-   ]
-  },
-  {
    "title": "The Eternaut",
    "imdbId": "tt27740241",
    "kind": "SHOW",
@@ -23494,6 +23479,22 @@
   {
    "title": "Old Dog, New Tricks",
    "imdbId": "tt30817086",
+   "kind": "SHOW",
+   "pk": [
+    "nfx"
+   ]
+  },
+  {
+   "title": "The Asset",
+   "imdbId": "tt33293130",
+   "kind": "SHOW",
+   "pk": [
+    "nfx"
+   ]
+  },
+  {
+   "title": "Mark Rober's SCHOOLED!",
+   "imdbId": "tt37961042",
    "kind": "SHOW",
    "pk": [
     "nfx"
@@ -23516,18 +23517,18 @@
    ]
   },
   {
-   "title": "Star Trek: Strange New Worlds",
-   "imdbId": "tt12327578",
-   "kind": "SHOW",
-   "pk": []
-  },
-  {
    "title": "Secret Level",
    "imdbId": "tt33204697",
    "kind": "SHOW",
    "pk": [
     "prv"
    ]
+  },
+  {
+   "title": "Star Trek: Strange New Worlds",
+   "imdbId": "tt12327578",
+   "kind": "SHOW",
+   "pk": []
   },
   {
    "title": "#1 Happy Family USA",
@@ -23544,16 +23545,16 @@
    ]
   },
   {
-   "title": "Vought Rising",
-   "imdbId": "tt33041431",
+   "title": "Tomb Raider",
+   "imdbId": "tt18381568",
    "kind": "SHOW",
    "pk": [
     "prv"
    ]
   },
   {
-   "title": "Tomb Raider",
-   "imdbId": "tt18381568",
+   "title": "Vought Rising",
+   "imdbId": "tt33041431",
    "kind": "SHOW",
    "pk": [
     "prv"
@@ -23568,14 +23569,6 @@
    ]
   },
   {
-   "title": "Mock the Week",
-   "imdbId": "tt0463827",
-   "kind": "SHOW",
-   "pk": [
-    "mxx"
-   ]
-  },
-  {
    "title": "The Witcher",
    "imdbId": "tt5180504",
    "kind": "SHOW",
@@ -23584,8 +23577,8 @@
    ]
   },
   {
-   "title": "Stuart Fails to Save the Universe",
-   "imdbId": "tt27497393",
+   "title": "Mock the Week",
+   "imdbId": "tt0463827",
    "kind": "SHOW",
    "pk": [
     "mxx"
@@ -23600,16 +23593,24 @@
    ]
   },
   {
-   "title": "Bride of the Barrier Master",
-   "imdbId": "tt43577911",
+   "title": "Stuart Fails to Save the Universe",
+   "imdbId": "tt27497393",
+   "kind": "SHOW",
+   "pk": [
+    "mxx"
+   ]
+  },
+  {
+   "title": "The Body at the Mansion",
+   "imdbId": "tt53251926",
    "kind": "SHOW",
    "pk": [
     "nfx"
    ]
   },
   {
-   "title": "The Body at the Mansion",
-   "imdbId": "tt53251926",
+   "title": "Bride of the Barrier Master",
+   "imdbId": "tt43577911",
    "kind": "SHOW",
    "pk": [
     "nfx"
@@ -24089,15 +24090,6 @@
    ]
   },
   {
-   "title": "Once Upon a Time",
-   "imdbId": "tt1843230",
-   "kind": "SHOW",
-   "pk": [
-    "dnp",
-    "prv"
-   ]
-  },
-  {
    "title": "The Vampire Diaries",
    "imdbId": "tt1405406",
    "kind": "SHOW",
@@ -24141,6 +24133,15 @@
    "kind": "SHOW",
    "pk": [
     "nfx"
+   ]
+  },
+  {
+   "title": "Once Upon a Time",
+   "imdbId": "tt1843230",
+   "kind": "SHOW",
+   "pk": [
+    "dnp",
+    "prv"
    ]
   },
   {
@@ -24619,6 +24620,15 @@
    ]
   },
   {
+   "title": "The O.C.",
+   "imdbId": "tt0362359",
+   "kind": "SHOW",
+   "pk": [
+    "prv",
+    "mxx"
+   ]
+  },
+  {
    "title": "Virgin River",
    "imdbId": "tt9077530",
    "kind": "SHOW",
@@ -24713,15 +24723,6 @@
    ]
   },
   {
-   "title": "Tales of Wedding Rings",
-   "imdbId": "tt30488398",
-   "kind": "SHOW",
-   "pk": [
-    "cru",
-    "cra"
-   ]
-  },
-  {
    "title": "You've Got Mail",
    "imdbId": "tt0128853",
    "kind": "MOVIE",
@@ -24752,15 +24753,6 @@
    ]
   },
   {
-   "title": "The O.C.",
-   "imdbId": "tt0362359",
-   "kind": "SHOW",
-   "pk": [
-    "prv",
-    "mxx"
-   ]
-  },
-  {
    "title": "Sex Education",
    "imdbId": "tt7767422",
    "kind": "SHOW",
@@ -24773,6 +24765,15 @@
    "imdbId": "tt18332852",
    "kind": "SHOW",
    "pk": []
+  },
+  {
+   "title": "Tales of Wedding Rings",
+   "imdbId": "tt30488398",
+   "kind": "SHOW",
+   "pk": [
+    "cru",
+    "cra"
+   ]
   },
   {
    "title": "About Time",
@@ -25091,14 +25092,11 @@
    ]
   },
   {
-   "title": "King Richard",
-   "imdbId": "tt9620288",
-   "kind": "MOVIE",
+   "title": "Eastbound & Down",
+   "imdbId": "tt0866442",
+   "kind": "SHOW",
    "pk": [
-    "nfx",
-    "amz",
-    "wki",
-    "itu"
+    "mxx"
    ]
   },
   {
@@ -25123,6 +25121,17 @@
    "kind": "SHOW",
    "pk": [
     "prv"
+   ]
+  },
+  {
+   "title": "King Richard",
+   "imdbId": "tt9620288",
+   "kind": "MOVIE",
+   "pk": [
+    "nfx",
+    "amz",
+    "wki",
+    "itu"
    ]
   },
   {
@@ -25242,15 +25251,6 @@
    "pk": []
   },
   {
-   "title": "All the Right Moves",
-   "imdbId": "tt0085154",
-   "kind": "MOVIE",
-   "pk": [
-    "itu",
-    "amz"
-   ]
-  },
-  {
    "title": "Her Wave",
    "imdbId": "tt43461935",
    "kind": "MOVIE",
@@ -25266,6 +25266,15 @@
     "amz",
     "itu",
     "wki"
+   ]
+  },
+  {
+   "title": "All the Right Moves",
+   "imdbId": "tt0085154",
+   "kind": "MOVIE",
+   "pk": [
+    "itu",
+    "amz"
    ]
   },
   {
@@ -25344,14 +25353,6 @@
    ]
   },
   {
-   "title": "Shaolin Soccer",
-   "imdbId": "tt0286112",
-   "kind": "MOVIE",
-   "pk": [
-    "itu"
-   ]
-  },
-  {
    "title": "BLUE LOCK",
    "imdbId": "tt15222080",
    "kind": "SHOW",
@@ -25369,11 +25370,11 @@
    ]
   },
   {
-   "title": "WWE NXT",
-   "imdbId": "tt1601141",
-   "kind": "SHOW",
+   "title": "Shaolin Soccer",
+   "imdbId": "tt0286112",
+   "kind": "MOVIE",
    "pk": [
-    "nfx"
+    "itu"
    ]
   },
   {
@@ -25401,13 +25402,11 @@
    "pk": []
   },
   {
-   "title": "Pickleball",
-   "imdbId": "tt30788209",
-   "kind": "MOVIE",
+   "title": "WWE NXT",
+   "imdbId": "tt1601141",
+   "kind": "SHOW",
    "pk": [
-    "prv",
-    "plx",
-    "itu"
+    "nfx"
    ]
   },
   {
@@ -25428,6 +25427,16 @@
    "pk": [
     "dnp",
     "amz"
+   ]
+  },
+  {
+   "title": "Pickleball",
+   "imdbId": "tt30788209",
+   "kind": "MOVIE",
+   "pk": [
+    "prv",
+    "plx",
+    "itu"
    ]
   },
   {
@@ -25558,15 +25567,6 @@
    ]
   },
   {
-   "title": "Fighting Spirit",
-   "imdbId": "tt0481256",
-   "kind": "SHOW",
-   "pk": [
-    "nfx",
-    "cra"
-   ]
-  },
-  {
    "title": "The Cage",
    "imdbId": "tt28288478",
    "kind": "SHOW",
@@ -25575,13 +25575,12 @@
    ]
   },
   {
-   "title": "Happy Gilmore",
-   "imdbId": "tt0116483",
-   "kind": "MOVIE",
+   "title": "Fighting Spirit",
+   "imdbId": "tt0481256",
+   "kind": "SHOW",
    "pk": [
-    "itu",
-    "wki",
-    "amz"
+    "nfx",
+    "cra"
    ]
   },
   {
@@ -25611,14 +25610,6 @@
    ]
   },
   {
-   "title": "Eastbound & Down",
-   "imdbId": "tt0866442",
-   "kind": "SHOW",
-   "pk": [
-    "mxx"
-   ]
-  },
-  {
    "title": "Tour de France: Unchained",
    "imdbId": "tt19296314",
    "kind": "SHOW",
@@ -25639,6 +25630,16 @@
    "imdbId": "tt1100089",
    "kind": "MOVIE",
    "pk": []
+  },
+  {
+   "title": "Happy Gilmore",
+   "imdbId": "tt0116483",
+   "kind": "MOVIE",
+   "pk": [
+    "itu",
+    "wki",
+    "amz"
+   ]
   },
   {
    "title": "Karate Kid: Legends",
@@ -25663,14 +25664,6 @@
    ]
   },
   {
-   "title": "BAKI-DOU: The Invincible Samurai",
-   "imdbId": "tt38201910",
-   "kind": "SHOW",
-   "pk": [
-    "nfx"
-   ]
-  },
-  {
    "title": "The Karate Kid",
    "imdbId": "tt1155076",
    "kind": "MOVIE",
@@ -25681,12 +25674,20 @@
    ]
   },
   {
-   "title": "Earnhardt",
-   "imdbId": "tt32367551",
-   "kind": "SHOW",
+   "title": "Speed Racer",
+   "imdbId": "tt0811080",
+   "kind": "MOVIE",
    "pk": [
-    "prv"
+    "itu",
+    "wki",
+    "amz"
    ]
+  },
+  {
+   "title": "Warrior",
+   "imdbId": "tt1291584",
+   "kind": "MOVIE",
+   "pk": []
   }
  ],
  "G:doc": [
@@ -26195,12 +26196,6 @@
    ]
   },
   {
-   "title": "Pompei: Below the Clouds",
-   "imdbId": "tt36874833",
-   "kind": "MOVIE",
-   "pk": []
-  },
-  {
    "title": "Loving Karma",
    "imdbId": "tt42177741",
    "kind": "MOVIE",
@@ -26220,6 +26215,12 @@
    "title": "The Curse of Oak Island",
    "imdbId": "tt3455408",
    "kind": "SHOW",
+   "pk": []
+  },
+  {
+   "title": "Pompei: Below the Clouds",
+   "imdbId": "tt36874833",
+   "kind": "MOVIE",
    "pk": []
   },
   {
@@ -26295,14 +26296,6 @@
    ]
   },
   {
-   "title": "The Incredible Dr. Pol",
-   "imdbId": "tt2136396",
-   "kind": "SHOW",
-   "pk": [
-    "dnp"
-   ]
-  },
-  {
    "title": "Alone",
    "imdbId": "tt4803766",
    "kind": "SHOW",
@@ -26315,14 +26308,6 @@
    "imdbId": "tt0385752",
    "kind": "MOVIE",
    "pk": []
-  },
-  {
-   "title": "Eat the Rich: The GameStop Saga",
-   "imdbId": "tt14036920",
-   "kind": "SHOW",
-   "pk": [
-    "nfx"
-   ]
   },
   {
    "title": "Fiddlin'",
@@ -26350,6 +26335,14 @@
    ]
   },
   {
+   "title": "Eat the Rich: The GameStop Saga",
+   "imdbId": "tt14036920",
+   "kind": "SHOW",
+   "pk": [
+    "nfx"
+   ]
+  },
+  {
    "title": "Dance of the Wild",
    "imdbId": "tt43216891",
    "kind": "MOVIE",
@@ -26363,14 +26356,6 @@
    "imdbId": "tt1152758",
    "kind": "MOVIE",
    "pk": []
-  },
-  {
-   "title": "Don't F**k with Cats: Hunting an Internet Killer",
-   "imdbId": "tt11318602",
-   "kind": "SHOW",
-   "pk": [
-    "nfx"
-   ]
   },
   {
    "title": "Welcome to Wrexham",
@@ -26402,6 +26387,14 @@
    "kind": "MOVIE",
    "pk": [
     "dnp"
+   ]
+  },
+  {
+   "title": "Don't F**k with Cats: Hunting an Internet Killer",
+   "imdbId": "tt11318602",
+   "kind": "SHOW",
+   "pk": [
+    "nfx"
    ]
   },
   {
@@ -26477,6 +26470,14 @@
     "nfx",
     "sst",
     "sml"
+   ]
+  },
+  {
+   "title": "City of Ghosts",
+   "imdbId": "tt6333056",
+   "kind": "MOVIE",
+   "pk": [
+    "prv"
    ]
   }
  ],
@@ -27340,20 +27341,20 @@
    ]
   },
   {
-   "title": "Once Upon a Time",
-   "imdbId": "tt1843230",
-   "kind": "SHOW",
-   "pk": [
-    "dnp",
-    "prv"
-   ]
-  },
-  {
    "title": "The Sopranos",
    "imdbId": "tt0141842",
    "kind": "SHOW",
    "pk": [
     "mxx"
+   ]
+  },
+  {
+   "title": "Black Clover",
+   "imdbId": "tt7441658",
+   "kind": "SHOW",
+   "pk": [
+    "cra",
+    "cru"
    ]
   }
  ],
@@ -27822,14 +27823,6 @@
    ]
   },
   {
-   "title": "The Middle",
-   "imdbId": "tt1442464",
-   "kind": "SHOW",
-   "pk": [
-    "nfx"
-   ]
-  },
-  {
    "title": "Spider-Man: Across the Spider-Verse",
    "imdbId": "tt9362722",
    "kind": "MOVIE",
@@ -27844,6 +27837,14 @@
    "imdbId": "tt0056751",
    "kind": "SHOW",
    "pk": []
+  },
+  {
+   "title": "The Middle",
+   "imdbId": "tt1442464",
+   "kind": "SHOW",
+   "pk": [
+    "nfx"
+   ]
   },
   {
    "title": "8-Bit Christmas",
@@ -28027,12 +28028,6 @@
    ]
   },
   {
-   "title": "Rebelde",
-   "imdbId": "tt0414766",
-   "kind": "SHOW",
-   "pk": []
-  },
-  {
    "title": "My Brilliant Career",
    "imdbId": "tt37352716",
    "kind": "SHOW",
@@ -28071,6 +28066,12 @@
     "wki",
     "amz"
    ]
+  },
+  {
+   "title": "Rebelde",
+   "imdbId": "tt0414766",
+   "kind": "SHOW",
+   "pk": []
   },
   {
    "title": "Harry Potter and the Chamber of Secrets",
@@ -28284,15 +28285,6 @@
    ]
   },
   {
-   "title": "Haunted",
-   "imdbId": "tt0113269",
-   "kind": "MOVIE",
-   "pk": [
-    "prv",
-    "amz"
-   ]
-  },
-  {
    "title": "The Wonder Years",
    "imdbId": "tt12682076",
    "kind": "SHOW",
@@ -28317,6 +28309,14 @@
    "kind": "MOVIE",
    "pk": [
     "wki"
+   ]
+  },
+  {
+   "title": "Noelle",
+   "imdbId": "tt5097410",
+   "kind": "MOVIE",
+   "pk": [
+    "dnp"
    ]
   }
  ],
@@ -29019,6 +29019,15 @@
    ]
   },
   {
+   "title": "I, Tonya",
+   "imdbId": "tt5580036",
+   "kind": "MOVIE",
+   "pk": [
+    "mxx",
+    "wki"
+   ]
+  },
+  {
    "title": "Teen Wolf",
    "imdbId": "tt1567432",
    "kind": "SHOW",
@@ -29195,18 +29204,6 @@
     "wki",
     "amz"
    ]
-  },
-  {
-   "title": "How to Train Your Dragon",
-   "imdbId": "tt26743210",
-   "kind": "MOVIE",
-   "pk": [
-    "sst",
-    "sml",
-    "amz",
-    "itu",
-    "wki"
-   ]
   }
  ],
  "G:msc": [
@@ -29333,12 +29330,6 @@
    ]
   },
   {
-   "title": "Rebelde",
-   "imdbId": "tt0414766",
-   "kind": "SHOW",
-   "pk": []
-  },
-  {
    "title": "Elvis",
    "imdbId": "tt3704428",
    "kind": "MOVIE",
@@ -29366,6 +29357,12 @@
     "wki",
     "amz"
    ]
+  },
+  {
+   "title": "Rebelde",
+   "imdbId": "tt0414766",
+   "kind": "SHOW",
+   "pk": []
   },
   {
    "title": "Whiplash",
@@ -29408,6 +29405,14 @@
     "itu",
     "wki",
     "amz"
+   ]
+  },
+  {
+   "title": "Don't Say Good Luck",
+   "imdbId": "tt36590417",
+   "kind": "MOVIE",
+   "pk": [
+    "nfx"
    ]
   },
   {
@@ -29461,14 +29466,6 @@
     "prv",
     "itu",
     "amz"
-   ]
-  },
-  {
-   "title": "Empire",
-   "imdbId": "tt3228904",
-   "kind": "SHOW",
-   "pk": [
-    "dnp"
    ]
   },
   {
@@ -29640,14 +29637,6 @@
    ]
   },
   {
-   "title": "Sesame Street",
-   "imdbId": "tt0063951",
-   "kind": "SHOW",
-   "pk": [
-    "nfx"
-   ]
-  },
-  {
    "title": "Sound of Metal",
    "imdbId": "tt5363618",
    "kind": "MOVIE",
@@ -29692,6 +29681,14 @@
    "kind": "SHOW",
    "pk": [
     "mxx"
+   ]
+  },
+  {
+   "title": "Sesame Street",
+   "imdbId": "tt0063951",
+   "kind": "SHOW",
+   "pk": [
+    "nfx"
    ]
   },
   {
@@ -29840,16 +29837,6 @@
    ]
   },
   {
-   "title": "The Hunchback of Notre Dame",
-   "imdbId": "tt0116583",
-   "kind": "MOVIE",
-   "pk": [
-    "dnp",
-    "itu",
-    "amz"
-   ]
-  },
-  {
    "title": "The Idea of You",
    "imdbId": "tt9466114",
    "kind": "MOVIE",
@@ -29892,6 +29879,14 @@
    ]
   },
   {
+   "title": "Empire",
+   "imdbId": "tt3228904",
+   "kind": "SHOW",
+   "pk": [
+    "dnp"
+   ]
+  },
+  {
    "title": "Paths of Glory",
    "imdbId": "tt0050825",
    "kind": "MOVIE",
@@ -29899,6 +29894,16 @@
     "prv",
     "itu",
     "wki",
+    "amz"
+   ]
+  },
+  {
+   "title": "The Hunchback of Notre Dame",
+   "imdbId": "tt0116583",
+   "kind": "MOVIE",
+   "pk": [
+    "dnp",
+    "itu",
     "amz"
    ]
   },
@@ -30121,17 +30126,6 @@
    "kind": "MOVIE",
    "pk": [
     "nfx"
-   ]
-  },
-  {
-   "title": "Soul",
-   "imdbId": "tt2948372",
-   "kind": "MOVIE",
-   "pk": [
-    "dnp",
-    "amz",
-    "itu",
-    "wki"
    ]
   }
  ],
@@ -30416,15 +30410,6 @@
    ]
   },
   {
-   "title": "Once Upon a Time",
-   "imdbId": "tt1843230",
-   "kind": "SHOW",
-   "pk": [
-    "dnp",
-    "prv"
-   ]
-  },
-  {
    "title": "Black Clover",
    "imdbId": "tt7441658",
    "kind": "SHOW",
@@ -30524,6 +30509,15 @@
     "wki",
     "amz",
     "itu"
+   ]
+  },
+  {
+   "title": "Once Upon a Time",
+   "imdbId": "tt1843230",
+   "kind": "SHOW",
+   "pk": [
+    "dnp",
+    "prv"
    ]
   },
   {
@@ -30987,19 +30981,19 @@
    "pk": []
   },
   {
-   "title": "The Lord of the Rings: The Rings of Power",
-   "imdbId": "tt7631058",
-   "kind": "SHOW",
-   "pk": [
-    "prv"
-   ]
-  },
-  {
    "title": "The Terror",
    "imdbId": "tt2708480",
    "kind": "SHOW",
    "pk": [
     "amz"
+   ]
+  },
+  {
+   "title": "The Lord of the Rings: The Rings of Power",
+   "imdbId": "tt7631058",
+   "kind": "SHOW",
+   "pk": [
+    "prv"
    ]
   },
   {
@@ -32286,15 +32280,6 @@
    ]
   },
   {
-   "title": "Tales of Wedding Rings",
-   "imdbId": "tt30488398",
-   "kind": "SHOW",
-   "pk": [
-    "cru",
-    "cra"
-   ]
-  },
-  {
    "title": "Arcane: League of Legends",
    "imdbId": "tt11126994",
    "kind": "SHOW",
@@ -32310,6 +32295,15 @@
     "amz",
     "itu",
     "wki"
+   ]
+  },
+  {
+   "title": "Tales of Wedding Rings",
+   "imdbId": "tt30488398",
+   "kind": "SHOW",
+   "pk": [
+    "cru",
+    "cra"
    ]
   },
   {
@@ -32632,16 +32626,6 @@
    ]
   },
   {
-   "title": "Code Geass: Lelouch of the Rebellion",
-   "imdbId": "tt0994314",
-   "kind": "SHOW",
-   "pk": [
-    "nfx",
-    "cru",
-    "cra"
-   ]
-  },
-  {
    "title": "Blue Eye Samurai",
    "imdbId": "tt13309742",
    "kind": "SHOW",
@@ -32773,14 +32757,6 @@
    ]
   },
   {
-   "title": "In Waves",
-   "imdbId": "tt27672817",
-   "kind": "MOVIE",
-   "pk": [
-    "nfx"
-   ]
-  },
-  {
    "title": "Haikyu!!",
    "imdbId": "tt3398540",
    "kind": "SHOW",
@@ -32789,6 +32765,14 @@
     "cra",
     "cru",
     "prv"
+   ]
+  },
+  {
+   "title": "In Waves",
+   "imdbId": "tt27672817",
+   "kind": "MOVIE",
+   "pk": [
+    "nfx"
    ]
   },
   {
@@ -32809,14 +32793,24 @@
    ]
   },
   {
-   "title": "Inazuma Eleven",
-   "imdbId": "tt8533890",
-   "kind": "SHOW",
-   "pk": []
-  },
-  {
    "title": "Tokyo Ghoul",
    "imdbId": "tt3741634",
+   "kind": "SHOW",
+   "pk": [
+    "nfx"
+   ]
+  },
+  {
+   "title": "The Year Without a Santa Claus",
+   "imdbId": "tt0072424",
+   "kind": "MOVIE",
+   "pk": [
+    "itu"
+   ]
+  },
+  {
+   "title": "The Ramparts of Ice",
+   "imdbId": "tt39123061",
    "kind": "SHOW",
    "pk": [
     "nfx"
@@ -33073,17 +33067,6 @@
    "pk": []
   },
   {
-   "title": "Braveheart",
-   "imdbId": "tt0112573",
-   "kind": "MOVIE",
-   "pk": [
-    "dnp",
-    "itu",
-    "wki",
-    "amz"
-   ]
-  },
-  {
    "title": "Deadwood",
    "imdbId": "tt0348914",
    "kind": "SHOW",
@@ -33321,14 +33304,6 @@
    ]
   },
   {
-   "title": "A Great Awakening",
-   "imdbId": "tt33305882",
-   "kind": "MOVIE",
-   "pk": [
-    "nfx"
-   ]
-  },
-  {
    "title": "The House of the Spirits",
    "imdbId": "tt33022938",
    "kind": "SHOW",
@@ -33349,11 +33324,27 @@
    ]
   },
   {
+   "title": "A Great Awakening",
+   "imdbId": "tt33305882",
+   "kind": "MOVIE",
+   "pk": [
+    "nfx"
+   ]
+  },
+  {
    "title": "Hamnet",
    "imdbId": "tt14905854",
    "kind": "MOVIE",
    "pk": [
     "wki"
+   ]
+  },
+  {
+   "title": "Ratched",
+   "imdbId": "tt7423538",
+   "kind": "SHOW",
+   "pk": [
+    "nfx"
    ]
   },
   {
@@ -33365,11 +33356,14 @@
    ]
   },
   {
-   "title": "Ratched",
-   "imdbId": "tt7423538",
-   "kind": "SHOW",
+   "title": "Braveheart",
+   "imdbId": "tt0112573",
+   "kind": "MOVIE",
    "pk": [
-    "nfx"
+    "dnp",
+    "itu",
+    "wki",
+    "amz"
    ]
   },
   {
@@ -33583,14 +33577,6 @@
    ]
   },
   {
-   "title": "Faraway Downs",
-   "imdbId": "tt21158320",
-   "kind": "SHOW",
-   "pk": [
-    "dnp"
-   ]
-  },
-  {
    "title": "Wolf Hall",
    "imdbId": "tt3556920",
    "kind": "SHOW",
@@ -33631,6 +33617,14 @@
    ]
   },
   {
+   "title": "Faraway Downs",
+   "imdbId": "tt21158320",
+   "kind": "SHOW",
+   "pk": [
+    "dnp"
+   ]
+  },
+  {
    "title": "Dark Waters",
    "imdbId": "tt9071322",
    "kind": "MOVIE",
@@ -33653,12 +33647,6 @@
    "pk": []
   },
   {
-   "title": "Free Birds",
-   "imdbId": "tt1621039",
-   "kind": "MOVIE",
-   "pk": []
-  },
-  {
    "title": "The Uprising",
    "imdbId": "tt36983905",
    "kind": "MOVIE",
@@ -33673,6 +33661,12 @@
    "pk": [
     "nfx"
    ]
+  },
+  {
+   "title": "Free Birds",
+   "imdbId": "tt1621039",
+   "kind": "MOVIE",
+   "pk": []
   },
   {
    "title": "Great Expectations",
@@ -34741,17 +34735,6 @@
    ]
   },
   {
-   "title": "Braveheart",
-   "imdbId": "tt0112573",
-   "kind": "MOVIE",
-   "pk": [
-    "dnp",
-    "itu",
-    "wki",
-    "amz"
-   ]
-  },
-  {
    "title": "Fauda",
    "imdbId": "tt4565380",
    "kind": "SHOW",
@@ -34909,16 +34892,16 @@
    ]
   },
   {
-   "title": "The Wall",
-   "imdbId": "tt4218696",
+   "title": "Midway",
+   "imdbId": "tt6924650",
    "kind": "MOVIE",
    "pk": [
     "prv"
    ]
   },
   {
-   "title": "Midway",
-   "imdbId": "tt6924650",
+   "title": "The Wall",
+   "imdbId": "tt4218696",
    "kind": "MOVIE",
    "pk": [
     "prv"
@@ -34983,14 +34966,6 @@
    ]
   },
   {
-   "title": "Boots",
-   "imdbId": "tt27987047",
-   "kind": "SHOW",
-   "pk": [
-    "nfx"
-   ]
-  },
-  {
    "title": "The Quiet American",
    "imdbId": "tt0258068",
    "kind": "MOVIE",
@@ -35012,11 +34987,30 @@
    ]
   },
   {
+   "title": "Boots",
+   "imdbId": "tt27987047",
+   "kind": "SHOW",
+   "pk": [
+    "nfx"
+   ]
+  },
+  {
    "title": "The Other Side",
    "imdbId": "tt31410442",
    "kind": "MOVIE",
    "pk": [
     "prv"
+   ]
+  },
+  {
+   "title": "Braveheart",
+   "imdbId": "tt0112573",
+   "kind": "MOVIE",
+   "pk": [
+    "dnp",
+    "itu",
+    "wki",
+    "amz"
    ]
   },
   {
@@ -35173,14 +35167,6 @@
    ]
   },
   {
-   "title": "Faraway Downs",
-   "imdbId": "tt21158320",
-   "kind": "SHOW",
-   "pk": [
-    "dnp"
-   ]
-  },
-  {
    "title": "The Ministry of Ungentlemanly Warfare",
    "imdbId": "tt5177120",
    "kind": "MOVIE",
@@ -35201,6 +35187,14 @@
     "itu",
     "amz",
     "wki"
+   ]
+  },
+  {
+   "title": "Faraway Downs",
+   "imdbId": "tt21158320",
+   "kind": "SHOW",
+   "pk": [
+    "dnp"
    ]
   },
   {
@@ -35619,19 +35613,19 @@
    ]
   },
   {
-   "title": "Cowboy Bebop",
-   "imdbId": "tt0213338",
-   "kind": "SHOW",
-   "pk": [
-    "nfx"
-   ]
-  },
-  {
    "title": "Jet",
    "imdbId": "tt34581665",
    "kind": "MOVIE",
    "pk": [
     "prv"
+   ]
+  },
+  {
+   "title": "Cowboy Bebop",
+   "imdbId": "tt0213338",
+   "kind": "SHOW",
+   "pk": [
+    "nfx"
    ]
   },
   {
@@ -35805,12 +35799,6 @@
    ]
   },
   {
-   "title": "Hostiles",
-   "imdbId": "tt5478478",
-   "kind": "MOVIE",
-   "pk": []
-  },
-  {
    "title": "Man of the West",
    "imdbId": "tt0051899",
    "kind": "MOVIE",
@@ -35825,6 +35813,12 @@
    "title": "Longmire",
    "imdbId": "tt1836037",
    "kind": "SHOW",
+   "pk": []
+  },
+  {
+   "title": "Hostiles",
+   "imdbId": "tt5478478",
+   "kind": "MOVIE",
    "pk": []
   },
   {
@@ -35858,6 +35852,17 @@
    ]
   },
   {
+   "title": "3:10 to Yuma",
+   "imdbId": "tt0381849",
+   "kind": "MOVIE",
+   "pk": [
+    "wki",
+    "fil",
+    "alg",
+    "amz"
+   ]
+  },
+  {
    "title": "Rambo: Last Blood",
    "imdbId": "tt1206885",
    "kind": "MOVIE",
@@ -35868,20 +35873,20 @@
    ]
   },
   {
-   "title": "Once Upon a Time in the West",
-   "imdbId": "tt0064116",
-   "kind": "MOVIE",
-   "pk": [
-    "itu",
-    "wki"
-   ]
-  },
-  {
    "title": "Rango",
    "imdbId": "tt1192628",
    "kind": "MOVIE",
    "pk": [
     "amz",
+    "itu",
+    "wki"
+   ]
+  },
+  {
+   "title": "Once Upon a Time in the West",
+   "imdbId": "tt0064116",
+   "kind": "MOVIE",
+   "pk": [
     "itu",
     "wki"
    ]
@@ -36160,16 +36165,6 @@
    ]
   },
   {
-   "title": "Redeeming Love",
-   "imdbId": "tt11365186",
-   "kind": "MOVIE",
-   "pk": [
-    "itu",
-    "wki",
-    "amz"
-   ]
-  },
-  {
    "title": "Heaven's Gate",
    "imdbId": "tt0080855",
    "kind": "MOVIE",
@@ -36182,6 +36177,16 @@
    "imdbId": "tt2582782",
    "kind": "MOVIE",
    "pk": []
+  },
+  {
+   "title": "Redeeming Love",
+   "imdbId": "tt11365186",
+   "kind": "MOVIE",
+   "pk": [
+    "itu",
+    "wki",
+    "amz"
+   ]
   },
   {
    "title": "The Legend of Zorro",
@@ -36298,24 +36303,6 @@
    ]
   },
   {
-   "title": "Frontier",
-   "imdbId": "tt4686698",
-   "kind": "SHOW",
-   "pk": [
-    "nfx"
-   ]
-  },
-  {
-   "title": "True Grit",
-   "imdbId": "tt1403865",
-   "kind": "MOVIE",
-   "pk": [
-    "amz",
-    "itu",
-    "wki"
-   ]
-  },
-  {
    "title": "Run, Man, Run",
    "imdbId": "tt0062825",
    "kind": "MOVIE",
@@ -36332,20 +36319,27 @@
    ]
   },
   {
+   "title": "True Grit",
+   "imdbId": "tt1403865",
+   "kind": "MOVIE",
+   "pk": [
+    "amz",
+    "itu",
+    "wki"
+   ]
+  },
+  {
    "title": "Lonely are the Brave",
    "imdbId": "tt0056195",
    "kind": "MOVIE",
    "pk": []
   },
   {
-   "title": "3:10 to Yuma",
-   "imdbId": "tt0381849",
-   "kind": "MOVIE",
+   "title": "Frontier",
+   "imdbId": "tt4686698",
+   "kind": "SHOW",
    "pk": [
-    "wki",
-    "fil",
-    "alg",
-    "amz"
+    "nfx"
    ]
   },
   {
@@ -36465,6 +36459,15 @@
    "pk": []
   },
   {
+   "title": "The O.C.",
+   "imdbId": "tt0362359",
+   "kind": "SHOW",
+   "pk": [
+    "prv",
+    "mxx"
+   ]
+  },
+  {
    "title": "Hell's Kitchen",
    "imdbId": "tt0437005",
    "kind": "SHOW",
@@ -36475,15 +36478,6 @@
    "imdbId": "tt2352789",
    "kind": "SHOW",
    "pk": []
-  },
-  {
-   "title": "The O.C.",
-   "imdbId": "tt0362359",
-   "kind": "SHOW",
-   "pk": [
-    "prv",
-    "mxx"
-   ]
   },
   {
    "title": "RuPaul's Drag Race",
@@ -36599,6 +36593,14 @@
    ]
   },
   {
+   "title": "Sister Wives",
+   "imdbId": "tt1721666",
+   "kind": "SHOW",
+   "pk": [
+    "mxx"
+   ]
+  },
+  {
    "title": "7vs.Wild",
    "imdbId": "tt16994878",
    "kind": "SHOW",
@@ -36621,12 +36623,6 @@
    "pk": [
     "nfx"
    ]
-  },
-  {
-   "title": "MasterChef",
-   "imdbId": "tt1694423",
-   "kind": "SHOW",
-   "pk": []
   },
   {
    "title": "The Traitors",
@@ -36671,6 +36667,12 @@
    "pk": [
     "mxx"
    ]
+  },
+  {
+   "title": "MasterChef Australia",
+   "imdbId": "tt1433870",
+   "kind": "SHOW",
+   "pk": []
   },
   {
    "title": "The Curse of Oak Island",
@@ -36731,19 +36733,19 @@
    ]
   },
   {
+   "title": "Atlanta",
+   "imdbId": "tt4288182",
+   "kind": "SHOW",
+   "pk": [
+    "dnp"
+   ]
+  },
+  {
    "title": "Sunshine through the Rain",
    "imdbId": "tt36982492",
    "kind": "SHOW",
    "pk": [
     "nfx"
-   ]
-  },
-  {
-   "title": "The Incredible Dr. Pol",
-   "imdbId": "tt2136396",
-   "kind": "SHOW",
-   "pk": [
-    "dnp"
    ]
   },
   {
@@ -36767,14 +36769,6 @@
    "pk": []
   },
   {
-   "title": "Atlanta",
-   "imdbId": "tt4288182",
-   "kind": "SHOW",
-   "pk": [
-    "dnp"
-   ]
-  },
-  {
    "title": "Welcome to Wrexham",
    "imdbId": "tt14674086",
    "kind": "SHOW",
@@ -36783,14 +36777,14 @@
    ]
   },
   {
-   "title": "Temptation Island México",
-   "imdbId": "tt29473465",
+   "title": "MasterChef",
+   "imdbId": "tt1694423",
    "kind": "SHOW",
    "pk": []
   },
   {
-   "title": "Dance Moms",
-   "imdbId": "tt1991410",
+   "title": "Temptation Island México",
+   "imdbId": "tt29473465",
    "kind": "SHOW",
    "pk": []
   },
@@ -36811,6 +36805,12 @@
    ]
   },
   {
+   "title": "Dance Moms",
+   "imdbId": "tt1991410",
+   "kind": "SHOW",
+   "pk": []
+  },
+  {
    "title": "The Floor",
    "imdbId": "tt7914040",
    "kind": "SHOW",
@@ -36821,14 +36821,6 @@
    "imdbId": "tt5994364",
    "kind": "SHOW",
    "pk": []
-  },
-  {
-   "title": "Sister Wives",
-   "imdbId": "tt1721666",
-   "kind": "SHOW",
-   "pk": [
-    "mxx"
-   ]
   },
   {
    "title": "Love Is Blind",
@@ -36861,22 +36853,6 @@
    ]
   },
   {
-   "title": "Allegedly with Ellison Barber",
-   "imdbId": "tt42814597",
-   "kind": "SHOW",
-   "pk": [
-    "nfx"
-   ]
-  },
-  {
-   "title": "WWE NXT",
-   "imdbId": "tt1601141",
-   "kind": "SHOW",
-   "pk": [
-    "nfx"
-   ]
-  },
-  {
    "title": "The Traitors: UK",
    "imdbId": "tt23743442",
    "kind": "SHOW",
@@ -36896,6 +36872,14 @@
    "kind": "SHOW",
    "pk": [
     "ahy"
+   ]
+  },
+  {
+   "title": "WWE NXT",
+   "imdbId": "tt1601141",
+   "kind": "SHOW",
+   "pk": [
+    "nfx"
    ]
   },
   {
@@ -36925,6 +36909,14 @@
    "pk": []
   },
   {
+   "title": "Allegedly with Ellison Barber",
+   "imdbId": "tt42814597",
+   "kind": "SHOW",
+   "pk": [
+    "nfx"
+   ]
+  },
+  {
    "title": "Naked and Afraid: Global Showdown",
    "imdbId": "tt40903597",
    "kind": "SHOW",
@@ -36949,18 +36941,18 @@
    ]
   },
   {
+   "title": "Jackass",
+   "imdbId": "tt0264263",
+   "kind": "SHOW",
+   "pk": []
+  },
+  {
    "title": "90 Day Fiancé",
    "imdbId": "tt3469050",
    "kind": "SHOW",
    "pk": [
     "mxx"
    ]
-  },
-  {
-   "title": "Jackass",
-   "imdbId": "tt0264263",
-   "kind": "SHOW",
-   "pk": []
   },
   {
    "title": "Big Brother",
@@ -36985,20 +36977,6 @@
    ]
   },
   {
-   "title": "Stars and Vows: Anele & Buzza",
-   "imdbId": "tt45857574",
-   "kind": "SHOW",
-   "pk": [
-    "nfx"
-   ]
-  },
-  {
-   "title": "MasterChef Australia",
-   "imdbId": "tt1433870",
-   "kind": "SHOW",
-   "pk": []
-  },
-  {
    "title": "The Empty Man",
    "imdbId": "tt5867314",
    "kind": "MOVIE",
@@ -37017,11 +36995,11 @@
    ]
   },
   {
-   "title": "Extreme Cheapskates",
-   "imdbId": "tt2152721",
+   "title": "Stars and Vows: Anele & Buzza",
+   "imdbId": "tt45857574",
    "kind": "SHOW",
    "pk": [
-    "mxx"
+    "nfx"
    ]
   },
   {
@@ -37038,6 +37016,14 @@
    "kind": "SHOW",
    "pk": [
     "nfx"
+   ]
+  },
+  {
+   "title": "Extreme Cheapskates",
+   "imdbId": "tt2152721",
+   "kind": "SHOW",
+   "pk": [
+    "mxx"
    ]
   },
   {
@@ -37083,6 +37069,12 @@
    "pk": [
     "ahy"
    ]
+  },
+  {
+   "title": "Mystery at Blind Frog Ranch",
+   "imdbId": "tt13634306",
+   "kind": "SHOW",
+   "pk": []
   }
  ],
  "G:eur": [
@@ -37346,6 +37338,12 @@
    "pk": []
   },
   {
+   "title": "Detectorists",
+   "imdbId": "tt4082744",
+   "kind": "SHOW",
+   "pk": []
+  },
+  {
    "title": "Vikings",
    "imdbId": "tt2306299",
    "kind": "SHOW",
@@ -37381,6 +37379,12 @@
     "wki",
     "amz"
    ]
+  },
+  {
+   "title": "Fawlty Towers",
+   "imdbId": "tt0072500",
+   "kind": "SHOW",
+   "pk": []
   },
   {
    "title": "The Grand Tour",
@@ -37805,12 +37809,6 @@
    ]
   },
   {
-   "title": "Serial (Bad) Weddings",
-   "imdbId": "tt2800240",
-   "kind": "MOVIE",
-   "pk": []
-  },
-  {
    "title": "Blackadder",
    "imdbId": "tt0084988",
    "kind": "SHOW",
@@ -37840,12 +37838,6 @@
    "pk": [
     "nfx"
    ]
-  },
-  {
-   "title": "Detectorists",
-   "imdbId": "tt4082744",
-   "kind": "SHOW",
-   "pk": []
   },
   {
    "title": "My Brilliant Friend",
@@ -37889,12 +37881,6 @@
    ]
   },
   {
-   "title": "Catastrophe",
-   "imdbId": "tt4374208",
-   "kind": "SHOW",
-   "pk": []
-  },
-  {
    "title": "Balas & Bolinhos - O Regresso",
    "imdbId": "tt0414851",
    "kind": "MOVIE",
@@ -37909,6 +37895,12 @@
    "pk": [
     "jfb"
    ]
+  },
+  {
+   "title": "Wolf Hall",
+   "imdbId": "tt3556920",
+   "kind": "SHOW",
+   "pk": []
   }
  ],
  "G:crm": [
@@ -38945,15 +38937,6 @@
    ]
   },
   {
-   "title": "Once Upon a Time",
-   "imdbId": "tt1843230",
-   "kind": "SHOW",
-   "pk": [
-    "dnp",
-    "prv"
-   ]
-  },
-  {
    "title": "Black Clover",
    "imdbId": "tt7441658",
    "kind": "SHOW",
@@ -38997,6 +38980,15 @@
    "kind": "SHOW",
    "pk": [
     "nfx"
+   ]
+  },
+  {
+   "title": "Once Upon a Time",
+   "imdbId": "tt1843230",
+   "kind": "SHOW",
+   "pk": [
+    "dnp",
+    "prv"
    ]
   },
   {
@@ -39632,15 +39624,6 @@
    ]
   },
   {
-   "title": "Tales of Wedding Rings",
-   "imdbId": "tt30488398",
-   "kind": "SHOW",
-   "pk": [
-    "cru",
-    "cra"
-   ]
-  },
-  {
    "title": "Arcane: League of Legends",
    "imdbId": "tt11126994",
    "kind": "SHOW",
@@ -39679,6 +39662,15 @@
    "pk": [
     "prv",
     "mxx"
+   ]
+  },
+  {
+   "title": "Tales of Wedding Rings",
+   "imdbId": "tt30488398",
+   "kind": "SHOW",
+   "pk": [
+    "cru",
+    "cra"
    ]
   },
   {
@@ -40416,15 +40408,6 @@
    ]
   },
   {
-   "title": "Haunted",
-   "imdbId": "tt0113269",
-   "kind": "MOVIE",
-   "pk": [
-    "prv",
-    "amz"
-   ]
-  },
-  {
    "title": "Under the Shadow",
    "imdbId": "tt4273292",
    "kind": "MOVIE",
@@ -40452,15 +40435,6 @@
    ]
   },
   {
-   "title": "IT: Welcome to Derry",
-   "imdbId": "tt19244304",
-   "kind": "SHOW",
-   "pk": [
-    "mxx",
-    "amz"
-   ]
-  },
-  {
    "title": "Final Destination Bloodlines",
    "imdbId": "tt9619824",
    "kind": "MOVIE",
@@ -40469,6 +40443,15 @@
     "wki",
     "amz",
     "itu"
+   ]
+  },
+  {
+   "title": "IT: Welcome to Derry",
+   "imdbId": "tt19244304",
+   "kind": "SHOW",
+   "pk": [
+    "mxx",
+    "amz"
    ]
   },
   {
@@ -40486,12 +40469,6 @@
    "pk": [
     "nfx"
    ]
-  },
-  {
-   "title": "Beauty and the Beast",
-   "imdbId": "tt2193041",
-   "kind": "SHOW",
-   "pk": []
   },
   {
    "title": "The Substance",
@@ -40521,6 +40498,15 @@
    ]
   },
   {
+   "title": "Haunted",
+   "imdbId": "tt0113269",
+   "kind": "MOVIE",
+   "pk": [
+    "prv",
+    "amz"
+   ]
+  },
+  {
    "title": "Strange: Junji Ito's Tales for Sleepless Nights",
    "imdbId": "tt43619474",
    "kind": "SHOW",
@@ -40544,6 +40530,12 @@
    ]
   },
   {
+   "title": "Beauty and the Beast",
+   "imdbId": "tt2193041",
+   "kind": "SHOW",
+   "pk": []
+  },
+  {
    "title": "Tokyo Ghoul",
    "imdbId": "tt3741634",
    "kind": "SHOW",
@@ -40556,15 +40548,6 @@
    "imdbId": "tt1974419",
    "kind": "MOVIE",
    "pk": []
-  },
-  {
-   "title": "God Is a Bullet",
-   "imdbId": "tt14270702",
-   "kind": "MOVIE",
-   "pk": [
-    "prv",
-    "wki"
-   ]
   },
   {
    "title": "Something Very Bad Is Going to Happen",
@@ -40594,14 +40577,19 @@
    ]
   },
   {
-   "title": "Thanksgiving",
-   "imdbId": "tt1448754",
+   "title": "Midsommar",
+   "imdbId": "tt8772262",
    "kind": "MOVIE",
    "pk": [
-    "prv",
-    "amz",
-    "itu",
     "wki"
+   ]
+  },
+  {
+   "title": "Alien: Earth",
+   "imdbId": "tt13623632",
+   "kind": "SHOW",
+   "pk": [
+    "dnp"
    ]
   }
  ]
