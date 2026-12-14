@@ -1102,70 +1102,102 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt28553375.jpg"
   },
   {
-   "name": "Three Identical Strangers",
-   "year": "2018",
-   "runtime": "97 min",
-   "genre": [
-    "Documentary",
-    "Biography",
-    "Drama"
-   ],
-   "released": "2018-11-30T00:00:00.000Z",
-   "director": [
-    "Tim Wardle"
-   ],
+   "name": "Pressure",
+   "awards": "1 win total",
    "cast": [
-    "Robert Shafran",
-    "Michael Domnitz",
-    "Howard Schneider"
+    "Andrew Scott",
+    "Brendan Fraser",
+    "Kerry Condon"
    ],
-   "imdbRating": "7.6",
-   "description": "Na Nova York de 1980, três completos estranhos descobrem que são trigêmeos idênticos separados durante o nascimento. Aos 19 anos, a feliz reunião dos três os lança para uma fama internacional, mas também traz um segredo extraordinário e perturbador, capaz de transformar a compreensão da natureza humana.",
-   "country": "United Kingdom, United States",
-   "awards": "Nominated for 3 Primetime Emmys. 12 wins & 58 nominations total",
+   "country": "United Kingdom, France, United States",
+   "description": "Nas tensas 72 horas que antecederam o Dia D, o general Dwight D. Eisenhower e o capitão James Stagg enfrentam uma escolha impossível: lançar a invasão marítima mais perigosa da história ou arriscar-se a perder completamente a guerra.",
+   "director": [
+    "Anthony Maras"
+   ],
+   "genre": [
+    "Drama",
+    "History",
+    "Thriller"
+   ],
+   "imdbRating": "7.3",
+   "released": "2026-05-29T00:00:00.000Z",
+   "writer": [
+    "David Haig",
+    "Anthony Maras"
+   ],
+   "year": "2026",
+   "runtime": "101 min",
    "trailers": [
     {
-     "source": "uM5TQ4f7ycw",
+     "source": "jjdOSchcobk",
+     "type": "Trailer"
+    },
+    {
+     "source": "EBh1LGRwiis",
+     "type": "Trailer"
+    },
+    {
+     "source": "urSij5ZVhBc",
+     "type": "Trailer"
+    },
+    {
+     "source": "xcPgrKoXe_c",
+     "type": "Trailer"
+    },
+    {
+     "source": "_gQwG9Xi13g",
+     "type": "Trailer"
+    },
+    {
+     "source": "zdM4tdLQBg0",
      "type": "Trailer"
     }
    ],
-   "writer": [
-    "Tim Wardle"
-   ],
-   "background": "https://images.metahub.space/background/medium/tt7664504/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7664504/img",
-   "dvdRelease": "2018-10-02T00:00:00.000Z",
-   "id": "tt7664504",
+   "background": "https://images.metahub.space/background/medium/tt32547691/img",
+   "logo": "https://images.metahub.space/logo/medium/tt32547691/img",
+   "id": "tt32547691",
    "genres": [
-    "Documentário"
+    "Thriller",
+    "História",
+    "Guerra"
    ],
-   "releaseInfo": "2018",
+   "releaseInfo": "2026",
    "trailerStreams": [
     {
-     "title": "Three Identical Strangers",
-     "ytId": "uM5TQ4f7ycw"
+     "title": "Pressure",
+     "ytId": "jjdOSchcobk"
+    },
+    {
+     "title": "Pressure",
+     "ytId": "EBh1LGRwiis"
+    },
+    {
+     "title": "Pressure",
+     "ytId": "urSij5ZVhBc"
+    },
+    {
+     "title": "Pressure",
+     "ytId": "xcPgrKoXe_c"
+    },
+    {
+     "title": "Pressure",
+     "ytId": "_gQwG9Xi13g"
+    },
+    {
+     "title": "Pressure",
+     "ytId": "zdM4tdLQBg0"
     }
    ],
    "links": [
     {
-     "name": "7.6",
+     "name": "7.3",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt7664504"
+     "url": "https://imdb.com/title/tt32547691"
     },
     {
-     "name": "Three Identical Strangers",
+     "name": "Pressure",
      "category": "share",
-     "url": "https://www.strem.io/s/movie/three-identical-strangers-7664504"
-    },
-    {
-     "name": "Documentary",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Documentary"
-    },
-    {
-     "name": "Biography",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Biography"
+     "url": "https://www.strem.io/s/movie/pressure-32547691"
     },
     {
      "name": "Drama",
@@ -1173,38 +1205,53 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
     },
     {
-     "name": "Robert Shafran",
-     "category": "Cast",
-     "url": "stremio:///search?search=Robert%20Shafran"
+     "name": "History",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=History"
     },
     {
-     "name": "Michael Domnitz",
-     "category": "Cast",
-     "url": "stremio:///search?search=Michael%20Domnitz"
+     "name": "Thriller",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Thriller"
     },
     {
-     "name": "Howard Schneider",
+     "name": "Andrew Scott",
      "category": "Cast",
-     "url": "stremio:///search?search=Howard%20Schneider"
+     "url": "stremio:///search?search=Andrew%20Scott"
     },
     {
-     "name": "Tim Wardle",
+     "name": "Brendan Fraser",
+     "category": "Cast",
+     "url": "stremio:///search?search=Brendan%20Fraser"
+    },
+    {
+     "name": "Kerry Condon",
+     "category": "Cast",
+     "url": "stremio:///search?search=Kerry%20Condon"
+    },
+    {
+     "name": "David Haig",
      "category": "Writers",
-     "url": "stremio:///search?search=Tim%20Wardle"
+     "url": "stremio:///search?search=David%20Haig"
     },
     {
-     "name": "Tim Wardle",
+     "name": "Anthony Maras",
+     "category": "Writers",
+     "url": "stremio:///search?search=Anthony%20Maras"
+    },
+    {
+     "name": "Anthony Maras",
      "category": "Directors",
-     "url": "stremio:///search?search=Tim%20Wardle"
+     "url": "stremio:///search?search=Anthony%20Maras"
     }
    ],
    "behaviorHints": {
-    "defaultVideoId": "tt7664504",
+    "defaultVideoId": "tt32547691",
     "hasScheduledVideos": false
    },
    "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt7664504.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt32547691.jpg"
   }
  ]
 }
