@@ -456,7 +456,35 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt49910378.jpg",
-   "imdbRating": "6.0"
+   "imdbRating": "5.9"
+  },
+  {
+   "id": "tt37678101",
+   "logo": "https://live.metahub.space/logo/medium/tt37678101/img",
+   "background": "https://live.metahub.space/background/medium/tt37678101/img",
+   "name": "Bluey Cookalongs",
+   "description": "Australian families in their kitchens, creating delicious memories with kid-safe knives, family recipes, and giggles. These cooking adventures celebrate the joy of making, sharing, and failing together.",
+   "genres": [
+    "Kids",
+    "Família"
+   ],
+   "releaseInfo": "2025",
+   "status": "Continuing",
+   "runtime": "3 min",
+   "trailers": [],
+   "cast": [],
+   "credits_cast": [],
+   "credits_crew": [],
+   "director": [],
+   "language": "English",
+   "country": "Australia",
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37678101.jpg"
   },
   {
    "name": "Call Me Bae",
@@ -1146,6 +1174,18 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt16447750.jpg"
   },
   {
+   "id": "tt43098190",
+   "type": "series",
+   "name": "Raising the Cannons",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43098190.jpg",
+   "description": "Neste reality, o astro Nick Cannon revela os bastidores e as polêmicas da criação compartilhada com as seis mães de seus 12 filhos e filhas.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Reality"
+   ]
+  },
+  {
    "cast": [
     "Chiranjeevi"
    ],
@@ -1158,18 +1198,6 @@
    "releaseInfo": "2026",
    "genres": [
     "Talk"
-   ]
-  },
-  {
-   "id": "tt43098190",
-   "type": "series",
-   "name": "Raising the Cannons",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43098190.jpg",
-   "description": "Neste reality, o astro Nick Cannon revela os bastidores e as polêmicas da criação compartilhada com as seis mães de seus 12 filhos e filhas.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Reality"
    ]
   },
   {
@@ -2251,36 +2279,6 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39789523.jpg"
   },
   {
-   "id": "tt53310817",
-   "logo": "https://live.metahub.space/logo/medium/tt53310817/img",
-   "background": "https://live.metahub.space/background/medium/tt53310817/img",
-   "name": "Cyberpunk: Night City Stories",
-   "description": "Night City. A cidade mais perigosa dos Novos Estados Unidos, a Cidade dos Sonhos. Uma megalópole impulsionada por tecnologia de ponta, governada por impiedosas megacorporações e obcecada por fama, poder e riqueza. Um lugar onde criminosos violentos escondem paixões secretas, românticos crônicos buscam amor verdadeiro pagando por hora e os ricos e poderosos trancam seus segredos em coberturas douradas. Em Night City, os sonhos mais selvagens parecem estar ao seu alcance, e os desejos mais sombrios estão à espera de serem satisfeitos. Você encontra esperança, desgosto e humanidade em cada esquina... e todo mundo tem uma história para contar.",
-   "genres": [
-    "Animação",
-    "Sci-Fi & Fantasy",
-    "Action & Adventure"
-   ],
-   "status": "Upcoming",
-   "trailers": [
-    {
-     "source": "mRmIINaUnmg",
-     "type": "Trailer"
-    }
-   ],
-   "cast": [],
-   "credits_cast": [],
-   "credits_crew": [],
-   "director": [],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://image.tmdb.org/t/p/w500/nmckEMrt5UkmBENnY11tksl06wz.jpg"
-  },
-  {
    "name": "Last One Laughing: UK",
    "cast": [
     "Jimmy Carr",
@@ -2367,144 +2365,34 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt35050741.jpg"
   },
   {
-   "id": "tt30495117",
-   "logo": "https://live.metahub.space/logo/medium/tt30495117/img",
-   "background": "https://live.metahub.space/background/medium/tt30495117/img",
-   "name": "The Twin",
-   "description": "Após um trágico acidente, um homem desesperado recorre ao irmão gêmeo distante e à cunhada, desencadeando uma série de acontecimentos devastadores.",
+   "id": "tt53310817",
+   "logo": "https://live.metahub.space/logo/medium/tt53310817/img",
+   "background": "https://live.metahub.space/background/medium/tt53310817/img",
+   "name": "Cyberpunk: Night City Stories",
+   "description": "Night City. A cidade mais perigosa dos Novos Estados Unidos, a Cidade dos Sonhos. Uma megalópole impulsionada por tecnologia de ponta, governada por impiedosas megacorporações e obcecada por fama, poder e riqueza. Um lugar onde criminosos violentos escondem paixões secretas, românticos crônicos buscam amor verdadeiro pagando por hora e os ricos e poderosos trancam seus segredos em coberturas douradas. Em Night City, os sonhos mais selvagens parecem estar ao seu alcance, e os desejos mais sombrios estão à espera de serem satisfeitos. Você encontra esperança, desgosto e humanidade em cada esquina... e todo mundo tem uma história para contar.",
    "genres": [
-    "Crime"
+    "Animação",
+    "Sci-Fi & Fantasy",
+    "Action & Adventure"
    ],
-   "releaseInfo": "2027",
-   "status": "Continuing",
-   "trailers": [],
-   "cast": [
-    "Jamie Dornan",
-    "Mackenzie Davis",
-    "Iain De Caestecker"
-   ],
-   "credits_cast": [
-    {
-     "character": "Adam / Lee",
-     "name": "Jamie Dornan",
-     "profile_path": "/qmTiAm3LII5moykSriVkJCeysKC.jpg",
-     "id": 1254583
-    },
-    {
-     "character": "Nicola",
-     "name": "Mackenzie Davis",
-     "profile_path": "/ekQbEIKh26jbz17P0wwLbo6uNs9.jpg",
-     "id": 1110405
-    },
-    {
-     "character": "",
-     "name": "Iain De Caestecker",
-     "profile_path": "/1xYV3gY412Sy2f5LE2gi5is0GaV.jpg",
-     "id": 956764
-    },
-    {
-     "character": "",
-     "name": "Gary Lewis",
-     "profile_path": "/cOaibfAluUeWPtcSOjedfGXn9ym.jpg",
-     "id": 480
-    }
-   ],
-   "credits_crew": [],
-   "director": [],
-   "language": "English",
-   "country": "United Kingdom, United States",
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt30495117.jpg"
-  },
-  {
-   "name": "1670",
-   "cast": [
-    "Bartlomiej Topa",
-    "Katarzyna Herman",
-    "Martyna Byczkowska"
-   ],
-   "country": "Poland",
-   "description": "Um nobre excêntrico enfrenta disputas familiares e conflitos com camponeses na sua busca para se tornar a pessoa mais famosa da Polónia.",
-   "genre": [
-    "Comedy",
-    "History"
-   ],
-   "imdbRating": "7.9",
-   "released": "2023-12-13T00:00:00.000Z",
-   "year": "2023–",
+   "status": "Upcoming",
    "trailers": [
     {
-     "source": "C3DfavV0Et8",
+     "source": "mRmIINaUnmg",
      "type": "Trailer"
     }
    ],
-   "runtime": "35 min",
-   "status": "Continuing",
+   "cast": [],
+   "credits_cast": [],
+   "credits_crew": [],
    "director": [],
-   "writer": [],
-   "background": "https://images.metahub.space/background/medium/tt29420686/img",
-   "logo": "https://images.metahub.space/logo/medium/tt29420686/img",
-   "awards": "1 win & 1 nomination total",
-   "id": "tt29420686",
-   "genres": [
-    "Comédia"
-   ],
-   "releaseInfo": "2023",
-   "trailerStreams": [
-    {
-     "title": "1670",
-     "ytId": "C3DfavV0Et8"
-    }
-   ],
-   "links": [
-    {
-     "name": "7.9",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt29420686"
-    },
-    {
-     "name": "1670",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/1670-29420686"
-    },
-    {
-     "name": "Comedy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Comedy"
-    },
-    {
-     "name": "History",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=History"
-    },
-    {
-     "name": "Bartlomiej Topa",
-     "category": "Cast",
-     "url": "stremio:///search?search=Bartlomiej%20Topa"
-    },
-    {
-     "name": "Katarzyna Herman",
-     "category": "Cast",
-     "url": "stremio:///search?search=Katarzyna%20Herman"
-    },
-    {
-     "name": "Martyna Byczkowska",
-     "category": "Cast",
-     "url": "stremio:///search?search=Martyna%20Byczkowska"
-    }
-   ],
    "behaviorHints": {
     "defaultVideoId": null,
     "hasScheduledVideos": true
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt29420686.jpg"
+   "poster": "https://image.tmdb.org/t/p/w500/nmckEMrt5UkmBENnY11tksl06wz.jpg"
   },
   {
    "name": "Old Money",
@@ -2604,6 +2492,61 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt34692051.jpg"
   },
   {
+   "id": "tt30495117",
+   "logo": "https://live.metahub.space/logo/medium/tt30495117/img",
+   "background": "https://live.metahub.space/background/medium/tt30495117/img",
+   "name": "The Twin",
+   "description": "Após um trágico acidente, um homem desesperado recorre ao irmão gêmeo distante e à cunhada, desencadeando uma série de acontecimentos devastadores.",
+   "genres": [
+    "Crime"
+   ],
+   "releaseInfo": "2027",
+   "status": "Continuing",
+   "trailers": [],
+   "cast": [
+    "Jamie Dornan",
+    "Mackenzie Davis",
+    "Iain De Caestecker"
+   ],
+   "credits_cast": [
+    {
+     "character": "Adam / Lee",
+     "name": "Jamie Dornan",
+     "profile_path": "/qmTiAm3LII5moykSriVkJCeysKC.jpg",
+     "id": 1254583
+    },
+    {
+     "character": "Nicola",
+     "name": "Mackenzie Davis",
+     "profile_path": "/ekQbEIKh26jbz17P0wwLbo6uNs9.jpg",
+     "id": 1110405
+    },
+    {
+     "character": "",
+     "name": "Iain De Caestecker",
+     "profile_path": "/1xYV3gY412Sy2f5LE2gi5is0GaV.jpg",
+     "id": 956764
+    },
+    {
+     "character": "",
+     "name": "Gary Lewis",
+     "profile_path": "/cOaibfAluUeWPtcSOjedfGXn9ym.jpg",
+     "id": 480
+    }
+   ],
+   "credits_crew": [],
+   "director": [],
+   "language": "English",
+   "country": "United Kingdom, United States",
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt30495117.jpg"
+  },
+  {
    "id": "tt36255016",
    "logo": "https://live.metahub.space/logo/medium/tt36255016/img",
    "background": "https://live.metahub.space/background/medium/tt36255016/img",
@@ -2701,6 +2644,91 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt36255016.jpg"
   },
   {
+   "name": "1670",
+   "cast": [
+    "Bartlomiej Topa",
+    "Katarzyna Herman",
+    "Martyna Byczkowska"
+   ],
+   "country": "Poland",
+   "description": "Um nobre excêntrico enfrenta disputas familiares e conflitos com camponeses na sua busca para se tornar a pessoa mais famosa da Polónia.",
+   "genre": [
+    "Comedy",
+    "History"
+   ],
+   "imdbRating": "7.9",
+   "released": "2023-12-13T00:00:00.000Z",
+   "year": "2023–",
+   "trailers": [
+    {
+     "source": "C3DfavV0Et8",
+     "type": "Trailer"
+    }
+   ],
+   "runtime": "35 min",
+   "status": "Continuing",
+   "director": [],
+   "writer": [],
+   "background": "https://images.metahub.space/background/medium/tt29420686/img",
+   "logo": "https://images.metahub.space/logo/medium/tt29420686/img",
+   "awards": "1 win & 1 nomination total",
+   "id": "tt29420686",
+   "genres": [
+    "Comédia"
+   ],
+   "releaseInfo": "2023",
+   "trailerStreams": [
+    {
+     "title": "1670",
+     "ytId": "C3DfavV0Et8"
+    }
+   ],
+   "links": [
+    {
+     "name": "7.9",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt29420686"
+    },
+    {
+     "name": "1670",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/1670-29420686"
+    },
+    {
+     "name": "Comedy",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Comedy"
+    },
+    {
+     "name": "History",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=History"
+    },
+    {
+     "name": "Bartlomiej Topa",
+     "category": "Cast",
+     "url": "stremio:///search?search=Bartlomiej%20Topa"
+    },
+    {
+     "name": "Katarzyna Herman",
+     "category": "Cast",
+     "url": "stremio:///search?search=Katarzyna%20Herman"
+    },
+    {
+     "name": "Martyna Byczkowska",
+     "category": "Cast",
+     "url": "stremio:///search?search=Martyna%20Byczkowska"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt29420686.jpg"
+  },
+  {
    "name": "Tremembé",
    "cast": [
     "Letícia Tomazella",
@@ -2784,112 +2812,6 @@
    "name": "Monopoly",
    "posterShape": "poster",
    "poster": "https://images.metahub.space/poster/medium/tt36460777/img"
-  },
-  {
-   "name": "Dept. Q",
-   "cast": [
-    "Matthew Goode",
-    "Alexej Manvelov",
-    "Jamie Sives"
-   ],
-   "country": "United Kingdom",
-   "description": "Um polícia brilhante, mas arrogante, torna-se chefe de um novo departamento, liderando um grupo improvável de desajustados na resolução de casos arquivados de Edimburgo.",
-   "genre": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "imdbRating": "8.1",
-   "released": "2025-05-29T00:00:00.000Z",
-   "year": "2025–",
-   "runtime": "54 min",
-   "status": "Continuing",
-   "trailers": [
-    {
-     "source": "72hK6FUmm8o",
-     "type": "Trailer"
-    }
-   ],
-   "director": [],
-   "writer": [
-    "Scott Frank",
-    "Chandni Lakhani"
-   ],
-   "awards": "Nominated for 1 Primetime Emmy. 11 nominations total",
-   "background": "https://images.metahub.space/background/medium/tt27995114/img",
-   "logo": "https://images.metahub.space/logo/medium/tt27995114/img",
-   "id": "tt27995114",
-   "genres": [
-    "Drama",
-    "Crime",
-    "Mistério"
-   ],
-   "releaseInfo": "2025",
-   "trailerStreams": [
-    {
-     "title": "Dept. Q",
-     "ytId": "72hK6FUmm8o"
-    }
-   ],
-   "links": [
-    {
-     "name": "8.1",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt27995114"
-    },
-    {
-     "name": "Dept. Q",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/dept-q-27995114"
-    },
-    {
-     "name": "Crime",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Crime"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
-    },
-    {
-     "name": "Mystery",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Mystery"
-    },
-    {
-     "name": "Matthew Goode",
-     "category": "Cast",
-     "url": "stremio:///search?search=Matthew%20Goode"
-    },
-    {
-     "name": "Alexej Manvelov",
-     "category": "Cast",
-     "url": "stremio:///search?search=Alexej%20Manvelov"
-    },
-    {
-     "name": "Jamie Sives",
-     "category": "Cast",
-     "url": "stremio:///search?search=Jamie%20Sives"
-    },
-    {
-     "name": "Scott Frank",
-     "category": "Writers",
-     "url": "stremio:///search?search=Scott%20Frank"
-    },
-    {
-     "name": "Chandni Lakhani",
-     "category": "Writers",
-     "url": "stremio:///search?search=Chandni%20Lakhani"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt27995114.jpg"
   }
  ]
 }

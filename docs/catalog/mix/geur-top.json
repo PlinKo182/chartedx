@@ -952,75 +952,103 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt2306299.jpg"
   },
   {
-   "awards": "Won 3 BAFTA 9 wins & 18 nominations total",
+   "awards": "Won 6 Primetime Emmys. 49 wins & 82 nominations total",
    "cast": [
-    "Chris O'Dowd",
-    "Richard Ayoade",
-    "Katherine Parkinson"
+    "Jonathan Rhys Meyers",
+    "Henry Cavill",
+    "James Frain"
    ],
-   "country": "United Kingdom",
-   "description": "Ajudados por uma gestora que não percebe nada de tecnologia, dois nerds de TI exploram o melhor que a vida tem numa empresa com um novo proprietário.",
+   "country": "Ireland, Canada, United States, United Kingdom",
+   "description": "Uma série de ficção baseada na vida e no reinado do rei Henrique VIII, dos mais notáveis réis da Dinastia Tudor. Um rei que, em nome dos seus desejos e interesses, não hesitou em enfrentar as intrigas da corte e da política do seu tempo, fazer e desfazer alianças, romper relações com a Santa Sé e fundar uma nova igreja protestante.",
    "director": null,
    "dvdRelease": null,
    "genre": [
-    "Comedy"
+    "Drama",
+    "History",
+    "Romance"
    ],
-   "imdbRating": "8.5",
-   "name": "The IT Crowd",
-   "released": "2006-02-03T00:00:00.000Z",
-   "runtime": "25 min",
+   "imdbRating": "8.1",
+   "name": "The Tudors",
+   "released": "2007-04-01T00:00:00.000Z",
+   "runtime": "60 min",
    "status": "Ended",
-   "writer": null,
-   "year": "2006–2013",
-   "background": "https://images.metahub.space/background/medium/tt0487831/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0487831/img",
+   "writer": [
+    "Michael Hirst"
+   ],
+   "year": "2007–2010",
+   "background": "https://images.metahub.space/background/medium/tt0758790/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0758790/img",
    "trailers": [
     {
-     "source": "MwwTfkXk7U0",
+     "source": "qTiL8pgNqhs",
+     "type": "Trailer"
+    },
+    {
+     "source": "WXNf9dxnQrM",
      "type": "Trailer"
     }
    ],
-   "id": "tt0487831",
+   "id": "tt0758790",
    "genres": [
-    "Comédia"
+    "Drama",
+    "Romance"
    ],
-   "releaseInfo": "2006",
+   "releaseInfo": "2007",
    "trailerStreams": [
     {
-     "title": "The IT Crowd",
-     "ytId": "MwwTfkXk7U0"
+     "title": "The Tudors",
+     "ytId": "qTiL8pgNqhs"
+    },
+    {
+     "title": "The Tudors",
+     "ytId": "WXNf9dxnQrM"
     }
    ],
    "links": [
     {
-     "name": "8.5",
+     "name": "8.1",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt0487831"
+     "url": "https://imdb.com/title/tt0758790"
     },
     {
-     "name": "The IT Crowd",
+     "name": "The Tudors",
      "category": "share",
-     "url": "https://www.strem.io/s/series/the-it-crowd-0487831"
+     "url": "https://www.strem.io/s/series/the-tudors-0758790"
     },
     {
-     "name": "Comedy",
+     "name": "Drama",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Comedy"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
     },
     {
-     "name": "Chris O'Dowd",
-     "category": "Cast",
-     "url": "stremio:///search?search=Chris%20O'Dowd"
+     "name": "History",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=History"
     },
     {
-     "name": "Richard Ayoade",
-     "category": "Cast",
-     "url": "stremio:///search?search=Richard%20Ayoade"
+     "name": "Romance",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Romance"
     },
     {
-     "name": "Katherine Parkinson",
+     "name": "Jonathan Rhys Meyers",
      "category": "Cast",
-     "url": "stremio:///search?search=Katherine%20Parkinson"
+     "url": "stremio:///search?search=Jonathan%20Rhys%20Meyers"
+    },
+    {
+     "name": "Henry Cavill",
+     "category": "Cast",
+     "url": "stremio:///search?search=Henry%20Cavill"
+    },
+    {
+     "name": "James Frain",
+     "category": "Cast",
+     "url": "stremio:///search?search=James%20Frain"
+    },
+    {
+     "name": "Michael Hirst",
+     "category": "Writers",
+     "url": "stremio:///search?search=Michael%20Hirst"
     }
    ],
    "behaviorHints": {
@@ -1029,7 +1057,7 @@
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0487831.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0758790.jpg"
   }
  ]
 }
