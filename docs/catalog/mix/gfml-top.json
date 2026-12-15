@@ -115,55 +115,72 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt12324366.jpg"
   },
   {
-   "name": "The Man with the Bag",
    "cast": [
-    "Alan Ritchson",
-    "Arnold Schwarzenegger",
-    "Awkwafina"
+    "Ben Schwartz",
+    "James Marsden",
+    "Jim Carrey"
    ],
-   "country": "United States",
-   "description": "Depois de o saco mágico do Pai Natal ser roubado, ele recorre à sua lista de crianças malcriadas para encontrar Vance, um ladrão, que o ajudará a recuperá-lo. Juntamente com a sua filha, o próprio Pai Natal e um grupo de inadaptados, Vance terá de realizar o maior roubo da sua vida para salvar o Natal.",
+   "country": "United States, Japan, Canada, United Kingdom",
+   "description": "Um polícia na cidade rural de Green Hills vai ajudar o Sonic a escapar das autoridades, que andam a tentar deitar-lhe a mão.",
    "director": [
-    "Adam Shankman"
+    "Jeff Fowler"
    ],
    "genre": [
     "Action",
-    "Comedy",
-    "Family"
+    "Adventure",
+    "Comedy"
    ],
-   "imdbRating": "5.6",
-   "released": "2026-12-02T00:00:00.000Z",
+   "imdbRating": "6.5",
+   "name": "Sonic the Hedgehog",
+   "released": "2020-02-14T00:00:00.000Z",
    "writer": [
-    "Allan Rice"
+    "Pat Casey",
+    "Josh Miller",
+    "Yuji Naka"
    ],
-   "year": "2026",
-   "runtime": "113 min",
+   "year": "2020",
    "trailers": [
     {
-     "source": "PEVkJHLq4rQ",
+     "source": "szby7ZHLnkA",
+     "type": "Trailer"
+    },
+    {
+     "source": "SfEpqmdXhiU",
      "type": "Trailer"
     }
    ],
-   "logo": "https://images.metahub.space/logo/medium/tt16995302/img",
-   "background": "https://images.metahub.space/background/medium/tt16995302/img",
-   "id": "tt16995302",
+   "background": "https://images.metahub.space/background/medium/tt3794354/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3794354/img",
+   "runtime": "99 min",
+   "dvdRelease": "2020-03-31T00:00:00.000Z",
+   "awards": "3 wins & 12 nominations total",
+   "id": "tt3794354",
    "genres": [
-    "Família",
-    "Comédia",
-    "Ação"
+    "Ação",
+    "Ficção científica",
+    "Comédia"
    ],
-   "releaseInfo": "2026",
+   "releaseInfo": "2020",
    "trailerStreams": [
     {
-     "title": "The Man with the Bag",
-     "ytId": "PEVkJHLq4rQ"
+     "title": "Sonic the Hedgehog",
+     "ytId": "szby7ZHLnkA"
+    },
+    {
+     "title": "Sonic the Hedgehog",
+     "ytId": "SfEpqmdXhiU"
     }
    ],
    "links": [
     {
-     "name": "The Man with the Bag",
+     "name": "6.5",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt3794354"
+    },
+    {
+     "name": "Sonic the Hedgehog",
      "category": "share",
-     "url": "https://www.strem.io/s/movie/the-man-with-the-bag-16995302"
+     "url": "https://www.strem.io/s/movie/sonic-the-hedgehog-3794354"
     },
     {
      "name": "Action",
@@ -171,9 +188,264 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
     },
     {
+     "name": "Adventure",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Adventure"
+    },
+    {
      "name": "Comedy",
      "category": "Genres",
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
+    },
+    {
+     "name": "Ben Schwartz",
+     "category": "Cast",
+     "url": "stremio:///search?search=Ben%20Schwartz"
+    },
+    {
+     "name": "James Marsden",
+     "category": "Cast",
+     "url": "stremio:///search?search=James%20Marsden"
+    },
+    {
+     "name": "Jim Carrey",
+     "category": "Cast",
+     "url": "stremio:///search?search=Jim%20Carrey"
+    },
+    {
+     "name": "Pat Casey",
+     "category": "Writers",
+     "url": "stremio:///search?search=Pat%20Casey"
+    },
+    {
+     "name": "Josh Miller",
+     "category": "Writers",
+     "url": "stremio:///search?search=Josh%20Miller"
+    },
+    {
+     "name": "Yuji Naka",
+     "category": "Writers",
+     "url": "stremio:///search?search=Yuji%20Naka"
+    },
+    {
+     "name": "Jeff Fowler",
+     "category": "Directors",
+     "url": "stremio:///search?search=Jeff%20Fowler"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt3794354",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt3794354.jpg"
+  },
+  {
+   "name": "Ms. Marvel",
+   "cast": [
+    "Iman Vellani",
+    "Matt Lintz",
+    "Zenobia Shroff"
+   ],
+   "country": "United States",
+   "description": "Kamala Khan, uma fã dos Vingadores, particularmente de Carol Danvers / Capitã Marvel, luta para se encaixar até ganhar seus próprios poderes.",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "imdbRating": "6.2",
+   "released": "2022-06-08T00:00:00.000Z",
+   "writer": [
+    "Bisha K. Ali"
+   ],
+   "year": "2022",
+   "status": "Ended",
+   "director": [],
+   "background": "https://images.metahub.space/background/medium/tt10857164/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10857164/img",
+   "awards": "Won 1 Primetime Emmy. 9 wins & 17 nominations total",
+   "runtime": "45 min",
+   "trailers": [
+    {
+     "source": "m9EX0f6V11Y",
+     "type": "Trailer"
+    }
+   ],
+   "id": "tt10857164",
+   "genres": [
+    "Sci-Fi & Fantasy",
+    "Action & Adventure",
+    "Comédia"
+   ],
+   "releaseInfo": "2022",
+   "trailerStreams": [
+    {
+     "title": "Ms. Marvel",
+     "ytId": "m9EX0f6V11Y"
+    }
+   ],
+   "links": [
+    {
+     "name": "6.2",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt10857164"
+    },
+    {
+     "name": "Ms. Marvel",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/ms-marvel-10857164"
+    },
+    {
+     "name": "Action",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Action"
+    },
+    {
+     "name": "Adventure",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Adventure"
+    },
+    {
+     "name": "Comedy",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Comedy"
+    },
+    {
+     "name": "Iman Vellani",
+     "category": "Cast",
+     "url": "stremio:///search?search=Iman%20Vellani"
+    },
+    {
+     "name": "Matt Lintz",
+     "category": "Cast",
+     "url": "stremio:///search?search=Matt%20Lintz"
+    },
+    {
+     "name": "Zenobia Shroff",
+     "category": "Cast",
+     "url": "stremio:///search?search=Zenobia%20Shroff"
+    },
+    {
+     "name": "Bisha K. Ali",
+     "category": "Writers",
+     "url": "stremio:///search?search=Bisha%20K.%20Ali"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt10857164.jpg"
+  },
+  {
+   "id": "tt1281973",
+   "logo": "https://live.metahub.space/logo/medium/tt1281973/img",
+   "background": "https://live.metahub.space/background/medium/tt1281973/img",
+   "name": "Bigg Boss",
+   "description": "Your ‘Host and Dost’ Salman Khan is back! Brace for another high-octane season of the greatest reality show, serving entertainment and drama—all unfiltered!",
+   "genres": [
+    "Reality",
+    "Família"
+   ],
+   "releaseInfo": "2006",
+   "status": "Continuing",
+   "trailers": [
+    {
+     "source": "suuK8cYi69o",
+     "type": "Trailer"
+    }
+   ],
+   "cast": [],
+   "credits_cast": [],
+   "credits_crew": [],
+   "director": [],
+   "imdbRating": "3.5",
+   "runtime": "42 min",
+   "language": "Hindi, Malayalam, Kannada, Telugu, Tamil",
+   "country": "India",
+   "awards": "38 wins & 20 nominations total",
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt1281973.jpg"
+  },
+  {
+   "awards": "Nominated for 3 Oscars. 20 wins & 75 nominations total",
+   "cast": [
+    "Daniel Radcliffe",
+    "Rupert Grint",
+    "Emma Watson"
+   ],
+   "country": "United Kingdom, United States",
+   "description": "Harry Potter é um rapaz órfão que vive infeliz com a sua tia e o seu tio, os Dursley. Recebe uma carta a convidá-lo para frequentar Hogwarts, uma escola famosa especializada na formação de jovens feiticeiros. Inicialmente, o tio impede-o de ler a carta, mas pouco depois Harry recebe a visita de Hagrid, o guarda-caça de Hogwarts, que vem buscá-lo para o levar à escola. Harry entra num mundo mágico que nunca imaginou e vive muitas aventuras com os seus novos amigos, Ron Weasley e Hermione Granger.",
+   "director": [
+    "Chris Columbus"
+   ],
+   "dvdRelease": "2012-12-16T00:00:00.000Z",
+   "genre": [
+    "Adventure",
+    "Family",
+    "Fantasy"
+   ],
+   "imdbRating": "7.7",
+   "name": "Harry Potter and the Sorcerer's Stone",
+   "released": "2001-11-16T00:00:00.000Z",
+   "runtime": "152 min",
+   "trailers": [
+    {
+     "source": "l91Km49W9qI",
+     "type": "Trailer"
+    },
+    {
+     "source": "PbdM1db3JbY",
+     "type": "Trailer"
+    }
+   ],
+   "writer": [
+    "J.K. Rowling",
+    "Steve Kloves"
+   ],
+   "year": "2001",
+   "background": "https://images.metahub.space/background/medium/tt0241527/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0241527/img",
+   "id": "tt0241527",
+   "genres": [
+    "Aventura",
+    "Fantasia"
+   ],
+   "releaseInfo": "2001",
+   "trailerStreams": [
+    {
+     "title": "Harry Potter and the Sorcerer's Stone",
+     "ytId": "l91Km49W9qI"
+    },
+    {
+     "title": "Harry Potter and the Sorcerer's Stone",
+     "ytId": "PbdM1db3JbY"
+    }
+   ],
+   "links": [
+    {
+     "name": "7.7",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt0241527"
+    },
+    {
+     "name": "Harry Potter and the Sorcerer's Stone",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/harry-potter-and-the-sorcerers-stone-0241527"
+    },
+    {
+     "name": "Adventure",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Adventure"
     },
     {
      "name": "Family",
@@ -181,38 +453,48 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Family"
     },
     {
-     "name": "Alan Ritchson",
-     "category": "Cast",
-     "url": "stremio:///search?search=Alan%20Ritchson"
+     "name": "Fantasy",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Fantasy"
     },
     {
-     "name": "Arnold Schwarzenegger",
+     "name": "Daniel Radcliffe",
      "category": "Cast",
-     "url": "stremio:///search?search=Arnold%20Schwarzenegger"
+     "url": "stremio:///search?search=Daniel%20Radcliffe"
     },
     {
-     "name": "Awkwafina",
+     "name": "Rupert Grint",
      "category": "Cast",
-     "url": "stremio:///search?search=Awkwafina"
+     "url": "stremio:///search?search=Rupert%20Grint"
     },
     {
-     "name": "Allan Rice",
+     "name": "Emma Watson",
+     "category": "Cast",
+     "url": "stremio:///search?search=Emma%20Watson"
+    },
+    {
+     "name": "J.K. Rowling",
      "category": "Writers",
-     "url": "stremio:///search?search=Allan%20Rice"
+     "url": "stremio:///search?search=J.K.%20Rowling"
     },
     {
-     "name": "Adam Shankman",
+     "name": "Steve Kloves",
+     "category": "Writers",
+     "url": "stremio:///search?search=Steve%20Kloves"
+    },
+    {
+     "name": "Chris Columbus",
      "category": "Directors",
-     "url": "stremio:///search?search=Adam%20Shankman"
+     "url": "stremio:///search?search=Chris%20Columbus"
     }
    ],
    "behaviorHints": {
-    "defaultVideoId": "tt16995302",
+    "defaultVideoId": "tt0241527",
     "hasScheduledVideos": false
    },
    "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt16995302.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0241527.jpg"
   },
   {
    "awards": "Won 1 BAFTA Award. 11 wins & 30 nominations total",
@@ -592,72 +874,55 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0170016.jpg"
   },
   {
+   "name": "The Man with the Bag",
    "cast": [
-    "Ben Schwartz",
-    "James Marsden",
-    "Jim Carrey"
+    "Alan Ritchson",
+    "Arnold Schwarzenegger",
+    "Awkwafina"
    ],
-   "country": "United States, Japan, Canada, United Kingdom",
-   "description": "Um polícia na cidade rural de Green Hills vai ajudar o Sonic a escapar das autoridades, que andam a tentar deitar-lhe a mão.",
+   "country": "United States",
+   "description": "Depois de o saco mágico do Pai Natal ser roubado, ele recorre à sua lista de crianças malcriadas para encontrar Vance, um ladrão, que o ajudará a recuperá-lo. Juntamente com a sua filha, o próprio Pai Natal e um grupo de inadaptados, Vance terá de realizar o maior roubo da sua vida para salvar o Natal.",
    "director": [
-    "Jeff Fowler"
+    "Adam Shankman"
    ],
    "genre": [
     "Action",
-    "Adventure",
-    "Comedy"
+    "Comedy",
+    "Family"
    ],
-   "imdbRating": "6.5",
-   "name": "Sonic the Hedgehog",
-   "released": "2020-02-14T00:00:00.000Z",
+   "imdbRating": "5.6",
+   "released": "2026-12-02T00:00:00.000Z",
    "writer": [
-    "Pat Casey",
-    "Josh Miller",
-    "Yuji Naka"
+    "Allan Rice"
    ],
-   "year": "2020",
+   "year": "2026",
+   "runtime": "113 min",
    "trailers": [
     {
-     "source": "szby7ZHLnkA",
-     "type": "Trailer"
-    },
-    {
-     "source": "SfEpqmdXhiU",
+     "source": "PEVkJHLq4rQ",
      "type": "Trailer"
     }
    ],
-   "background": "https://images.metahub.space/background/medium/tt3794354/img",
-   "logo": "https://images.metahub.space/logo/medium/tt3794354/img",
-   "runtime": "99 min",
-   "dvdRelease": "2020-03-31T00:00:00.000Z",
-   "awards": "3 wins & 12 nominations total",
-   "id": "tt3794354",
+   "logo": "https://images.metahub.space/logo/medium/tt16995302/img",
+   "background": "https://images.metahub.space/background/medium/tt16995302/img",
+   "id": "tt16995302",
    "genres": [
-    "Ação",
-    "Ficção científica",
-    "Comédia"
+    "Família",
+    "Comédia",
+    "Ação"
    ],
-   "releaseInfo": "2020",
+   "releaseInfo": "2026",
    "trailerStreams": [
     {
-     "title": "Sonic the Hedgehog",
-     "ytId": "szby7ZHLnkA"
-    },
-    {
-     "title": "Sonic the Hedgehog",
-     "ytId": "SfEpqmdXhiU"
+     "title": "The Man with the Bag",
+     "ytId": "PEVkJHLq4rQ"
     }
    ],
    "links": [
     {
-     "name": "6.5",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt3794354"
-    },
-    {
-     "name": "Sonic the Hedgehog",
+     "name": "The Man with the Bag",
      "category": "share",
-     "url": "https://www.strem.io/s/movie/sonic-the-hedgehog-3794354"
+     "url": "https://www.strem.io/s/movie/the-man-with-the-bag-16995302"
     },
     {
      "name": "Action",
@@ -665,238 +930,9 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
     },
     {
-     "name": "Adventure",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Adventure"
-    },
-    {
      "name": "Comedy",
      "category": "Genres",
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
-    },
-    {
-     "name": "Ben Schwartz",
-     "category": "Cast",
-     "url": "stremio:///search?search=Ben%20Schwartz"
-    },
-    {
-     "name": "James Marsden",
-     "category": "Cast",
-     "url": "stremio:///search?search=James%20Marsden"
-    },
-    {
-     "name": "Jim Carrey",
-     "category": "Cast",
-     "url": "stremio:///search?search=Jim%20Carrey"
-    },
-    {
-     "name": "Pat Casey",
-     "category": "Writers",
-     "url": "stremio:///search?search=Pat%20Casey"
-    },
-    {
-     "name": "Josh Miller",
-     "category": "Writers",
-     "url": "stremio:///search?search=Josh%20Miller"
-    },
-    {
-     "name": "Yuji Naka",
-     "category": "Writers",
-     "url": "stremio:///search?search=Yuji%20Naka"
-    },
-    {
-     "name": "Jeff Fowler",
-     "category": "Directors",
-     "url": "stremio:///search?search=Jeff%20Fowler"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt3794354",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt3794354.jpg"
-  },
-  {
-   "name": "Black Clover",
-   "year": "2017–2021",
-   "genre": [
-    "Animation",
-    "Action",
-    "Adventure"
-   ],
-   "released": "2017-10-03T00:00:00.000Z",
-   "cast": [
-    "Dallas Reid",
-    "Gakuto Kajiwara",
-    "Jill Harris"
-   ],
-   "imdbRating": "8.3",
-   "description": "Num mundo onde magia é tudo, Asta e Yuno são abandonados em uma igreja no mesmo dia. Enquanto Yuno possui poderes mágicos excepcionais, Asta é a única pessoa do mundo todo desprovida desse dom. Aos quinze anos, ambos recebem grimórios, livros mágicos que amplificam os poderes do detentor. Asta recebe um raro grimório de anti magia, capaz de negar e repelir os feitiços do oponente. Dois opostos que nutrem uma rivalidade amigável, Yuno e Asta estão prontos para encarar os mais difíceis desafios para conquistar seu sonho em comum: tornar-se o Rei dos Feiticeiros. Desistir não é opção!",
-   "country": "Japan",
-   "status": "Continuing",
-   "director": [],
-   "writer": [],
-   "runtime": "25 min",
-   "background": "https://images.metahub.space/background/medium/tt7441658/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7441658/img",
-   "awards": "3 nominations total",
-   "trailers": [
-    {
-     "source": "QwNWY6z93O4",
-     "type": "Trailer"
-    },
-    {
-     "source": "v5acEAkbEOM",
-     "type": "Trailer"
-    },
-    {
-     "source": "uaDeobqouGQ",
-     "type": "Trailer"
-    }
-   ],
-   "id": "tt7441658",
-   "genres": [
-    "Animação",
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
-   ],
-   "releaseInfo": "2017",
-   "trailerStreams": [
-    {
-     "title": "Black Clover",
-     "ytId": "QwNWY6z93O4"
-    },
-    {
-     "title": "Black Clover",
-     "ytId": "v5acEAkbEOM"
-    },
-    {
-     "title": "Black Clover",
-     "ytId": "uaDeobqouGQ"
-    }
-   ],
-   "links": [
-    {
-     "name": "8.2",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt7441658"
-    },
-    {
-     "name": "Black Clover",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/black-clover-7441658"
-    },
-    {
-     "name": "Animation",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Animation"
-    },
-    {
-     "name": "Action",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Action"
-    },
-    {
-     "name": "Adventure",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Adventure"
-    },
-    {
-     "name": "Dallas Reid",
-     "category": "Cast",
-     "url": "stremio:///search?search=Dallas%20Reid"
-    },
-    {
-     "name": "Gakuto Kajiwara",
-     "category": "Cast",
-     "url": "stremio:///search?search=Gakuto%20Kajiwara"
-    },
-    {
-     "name": "Jill Harris",
-     "category": "Cast",
-     "url": "stremio:///search?search=Jill%20Harris"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt7441658.jpg"
-  },
-  {
-   "awards": "Nominated for 3 Oscars. 20 wins & 75 nominations total",
-   "cast": [
-    "Daniel Radcliffe",
-    "Rupert Grint",
-    "Emma Watson"
-   ],
-   "country": "United Kingdom, United States",
-   "description": "Harry Potter é um rapaz órfão que vive infeliz com a sua tia e o seu tio, os Dursley. Recebe uma carta a convidá-lo para frequentar Hogwarts, uma escola famosa especializada na formação de jovens feiticeiros. Inicialmente, o tio impede-o de ler a carta, mas pouco depois Harry recebe a visita de Hagrid, o guarda-caça de Hogwarts, que vem buscá-lo para o levar à escola. Harry entra num mundo mágico que nunca imaginou e vive muitas aventuras com os seus novos amigos, Ron Weasley e Hermione Granger.",
-   "director": [
-    "Chris Columbus"
-   ],
-   "dvdRelease": "2012-12-16T00:00:00.000Z",
-   "genre": [
-    "Adventure",
-    "Family",
-    "Fantasy"
-   ],
-   "imdbRating": "7.7",
-   "name": "Harry Potter and the Sorcerer's Stone",
-   "released": "2001-11-16T00:00:00.000Z",
-   "runtime": "152 min",
-   "trailers": [
-    {
-     "source": "l91Km49W9qI",
-     "type": "Trailer"
-    },
-    {
-     "source": "PbdM1db3JbY",
-     "type": "Trailer"
-    }
-   ],
-   "writer": [
-    "J.K. Rowling",
-    "Steve Kloves"
-   ],
-   "year": "2001",
-   "background": "https://images.metahub.space/background/medium/tt0241527/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0241527/img",
-   "id": "tt0241527",
-   "genres": [
-    "Aventura",
-    "Fantasia"
-   ],
-   "releaseInfo": "2001",
-   "trailerStreams": [
-    {
-     "title": "Harry Potter and the Sorcerer's Stone",
-     "ytId": "l91Km49W9qI"
-    },
-    {
-     "title": "Harry Potter and the Sorcerer's Stone",
-     "ytId": "PbdM1db3JbY"
-    }
-   ],
-   "links": [
-    {
-     "name": "7.7",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt0241527"
-    },
-    {
-     "name": "Harry Potter and the Sorcerer's Stone",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/harry-potter-and-the-sorcerers-stone-0241527"
-    },
-    {
-     "name": "Adventure",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Adventure"
     },
     {
      "name": "Family",
@@ -904,176 +940,131 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Family"
     },
     {
-     "name": "Fantasy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Fantasy"
-    },
-    {
-     "name": "Daniel Radcliffe",
+     "name": "Alan Ritchson",
      "category": "Cast",
-     "url": "stremio:///search?search=Daniel%20Radcliffe"
+     "url": "stremio:///search?search=Alan%20Ritchson"
     },
     {
-     "name": "Rupert Grint",
+     "name": "Arnold Schwarzenegger",
      "category": "Cast",
-     "url": "stremio:///search?search=Rupert%20Grint"
+     "url": "stremio:///search?search=Arnold%20Schwarzenegger"
     },
     {
-     "name": "Emma Watson",
+     "name": "Awkwafina",
      "category": "Cast",
-     "url": "stremio:///search?search=Emma%20Watson"
+     "url": "stremio:///search?search=Awkwafina"
     },
     {
-     "name": "J.K. Rowling",
+     "name": "Allan Rice",
      "category": "Writers",
-     "url": "stremio:///search?search=J.K.%20Rowling"
+     "url": "stremio:///search?search=Allan%20Rice"
     },
     {
-     "name": "Steve Kloves",
-     "category": "Writers",
-     "url": "stremio:///search?search=Steve%20Kloves"
-    },
-    {
-     "name": "Chris Columbus",
+     "name": "Adam Shankman",
      "category": "Directors",
-     "url": "stremio:///search?search=Chris%20Columbus"
+     "url": "stremio:///search?search=Adam%20Shankman"
     }
    ],
    "behaviorHints": {
-    "defaultVideoId": "tt0241527",
+    "defaultVideoId": "tt16995302",
     "hasScheduledVideos": false
    },
    "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0241527.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt16995302.jpg"
   },
   {
-   "id": "tt1281973",
-   "logo": "https://live.metahub.space/logo/medium/tt1281973/img",
-   "background": "https://live.metahub.space/background/medium/tt1281973/img",
-   "name": "Bigg Boss",
-   "description": "Your ‘Host and Dost’ Salman Khan is back! Brace for another high-octane season of the greatest reality show, serving entertainment and drama—all unfiltered!",
-   "genres": [
-    "Reality",
-    "Família"
-   ],
-   "releaseInfo": "2006",
-   "status": "Continuing",
-   "trailers": [
-    {
-     "source": "suuK8cYi69o",
-     "type": "Trailer"
-    }
-   ],
-   "cast": [],
-   "credits_cast": [],
-   "credits_crew": [],
-   "director": [],
-   "imdbRating": "3.5",
-   "runtime": "42 min",
-   "language": "Hindi, Malayalam, Kannada, Telugu, Tamil",
-   "country": "India",
-   "awards": "38 wins & 20 nominations total",
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt1281973.jpg"
-  },
-  {
-   "name": "Harry Potter",
+   "name": "A Dog's Perfect Christmas",
    "cast": [
-    "Arabella Stanton",
-    "Dominic McLaughlin",
-    "Alastair Stout"
+    "Mary Steenburgen",
+    "Jennifer Tilly",
+    "Dennis Quaid"
    ],
-   "country": "United States, United Kingdom",
-   "description": "Não há nada de especial em Harry Potter — pelo menos é o que diz sempre a sua tia Petúnia. No seu 11º aniversário, uma carta de admissão para a Escola de Magia e Feitiçaria de Hogwarts abre as portas para um mundo secreto de diversão, amizade e magia para Harry. Mas esta nova aventura traz consigo um grande risco, pois Harry é obrigado a enfrentar um perigoso inimigo do seu passado.",
+   "country": "Canada",
+   "description": "Quando uma emergência médica atinge a família Goss, Winstead, um cão determinado, fará de tudo para voltar a juntar os seus humanos antes da véspera de Natal.",
+   "director": [
+    "Cathryn Michon"
+   ],
    "genre": [
-    "Adventure",
-    "Drama",
-    "Fantasy"
+    "Drama"
    ],
-   "imdbRating": "",
-   "released": "2026-12-25T00:00:00.000Z",
+   "imdbRating": "6.4",
+   "released": null,
    "writer": [
-    "Francesca Gardiner"
+    "W. Bruce Cameron",
+    "Cathryn Michon"
    ],
-   "year": "2026–",
-   "runtime": null,
-   "status": "Upcoming",
-   "director": [],
-   "background": "https://images.metahub.space/background/medium/tt13918446/img",
-   "logo": "https://images.metahub.space/logo/medium/tt13918446/img",
+   "year": "2026",
+   "runtime": "99 min",
    "trailers": [
     {
-     "source": "SJVmeJaS44s",
+     "source": "L18ih13Bf-U",
      "type": "Trailer"
     }
    ],
-   "id": "tt13918446",
+   "logo": "https://images.metahub.space/logo/medium/tt38515310/img",
+   "background": "https://images.metahub.space/background/medium/tt38515310/img",
+   "id": "tt38515310",
    "genres": [
-    "Sci-Fi & Fantasy",
-    "Action & Adventure"
+    "Comédia",
+    "Drama"
    ],
    "releaseInfo": "2026",
    "trailerStreams": [
     {
-     "title": "Harry Potter",
-     "ytId": "SJVmeJaS44s"
+     "title": "A Dog's Perfect Christmas",
+     "ytId": "L18ih13Bf-U"
     }
    ],
    "links": [
     {
-     "name": "Harry Potter",
+     "name": "A Dog's Perfect Christmas",
      "category": "share",
-     "url": "https://www.strem.io/s/series/harry-potter-13918446"
-    },
-    {
-     "name": "Adventure",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Adventure"
+     "url": "https://www.strem.io/s/movie/a-dogs-perfect-christmas-38515310"
     },
     {
      "name": "Drama",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
     },
     {
-     "name": "Fantasy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Fantasy"
-    },
-    {
-     "name": "Arabella Stanton",
+     "name": "Mary Steenburgen",
      "category": "Cast",
-     "url": "stremio:///search?search=Arabella%20Stanton"
+     "url": "stremio:///search?search=Mary%20Steenburgen"
     },
     {
-     "name": "Dominic McLaughlin",
+     "name": "Jennifer Tilly",
      "category": "Cast",
-     "url": "stremio:///search?search=Dominic%20McLaughlin"
+     "url": "stremio:///search?search=Jennifer%20Tilly"
     },
     {
-     "name": "Alastair Stout",
+     "name": "Dennis Quaid",
      "category": "Cast",
-     "url": "stremio:///search?search=Alastair%20Stout"
+     "url": "stremio:///search?search=Dennis%20Quaid"
     },
     {
-     "name": "Francesca Gardiner",
+     "name": "W. Bruce Cameron",
      "category": "Writers",
-     "url": "stremio:///search?search=Francesca%20Gardiner"
+     "url": "stremio:///search?search=W.%20Bruce%20Cameron"
+    },
+    {
+     "name": "Cathryn Michon",
+     "category": "Writers",
+     "url": "stremio:///search?search=Cathryn%20Michon"
+    },
+    {
+     "name": "Cathryn Michon",
+     "category": "Directors",
+     "url": "stremio:///search?search=Cathryn%20Michon"
     }
    ],
    "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
+    "defaultVideoId": "tt38515310",
+    "hasScheduledVideos": false
    },
-   "type": "series",
+   "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt13918446.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38515310.jpg"
   }
  ]
 }
