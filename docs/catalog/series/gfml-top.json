@@ -413,6 +413,30 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt7686464.jpg"
   },
   {
+   "cast": [
+    "Buster Crabbe",
+    "Jean Rogers",
+    "Frank Shannon",
+    "Charles Middleton",
+    "Beatrice Roberts",
+    "Donald Kerr",
+    "Richard Alexander",
+    "C. Montague Shaw"
+   ],
+   "id": "tt0030138",
+   "type": "series",
+   "name": "Flash Gordon (1936-1940)",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0030138.jpg",
+   "releaseInfo": "1938",
+   "genres": [
+    "Ficção científica",
+    "Ação",
+    "Aventura"
+   ],
+   "imdbRating": "6.9"
+  },
+  {
    "awards": "Won 1 Primetime Emmy. 9 wins & 7 nominations total",
    "cast": [
     "Dee Bradley Baker",
@@ -711,106 +735,6 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt13918446.jpg"
-  },
-  {
-   "awards": "Won 37 Primetime Emmys. 130 wins & 278 nominations total",
-   "cast": [
-    "Kelsey Grammer",
-    "Jane Leeves",
-    "David Hyde Pierce"
-   ],
-   "country": "United States",
-   "description": "Um excêntrico terapeuta de Boston muda-se para Seattle para recomeçar a vida, partilhando o seu saber num talk show de rádio, tropeçando nos problemas da sua vida privada.",
-   "director": null,
-   "dvdRelease": null,
-   "genre": [
-    "Comedy"
-   ],
-   "imdbRating": "8.2",
-   "name": "Frasier",
-   "released": "1993-09-16T00:00:00.000Z",
-   "runtime": "22 min",
-   "status": "Ended",
-   "writer": [
-    "David Angell",
-    "Peter Casey",
-    "David Lee"
-   ],
-   "year": "1993–2004",
-   "logo": "https://images.metahub.space/logo/medium/tt0106004/img",
-   "background": "https://images.metahub.space/background/medium/tt0106004/img",
-   "trailers": [
-    {
-     "source": "d6rIzxICCio",
-     "type": "Trailer"
-    }
-   ],
-   "id": "tt0106004",
-   "genres": [
-    "Comédia",
-    "Família"
-   ],
-   "releaseInfo": "1993",
-   "trailerStreams": [
-    {
-     "title": "Frasier",
-     "ytId": "d6rIzxICCio"
-    }
-   ],
-   "links": [
-    {
-     "name": "8.2",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt0106004"
-    },
-    {
-     "name": "Frasier",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/frasier-0106004"
-    },
-    {
-     "name": "Comedy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Comedy"
-    },
-    {
-     "name": "Kelsey Grammer",
-     "category": "Cast",
-     "url": "stremio:///search?search=Kelsey%20Grammer"
-    },
-    {
-     "name": "Jane Leeves",
-     "category": "Cast",
-     "url": "stremio:///search?search=Jane%20Leeves"
-    },
-    {
-     "name": "David Hyde Pierce",
-     "category": "Cast",
-     "url": "stremio:///search?search=David%20Hyde%20Pierce"
-    },
-    {
-     "name": "David Angell",
-     "category": "Writers",
-     "url": "stremio:///search?search=David%20Angell"
-    },
-    {
-     "name": "Peter Casey",
-     "category": "Writers",
-     "url": "stremio:///search?search=Peter%20Casey"
-    },
-    {
-     "name": "David Lee",
-     "category": "Writers",
-     "url": "stremio:///search?search=David%20Lee"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0106004.jpg"
   }
  ]
 }

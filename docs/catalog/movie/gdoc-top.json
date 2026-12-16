@@ -449,72 +449,6 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt36957857.jpg"
   },
   {
-   "id": "tt33499383",
-   "behaviorHints": {
-    "defaultVideoId": "tt33499383",
-    "hasScheduledVideos": false
-   },
-   "links": [
-    {
-     "name": "8.7",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt33499383"
-    },
-    {
-     "name": "Occupational Hazard: The First Coral Reefers",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/occupational-hazard-the-first-coral-reefers-33499383"
-    },
-    {
-     "name": "Documentary",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Documentary"
-    },
-    {
-     "name": "Music",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Music"
-    },
-    {
-     "name": "John H Cunningham",
-     "category": "Writers",
-     "url": "stremio:///search?search=John%20H%20Cunningham"
-    },
-    {
-     "name": "John H Cunningham",
-     "category": "Directors",
-     "url": "stremio:///search?search=John%20H%20Cunningham"
-    }
-   ],
-   "name": "Occupational Hazard: The First Coral Reefers",
-   "year": "2026",
-   "releaseInfo": "2026",
-   "description": "A documentary about Jimmy Buffett's 1970s Coral Reefer Band, their party lifestyle, and role in creating his sound.",
-   "runtime": "92 min",
-   "imdbRating": "8.7",
-   "genre": [
-    "Documentary",
-    "Music"
-   ],
-   "genres": [
-    "Documentary",
-    "Music"
-   ],
-   "cast": [],
-   "writer": [
-    "John H Cunningham"
-   ],
-   "director": [
-    "John H Cunningham"
-   ],
-   "language": "English",
-   "country": "United States",
-   "awards": "2 wins & 1 nomination total",
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt33499383.jpg"
-  },
-  {
    "id": "tt39132432",
    "logo": "https://live.metahub.space/logo/medium/tt39132432/img",
    "background": "https://live.metahub.space/background/medium/tt39132432/img",
@@ -566,7 +500,7 @@
    "director": [
     "Sharon Liese"
    ],
-   "imdbRating": "7.2",
+   "imdbRating": "7.1",
    "language": "English",
    "country": "United States",
    "awards": "1 nomination total",
@@ -827,6 +761,62 @@
    "type": "movie",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt10218112.jpg"
+  },
+  {
+   "id": "tt37969239",
+   "logo": "https://live.metahub.space/logo/medium/tt37969239/img",
+   "background": "https://live.metahub.space/background/medium/tt37969239/img",
+   "name": "The Bend in the River",
+   "description": "Filming five friends for nearly fifty-years—first as free-spirited guides on the Colorado River—director Robb Moss now finds the group in their seventies grappling with the choices they’ve made as individuals and as a generation. The film interweaves moments from the distant past with those of the recent present, exploring the inexorable flow of aging and the unfinished project of living.",
+   "genres": [
+    "Documentário"
+   ],
+   "releaseInfo": "2025",
+   "runtime": "82 min",
+   "trailers": [
+    {
+     "source": "1_CTqtFfrm0",
+     "type": "Trailer"
+    }
+   ],
+   "cast": [],
+   "credits_cast": [],
+   "credits_crew": [
+    {
+     "department": "Directing",
+     "job": "Director",
+     "name": "Robb Moss",
+     "profile_path": "/wNIfIUDxHZKEwPUP0XGR3MhJyku.jpg",
+     "id": 90641
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Lisa Remington",
+     "profile_path": null,
+     "id": 2059785
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Kristin Feeley",
+     "profile_path": null,
+     "id": 4040143
+    }
+   ],
+   "director": [
+    "Robb Moss"
+   ],
+   "imdbRating": "6.7",
+   "language": "English",
+   "country": "United States",
+   "behaviorHints": {
+    "defaultVideoId": "tt37969239",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37969239.jpg"
   }
  ]
 }
