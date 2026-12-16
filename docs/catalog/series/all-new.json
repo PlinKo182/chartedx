@@ -2369,17 +2369,6 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0227972.jpg"
   },
   {
-   "status": "Ended",
-   "id": "tt16360606",
-   "imdbRating": "6.3",
-   "name": "Cobra the Animation: The Psychogun",
-   "releaseInfo": "2008",
-   "language": "Japanese",
-   "country": "Japan",
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
    "cast": [
     "Nachi Nozawa",
     "Yoshiko Sakakibara",
@@ -2387,14 +2376,18 @@
     "Mabuki Ando",
     "Shunsuke Sakuya"
    ],
+   "id": "tt16360606",
    "type": "series",
+   "name": "Cobra the Animation",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt16360606.jpg",
+   "releaseInfo": "2008",
    "genres": [
     "Ação",
     "Aventura",
     "Animação"
-   ]
+   ],
+   "imdbRating": "6.3"
   },
   {
    "name": "Drag Race España",
