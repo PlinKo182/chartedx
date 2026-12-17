@@ -1,6 +1,87 @@
 {
  "metas": [
   {
+   "name": "En nombre de otro",
+   "cast": [
+    "Josep Maria Alejandre",
+    "Mario Casas",
+    "Eduard Fernández"
+   ],
+   "country": "Spain",
+   "director": [
+    "Oriol Paulo"
+   ],
+   "genre": [
+    "Thriller"
+   ],
+   "imdbRating": "7.5",
+   "released": null,
+   "year": "2026",
+   "runtime": "126 min",
+   "trailers": [
+    {
+     "source": "drVqSxPSa6w",
+     "type": "Trailer"
+    }
+   ],
+   "writer": [],
+   "logo": "https://images.metahub.space/logo/medium/tt38973703/img",
+   "background": "https://images.metahub.space/background/medium/tt38973703/img",
+   "id": "tt38973703",
+   "genres": [
+    "Drama",
+    "Thriller",
+    "Mistério"
+   ],
+   "releaseInfo": "2026",
+   "trailerStreams": [
+    {
+     "title": "En nombre de otro",
+     "ytId": "drVqSxPSa6w"
+    }
+   ],
+   "links": [
+    {
+     "name": "En nombre de otro",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/en-nombre-de-otro-38973703"
+    },
+    {
+     "name": "Thriller",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Thriller"
+    },
+    {
+     "name": "Josep Maria Alejandre",
+     "category": "Cast",
+     "url": "stremio:///search?search=Josep%20Maria%20Alejandre"
+    },
+    {
+     "name": "Mario Casas",
+     "category": "Cast",
+     "url": "stremio:///search?search=Mario%20Casas"
+    },
+    {
+     "name": "Eduard Fernández",
+     "category": "Cast",
+     "url": "stremio:///search?search=Eduard%20Fern%C3%A1ndez"
+    },
+    {
+     "name": "Oriol Paulo",
+     "category": "Directors",
+     "url": "stremio:///search?search=Oriol%20Paulo"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt38973703",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38973703.jpg",
+   "description": "Um homem entra numa esquadra para confessar um crime. Mas o que parece uma simples confissão esconde um plano muito maior e desencadeia um perigoso jogo psicológico."
+  },
+  {
    "name": "Bad Day",
    "cast": [
     "Cameron Diaz",
@@ -90,87 +171,6 @@
    "type": "movie",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37593192.jpg"
-  },
-  {
-   "name": "En nombre de otro",
-   "cast": [
-    "Josep Maria Alejandre",
-    "Mario Casas",
-    "Eduard Fernández"
-   ],
-   "country": "Spain",
-   "director": [
-    "Oriol Paulo"
-   ],
-   "genre": [
-    "Thriller"
-   ],
-   "imdbRating": "7.5",
-   "released": null,
-   "year": "2026",
-   "runtime": "126 min",
-   "trailers": [
-    {
-     "source": "drVqSxPSa6w",
-     "type": "Trailer"
-    }
-   ],
-   "writer": [],
-   "logo": "https://images.metahub.space/logo/medium/tt38973703/img",
-   "background": "https://images.metahub.space/background/medium/tt38973703/img",
-   "id": "tt38973703",
-   "genres": [
-    "Drama",
-    "Thriller",
-    "Mistério"
-   ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "En nombre de otro",
-     "ytId": "drVqSxPSa6w"
-    }
-   ],
-   "links": [
-    {
-     "name": "En nombre de otro",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/en-nombre-de-otro-38973703"
-    },
-    {
-     "name": "Thriller",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Thriller"
-    },
-    {
-     "name": "Josep Maria Alejandre",
-     "category": "Cast",
-     "url": "stremio:///search?search=Josep%20Maria%20Alejandre"
-    },
-    {
-     "name": "Mario Casas",
-     "category": "Cast",
-     "url": "stremio:///search?search=Mario%20Casas"
-    },
-    {
-     "name": "Eduard Fernández",
-     "category": "Cast",
-     "url": "stremio:///search?search=Eduard%20Fern%C3%A1ndez"
-    },
-    {
-     "name": "Oriol Paulo",
-     "category": "Directors",
-     "url": "stremio:///search?search=Oriol%20Paulo"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt38973703",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38973703.jpg",
-   "description": "Um homem entra numa esquadra para confessar um crime. Mas o que parece uma simples confissão esconde um plano muito maior e desencadeia um perigoso jogo psicológico."
   },
   {
    "awards": "5 wins & 22 nominations total",
@@ -425,110 +425,6 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt1160419.jpg"
   },
   {
-   "name": "You Can See Everything",
-   "cast": [
-    "Billy Evans",
-    "Nathan Fielder",
-    "Elizabeth Holmes"
-   ],
-   "country": "United States",
-   "description": "Trinta e quatro dias antes de ser enviada para a prisão, a notória fundadora do Silicon Valley, Elizabeth Holmes, convida uma equipa de filmagem cética para documentar todos os seus passos. O que começa como um retrato íntimo de uma criminosa enigmática transforma-se numa viagem alucinante de três anos ao abismo.",
-   "director": [
-    "Nathan Fielder",
-    "Lance Oppenheim"
-   ],
-   "genre": [
-    "Documentary",
-    "Biography"
-   ],
-   "imdbRating": "8.6",
-   "released": "2026-10-16T00:00:00.000Z",
-   "year": "2026",
-   "runtime": "175 min",
-   "trailers": [
-    {
-     "source": "IEx8D1Wb__U",
-     "type": "Trailer"
-    },
-    {
-     "source": "HvW_N5p1q44",
-     "type": "Trailer"
-    }
-   ],
-   "writer": [],
-   "background": "https://images.metahub.space/background/medium/tt45368240/img",
-   "logo": "https://images.metahub.space/logo/medium/tt45368240/img",
-   "id": "tt45368240",
-   "genres": [
-    "Documentário"
-   ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "You Can See Everything",
-     "ytId": "IEx8D1Wb__U"
-    },
-    {
-     "title": "You Can See Everything",
-     "ytId": "HvW_N5p1q44"
-    }
-   ],
-   "links": [
-    {
-     "name": "7.9",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt45368240"
-    },
-    {
-     "name": "You Can See Everything",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/you-can-see-everything-45368240"
-    },
-    {
-     "name": "Documentary",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Documentary"
-    },
-    {
-     "name": "Biography",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Biography"
-    },
-    {
-     "name": "Billy Evans",
-     "category": "Cast",
-     "url": "stremio:///search?search=Billy%20Evans"
-    },
-    {
-     "name": "Nathan Fielder",
-     "category": "Cast",
-     "url": "stremio:///search?search=Nathan%20Fielder"
-    },
-    {
-     "name": "Elizabeth Holmes",
-     "category": "Cast",
-     "url": "stremio:///search?search=Elizabeth%20Holmes"
-    },
-    {
-     "name": "Nathan Fielder",
-     "category": "Directors",
-     "url": "stremio:///search?search=Nathan%20Fielder"
-    },
-    {
-     "name": "Lance Oppenheim",
-     "category": "Directors",
-     "url": "stremio:///search?search=Lance%20Oppenheim"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt45368240",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt45368240.jpg"
-  },
-  {
    "name": "First Man",
    "year": "2018",
    "genre": [
@@ -661,130 +557,483 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt1213641.jpg"
   },
   {
-   "name": "The Invite",
+   "name": "You Can See Everything",
    "cast": [
-    "Seth Rogen",
-    "Olivia Wilde",
-    "Penélope Cruz"
+    "Billy Evans",
+    "Nathan Fielder",
+    "Elizabeth Holmes"
    ],
    "country": "United States",
-   "description": "O casamento de Joe e Angela está por um fio. Quando convidam os seus enigmáticos vizinhos do andar de cima para um jantar, a noite toma rumos inesperados.",
+   "description": "Trinta e quatro dias antes de ser enviada para a prisão, a notória fundadora do Silicon Valley, Elizabeth Holmes, convida uma equipa de filmagem cética para documentar todos os seus passos. O que começa como um retrato íntimo de uma criminosa enigmática transforma-se numa viagem alucinante de três anos ao abismo.",
    "director": [
-    "Olivia Wilde"
+    "Nathan Fielder",
+    "Lance Oppenheim"
    ],
    "genre": [
-    "Comedy",
-    "Drama",
-    "Romance"
+    "Documentary",
+    "Biography"
    ],
-   "imdbRating": "7.4",
-   "released": "2026-07-10T00:00:00.000Z",
-   "writer": [
-    "Cesc Gay",
-    "Will McCormack",
-    "Rashida Jones"
-   ],
+   "imdbRating": "8.6",
+   "released": "2026-10-16T00:00:00.000Z",
    "year": "2026",
-   "runtime": "107 min",
+   "runtime": "175 min",
    "trailers": [
     {
-     "source": "nelkiuezJxg",
+     "source": "IEx8D1Wb__U",
      "type": "Trailer"
     },
     {
-     "source": "OJ19I9q_hOQ",
+     "source": "HvW_N5p1q44",
      "type": "Trailer"
     }
    ],
-   "background": "https://images.metahub.space/background/medium/tt14173636/img",
-   "logo": "https://images.metahub.space/logo/medium/tt14173636/img",
-   "awards": "2 wins & 8 nominations total",
-   "id": "tt14173636",
+   "writer": [],
+   "background": "https://images.metahub.space/background/medium/tt45368240/img",
+   "logo": "https://images.metahub.space/logo/medium/tt45368240/img",
+   "id": "tt45368240",
    "genres": [
-    "Comédia",
-    "Drama",
-    "Romance"
+    "Documentário"
    ],
    "releaseInfo": "2026",
    "trailerStreams": [
     {
-     "title": "The Invite",
-     "ytId": "nelkiuezJxg"
+     "title": "You Can See Everything",
+     "ytId": "IEx8D1Wb__U"
     },
     {
-     "title": "The Invite",
-     "ytId": "OJ19I9q_hOQ"
+     "title": "You Can See Everything",
+     "ytId": "HvW_N5p1q44"
     }
    ],
    "links": [
     {
-     "name": "7.5",
+     "name": "7.9",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt14173636"
+     "url": "https://imdb.com/title/tt45368240"
     },
     {
-     "name": "The Invite",
+     "name": "You Can See Everything",
      "category": "share",
-     "url": "https://www.strem.io/s/movie/the-invite-14173636"
+     "url": "https://www.strem.io/s/movie/you-can-see-everything-45368240"
     },
     {
-     "name": "Comedy",
+     "name": "Documentary",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Documentary"
     },
     {
-     "name": "Drama",
+     "name": "Biography",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Biography"
     },
     {
-     "name": "Romance",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Romance"
-    },
-    {
-     "name": "Seth Rogen",
+     "name": "Billy Evans",
      "category": "Cast",
-     "url": "stremio:///search?search=Seth%20Rogen"
+     "url": "stremio:///search?search=Billy%20Evans"
     },
     {
-     "name": "Olivia Wilde",
+     "name": "Nathan Fielder",
      "category": "Cast",
-     "url": "stremio:///search?search=Olivia%20Wilde"
+     "url": "stremio:///search?search=Nathan%20Fielder"
     },
     {
-     "name": "Penélope Cruz",
+     "name": "Elizabeth Holmes",
      "category": "Cast",
-     "url": "stremio:///search?search=Pen%C3%A9lope%20Cruz"
+     "url": "stremio:///search?search=Elizabeth%20Holmes"
     },
     {
-     "name": "Cesc Gay",
-     "category": "Writers",
-     "url": "stremio:///search?search=Cesc%20Gay"
-    },
-    {
-     "name": "Will McCormack",
-     "category": "Writers",
-     "url": "stremio:///search?search=Will%20McCormack"
-    },
-    {
-     "name": "Rashida Jones",
-     "category": "Writers",
-     "url": "stremio:///search?search=Rashida%20Jones"
-    },
-    {
-     "name": "Olivia Wilde",
+     "name": "Nathan Fielder",
      "category": "Directors",
-     "url": "stremio:///search?search=Olivia%20Wilde"
+     "url": "stremio:///search?search=Nathan%20Fielder"
+    },
+    {
+     "name": "Lance Oppenheim",
+     "category": "Directors",
+     "url": "stremio:///search?search=Lance%20Oppenheim"
     }
    ],
    "behaviorHints": {
-    "defaultVideoId": "tt14173636",
+    "defaultVideoId": "tt45368240",
     "hasScheduledVideos": false
    },
    "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt14173636.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt45368240.jpg"
+  },
+  {
+   "name": "The Odyssey",
+   "cast": [
+    "Matt Damon",
+    "Tom Holland",
+    "Anne Hathaway"
+   ],
+   "country": "United Kingdom, United States, Canada, New Zealand, Iceland",
+   "description": "Após o fim da Guerra de Troia, Ulisses, o lendário rei de Ítaca, embarca numa longa e perigosa viagem de regresso a casa. Durante dez anos de provações, enfrenta a fúria dos deuses e cruza-se com figuras míticas como o ciclope Polifemo, as sereias e a feiticeira Circe. Determinado a sobreviver, tenta voltar para junto da esposa, Penélope, e do filho, Telémaco, e recuperar o seu reino.",
+   "director": [
+    "Christopher Nolan"
+   ],
+   "imdbRating": "8.3",
+   "released": "2026-07-17T00:00:00.000Z",
+   "writer": [
+    "Christopher Nolan",
+    "Homer"
+   ],
+   "year": "2026",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "trailers": [
+    {
+     "source": "AyIZ9tiiN8I",
+     "type": "Trailer"
+    },
+    {
+     "source": "f_bKjZeJBBI",
+     "type": "Trailer"
+    },
+    {
+     "source": "Mzw2ttJD2qQ",
+     "type": "Trailer"
+    }
+   ],
+   "background": "https://images.metahub.space/background/medium/tt33764258/img",
+   "logo": "https://images.metahub.space/logo/medium/tt33764258/img",
+   "runtime": "173 min",
+   "awards": "3 wins total",
+   "id": "tt33764258",
+   "genres": [
+    "Aventura",
+    "Ação",
+    "Fantasia"
+   ],
+   "releaseInfo": "2026",
+   "trailerStreams": [
+    {
+     "title": "The Odyssey",
+     "ytId": "AyIZ9tiiN8I"
+    },
+    {
+     "title": "The Odyssey",
+     "ytId": "f_bKjZeJBBI"
+    },
+    {
+     "title": "The Odyssey",
+     "ytId": "Mzw2ttJD2qQ"
+    }
+   ],
+   "links": [
+    {
+     "name": "8.4",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt33764258"
+    },
+    {
+     "name": "The Odyssey",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/the-odyssey-33764258"
+    },
+    {
+     "name": "Action",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
+    },
+    {
+     "name": "Adventure",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Adventure"
+    },
+    {
+     "name": "Fantasy",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Fantasy"
+    },
+    {
+     "name": "Matt Damon",
+     "category": "Cast",
+     "url": "stremio:///search?search=Matt%20Damon"
+    },
+    {
+     "name": "Tom Holland",
+     "category": "Cast",
+     "url": "stremio:///search?search=Tom%20Holland"
+    },
+    {
+     "name": "Anne Hathaway",
+     "category": "Cast",
+     "url": "stremio:///search?search=Anne%20Hathaway"
+    },
+    {
+     "name": "Christopher Nolan",
+     "category": "Writers",
+     "url": "stremio:///search?search=Christopher%20Nolan"
+    },
+    {
+     "name": "Homer",
+     "category": "Writers",
+     "url": "stremio:///search?search=Homer"
+    },
+    {
+     "name": "Christopher Nolan",
+     "category": "Directors",
+     "url": "stremio:///search?search=Christopher%20Nolan"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt33764258",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt33764258.jpg"
+  },
+  {
+   "name": "Street Fighter",
+   "country": "United States, Japan",
+   "description": "Em 1993, os lutadores de Street Fighter Ryu e Ken Masters, que estavam afastados, voltam a lutar quando a misteriosa Chun-Li os recruta para o próximo Torneio Mundial de Guerreiros: um confronto brutal de punhos, destino e fúria. Mas por detrás desta batalha real esconde-se uma conspiração mortal que os obriga a enfrentarem-se um ao outro e os demónios do passado. E se não o fizerem, é FIM DE JOGO!",
+   "imdbRating": "5.8",
+   "released": "2026-10-16T00:00:00.000Z",
+   "year": "2026",
+   "cast": [
+    "Noah Centineo",
+    "Andrew Koji",
+    "Callina Liang"
+   ],
+   "director": [
+    "Kitao Sakurai"
+   ],
+   "genre": [
+    "Action"
+   ],
+   "writer": [
+    "Kitao Sakurai",
+    "T.J. Fixman",
+    "Dalan Musson"
+   ],
+   "background": "https://images.metahub.space/background/medium/tt27419420/img",
+   "logo": "https://images.metahub.space/logo/medium/tt27419420/img",
+   "trailers": [
+    {
+     "source": "U6sbm1OaJb8",
+     "type": "Trailer"
+    },
+    {
+     "source": "Xt4X4FvXk2A",
+     "type": "Trailer"
+    }
+   ],
+   "runtime": "120 min",
+   "id": "tt27419420",
+   "genres": [
+    "Ação",
+    "Fantasia"
+   ],
+   "releaseInfo": "2026",
+   "trailerStreams": [
+    {
+     "title": "Street Fighter",
+     "ytId": "U6sbm1OaJb8"
+    },
+    {
+     "title": "Street Fighter",
+     "ytId": "Xt4X4FvXk2A"
+    }
+   ],
+   "links": [
+    {
+     "name": "6.2",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt27419420"
+    },
+    {
+     "name": "Street Fighter",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/street-fighter-27419420"
+    },
+    {
+     "name": "Action",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
+    },
+    {
+     "name": "Noah Centineo",
+     "category": "Cast",
+     "url": "stremio:///search?search=Noah%20Centineo"
+    },
+    {
+     "name": "Andrew Koji",
+     "category": "Cast",
+     "url": "stremio:///search?search=Andrew%20Koji"
+    },
+    {
+     "name": "Callina Liang",
+     "category": "Cast",
+     "url": "stremio:///search?search=Callina%20Liang"
+    },
+    {
+     "name": "Kitao Sakurai",
+     "category": "Writers",
+     "url": "stremio:///search?search=Kitao%20Sakurai"
+    },
+    {
+     "name": "T.J. Fixman",
+     "category": "Writers",
+     "url": "stremio:///search?search=T.J.%20Fixman"
+    },
+    {
+     "name": "Dalan Musson",
+     "category": "Writers",
+     "url": "stremio:///search?search=Dalan%20Musson"
+    },
+    {
+     "name": "Kitao Sakurai",
+     "category": "Directors",
+     "url": "stremio:///search?search=Kitao%20Sakurai"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt27419420",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt27419420.jpg"
+  },
+  {
+   "name": "Avengers: Doomsday",
+   "cast": [
+    "Robert Downey Jr.",
+    "Pedro Pascal",
+    "Chris Hemsworth"
+   ],
+   "country": "United States",
+   "description": "Heróis de três universos diferentes têm de se unir para enfrentar um perigo catastrófico que pode destruir tudo o que conhecem.",
+   "director": [
+    "Anthony Russo",
+    "Joe Russo"
+   ],
+   "genre": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "imdbRating": "",
+   "released": "2026-12-18T00:00:00.000Z",
+   "writer": [
+    "Jack Kirby",
+    "Stan Lee",
+    "Stephen McFeely"
+   ],
+   "year": "2026",
+   "background": "https://images.metahub.space/background/medium/tt21357150/img",
+   "logo": "https://images.metahub.space/logo/medium/tt21357150/img",
+   "awards": "2 nominations total",
+   "runtime": "152 min",
+   "trailers": [
+    {
+     "source": "Wb8Tq_HD4E8",
+     "type": "Trailer"
+    },
+    {
+     "source": "X1aFkAkFASk",
+     "type": "Trailer"
+    },
+    {
+     "source": "irVNGjRFZGk",
+     "type": "Trailer"
+    }
+   ],
+   "id": "tt21357150",
+   "genres": [
+    "Ficção científica",
+    "Ação",
+    "Aventura"
+   ],
+   "releaseInfo": "2026",
+   "trailerStreams": [
+    {
+     "title": "Avengers: Doomsday",
+     "ytId": "Wb8Tq_HD4E8"
+    },
+    {
+     "title": "Avengers: Doomsday",
+     "ytId": "X1aFkAkFASk"
+    },
+    {
+     "title": "Avengers: Doomsday",
+     "ytId": "irVNGjRFZGk"
+    }
+   ],
+   "links": [
+    {
+     "name": "Avengers: Doomsday",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/avengers-doomsday-21357150"
+    },
+    {
+     "name": "Action",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
+    },
+    {
+     "name": "Adventure",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Adventure"
+    },
+    {
+     "name": "Sci-Fi",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Sci-Fi"
+    },
+    {
+     "name": "Robert Downey Jr.",
+     "category": "Cast",
+     "url": "stremio:///search?search=Robert%20Downey%20Jr."
+    },
+    {
+     "name": "Pedro Pascal",
+     "category": "Cast",
+     "url": "stremio:///search?search=Pedro%20Pascal"
+    },
+    {
+     "name": "Chris Hemsworth",
+     "category": "Cast",
+     "url": "stremio:///search?search=Chris%20Hemsworth"
+    },
+    {
+     "name": "Jack Kirby",
+     "category": "Writers",
+     "url": "stremio:///search?search=Jack%20Kirby"
+    },
+    {
+     "name": "Stan Lee",
+     "category": "Writers",
+     "url": "stremio:///search?search=Stan%20Lee"
+    },
+    {
+     "name": "Stephen McFeely",
+     "category": "Writers",
+     "url": "stremio:///search?search=Stephen%20McFeely"
+    },
+    {
+     "name": "Anthony Russo",
+     "category": "Directors",
+     "url": "stremio:///search?search=Anthony%20Russo"
+    },
+    {
+     "name": "Joe Russo",
+     "category": "Directors",
+     "url": "stremio:///search?search=Joe%20Russo"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt21357150",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt21357150.jpg"
   },
   {
    "name": "Nuremberg",
@@ -912,240 +1161,6 @@
    "type": "movie",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt29567915.jpg"
-  },
-  {
-   "awards": "Nominated for 4 Oscars. 13 wins & 59 nominations total",
-   "cast": [
-    "Keira Knightley",
-    "Matthew Macfadyen",
-    "Brenda Blethyn"
-   ],
-   "country": "United Kingdom, France, United States",
-   "description": "As cinco irmãs Bennet, educadas pela mãe para encontrar um marido, ficam muito entusiasmadas quando descobrem que um abastado solteirão, Charles Bingley, e os seus sofisticados amigos vêm passar o Verão numa mansão vizinha. Imediatamente, Charles apaixona-se pela primogénita Jane. E Lizzie, a segunda mais velha, que tinha inúmeras razões para não se casar, ao conhecer Darcy, o melhor amigo de Charles, parecem criar o par perfeito, mas rapidamente são divididos por orgulho e preconceito...",
-   "director": [
-    "Joe Wright"
-   ],
-   "dvdRelease": "2014-02-12T00:00:00.000Z",
-   "genre": [
-    "Drama",
-    "Romance"
-   ],
-   "imdbRating": "7.8",
-   "name": "Pride & Prejudice",
-   "released": "2005-11-23T00:00:00.000Z",
-   "runtime": "128 min",
-   "trailers": [
-    {
-     "source": "tbW-pmLT5UU",
-     "type": "Trailer"
-    },
-    {
-     "source": "Ur_DIHs92NM",
-     "type": "Trailer"
-    }
-   ],
-   "writer": [
-    "Deborah Moggach",
-    "Jane Austen",
-    "Emma Thompson"
-   ],
-   "year": "2005",
-   "background": "https://images.metahub.space/background/medium/tt0414387/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0414387/img",
-   "id": "tt0414387",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "releaseInfo": "2005",
-   "trailerStreams": [
-    {
-     "title": "Pride & Prejudice",
-     "ytId": "tbW-pmLT5UU"
-    },
-    {
-     "title": "Pride & Prejudice",
-     "ytId": "Ur_DIHs92NM"
-    }
-   ],
-   "links": [
-    {
-     "name": "7.8",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt0414387"
-    },
-    {
-     "name": "Pride & Prejudice",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/pride-prejudice-0414387"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
-    },
-    {
-     "name": "Romance",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Romance"
-    },
-    {
-     "name": "Keira Knightley",
-     "category": "Cast",
-     "url": "stremio:///search?search=Keira%20Knightley"
-    },
-    {
-     "name": "Matthew Macfadyen",
-     "category": "Cast",
-     "url": "stremio:///search?search=Matthew%20Macfadyen"
-    },
-    {
-     "name": "Brenda Blethyn",
-     "category": "Cast",
-     "url": "stremio:///search?search=Brenda%20Blethyn"
-    },
-    {
-     "name": "Deborah Moggach",
-     "category": "Writers",
-     "url": "stremio:///search?search=Deborah%20Moggach"
-    },
-    {
-     "name": "Jane Austen",
-     "category": "Writers",
-     "url": "stremio:///search?search=Jane%20Austen"
-    },
-    {
-     "name": "Emma Thompson",
-     "category": "Writers",
-     "url": "stremio:///search?search=Emma%20Thompson"
-    },
-    {
-     "name": "Joe Wright",
-     "category": "Directors",
-     "url": "stremio:///search?search=Joe%20Wright"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt0414387",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0414387.jpg"
-  },
-  {
-   "name": "The Drama",
-   "country": "United States",
-   "description": "Um casal apaixonado vê a sua relação ser posta à prova quando um acontecimento inesperado transforma a semana do casamento num verdadeiro caos.",
-   "genre": [
-    "Comedy",
-    "Drama",
-    "Romance"
-   ],
-   "imdbRating": "7.1",
-   "released": "2026-04-03T00:00:00.000Z",
-   "year": "2026",
-   "cast": [
-    "Zendaya",
-    "Robert Pattinson",
-    "Alana Haim"
-   ],
-   "director": [
-    "Kristoffer Borgli"
-   ],
-   "writer": [
-    "Kristoffer Borgli"
-   ],
-   "background": "https://images.metahub.space/background/medium/tt33071426/img",
-   "logo": "https://images.metahub.space/logo/medium/tt33071426/img",
-   "runtime": "105 min",
-   "trailers": [
-    {
-     "source": "0ZDzsH3XGFA",
-     "type": "Trailer"
-    },
-    {
-     "source": "6zmKcUa4Xxk",
-     "type": "Trailer"
-    }
-   ],
-   "awards": "8 nominations total",
-   "id": "tt33071426",
-   "genres": [
-    "Romance",
-    "Comédia",
-    "Drama"
-   ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "The Drama",
-     "ytId": "0ZDzsH3XGFA"
-    },
-    {
-     "title": "The Drama",
-     "ytId": "6zmKcUa4Xxk"
-    }
-   ],
-   "links": [
-    {
-     "name": "7.1",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt33071426"
-    },
-    {
-     "name": "The Drama",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/the-drama-33071426"
-    },
-    {
-     "name": "Comedy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
-    },
-    {
-     "name": "Romance",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Romance"
-    },
-    {
-     "name": "Zendaya",
-     "category": "Cast",
-     "url": "stremio:///search?search=Zendaya"
-    },
-    {
-     "name": "Robert Pattinson",
-     "category": "Cast",
-     "url": "stremio:///search?search=Robert%20Pattinson"
-    },
-    {
-     "name": "Alana Haim",
-     "category": "Cast",
-     "url": "stremio:///search?search=Alana%20Haim"
-    },
-    {
-     "name": "Kristoffer Borgli",
-     "category": "Writers",
-     "url": "stremio:///search?search=Kristoffer%20Borgli"
-    },
-    {
-     "name": "Kristoffer Borgli",
-     "category": "Directors",
-     "url": "stremio:///search?search=Kristoffer%20Borgli"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt33071426",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt33071426.jpg"
   }
  ]
 }
