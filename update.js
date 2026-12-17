@@ -62,7 +62,7 @@ async function packages() {
 const toItem = ({ node: { objectType, content: c } }) => ({ slug: `jw:${c.title}:${c.originalReleaseYear}`, title: c.title, year: c.originalReleaseYear, imdbId: c.externalIds?.imdbId, kind: objectType, g: c.genres?.map(g => g.shortName) });
 const CONTENT = 'objectType content(country: $country, language: $language) { title originalReleaseYear externalIds { imdbId } genres { shortName } }';
 const OFFERS = 'offers(country: $country, platform: WEB) { package { shortName } }';
-const pkOf = offers => [...new Set((offers || []).map(o => o.package?.shortName).filter(Boolean))];
+const pkOf = offers => [...new Set((offers || []).map(o => o?.package?.shortName).filter(Boolean))];
 
 // What arrived on the platforms in Portugal over the last NEW_DAYS days (justwatch.com/pt/novo), with the platform it arrived on.
 // One paged query per day; a new season counts as its show. → [item + day], newest day first, JustWatch's order within a day
