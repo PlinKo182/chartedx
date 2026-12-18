@@ -119,7 +119,88 @@
    "type": "movie",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt49892305.jpg",
-   "imdbRating": "4.8"
+   "imdbRating": "4.7"
+  },
+  {
+   "name": "En nombre de otro",
+   "cast": [
+    "Josep Maria Alejandre",
+    "Mario Casas",
+    "Eduard Fernández"
+   ],
+   "country": "Spain",
+   "director": [
+    "Oriol Paulo"
+   ],
+   "genre": [
+    "Thriller"
+   ],
+   "imdbRating": "7.5",
+   "released": null,
+   "year": "2026",
+   "runtime": "126 min",
+   "trailers": [
+    {
+     "source": "drVqSxPSa6w",
+     "type": "Trailer"
+    }
+   ],
+   "writer": [],
+   "logo": "https://images.metahub.space/logo/medium/tt38973703/img",
+   "background": "https://images.metahub.space/background/medium/tt38973703/img",
+   "id": "tt38973703",
+   "genres": [
+    "Drama",
+    "Thriller",
+    "Mistério"
+   ],
+   "releaseInfo": "2026",
+   "trailerStreams": [
+    {
+     "title": "En nombre de otro",
+     "ytId": "drVqSxPSa6w"
+    }
+   ],
+   "links": [
+    {
+     "name": "En nombre de otro",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/en-nombre-de-otro-38973703"
+    },
+    {
+     "name": "Thriller",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Thriller"
+    },
+    {
+     "name": "Josep Maria Alejandre",
+     "category": "Cast",
+     "url": "stremio:///search?search=Josep%20Maria%20Alejandre"
+    },
+    {
+     "name": "Mario Casas",
+     "category": "Cast",
+     "url": "stremio:///search?search=Mario%20Casas"
+    },
+    {
+     "name": "Eduard Fernández",
+     "category": "Cast",
+     "url": "stremio:///search?search=Eduard%20Fern%C3%A1ndez"
+    },
+    {
+     "name": "Oriol Paulo",
+     "category": "Directors",
+     "url": "stremio:///search?search=Oriol%20Paulo"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt38973703",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38973703.jpg",
+   "description": "Um homem entra numa esquadra para confessar um crime. Mas o que parece uma simples confissão esconde um plano muito maior e desencadeia um perigoso jogo psicológico."
   },
   {
    "name": "Bad Day",
@@ -211,87 +292,6 @@
    "type": "movie",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37593192.jpg"
-  },
-  {
-   "name": "En nombre de otro",
-   "cast": [
-    "Josep Maria Alejandre",
-    "Mario Casas",
-    "Eduard Fernández"
-   ],
-   "country": "Spain",
-   "director": [
-    "Oriol Paulo"
-   ],
-   "genre": [
-    "Thriller"
-   ],
-   "imdbRating": "7.5",
-   "released": null,
-   "year": "2026",
-   "runtime": "126 min",
-   "trailers": [
-    {
-     "source": "drVqSxPSa6w",
-     "type": "Trailer"
-    }
-   ],
-   "writer": [],
-   "logo": "https://images.metahub.space/logo/medium/tt38973703/img",
-   "background": "https://images.metahub.space/background/medium/tt38973703/img",
-   "id": "tt38973703",
-   "genres": [
-    "Drama",
-    "Thriller",
-    "Mistério"
-   ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "En nombre de otro",
-     "ytId": "drVqSxPSa6w"
-    }
-   ],
-   "links": [
-    {
-     "name": "En nombre de otro",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/en-nombre-de-otro-38973703"
-    },
-    {
-     "name": "Thriller",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Thriller"
-    },
-    {
-     "name": "Josep Maria Alejandre",
-     "category": "Cast",
-     "url": "stremio:///search?search=Josep%20Maria%20Alejandre"
-    },
-    {
-     "name": "Mario Casas",
-     "category": "Cast",
-     "url": "stremio:///search?search=Mario%20Casas"
-    },
-    {
-     "name": "Eduard Fernández",
-     "category": "Cast",
-     "url": "stremio:///search?search=Eduard%20Fern%C3%A1ndez"
-    },
-    {
-     "name": "Oriol Paulo",
-     "category": "Directors",
-     "url": "stremio:///search?search=Oriol%20Paulo"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt38973703",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38973703.jpg",
-   "description": "Um homem entra numa esquadra para confessar um crime. Mas o que parece uma simples confissão esconde um plano muito maior e desencadeia um perigoso jogo psicológico."
   },
   {
    "name": "Clayface",
@@ -421,127 +421,227 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt34890576.jpg"
   },
   {
-   "id": "tt34375721",
-   "logo": "https://live.metahub.space/logo/medium/tt34375721/img",
-   "background": "https://live.metahub.space/background/medium/tt34375721/img",
-   "name": "Operation Kabul",
-   "description": "A história de um médico húngaro se entrelaça com a luta sacrificial de soldados e a fuga desesperada de refugiados de uma cidade devastada pela guerra.",
-   "genres": [
-    "Ação",
-    "História",
+   "name": "Ramayana",
+   "cast": [
+    "Ranbir Kapoor",
+    "Yash",
+    "Sai Pallavi"
+   ],
+   "country": "India",
+   "description": "Baseado na célebre epopeia ancestral conhecida por milhares de milhões de pessoas, Ramayana: Rise of a Legend, de Namit Malhotra, conta a história de Rama, um príncipe marcado pelo sacrifício; Ravana, um rei imortal movido pela vingança; e a profecia que une os seus destinos. O filme é protagonizado por Ranbir Kapoor, Yash e Sai Pallavi.",
+   "director": [
+    "Nitesh Tiwari"
+   ],
+   "genre": [
+    "Action",
+    "Adventure",
     "Drama"
    ],
-   "releaseInfo": "2025",
-   "runtime": "97 min",
+   "imdbRating": "8.1",
+   "released": "2026-11-08T00:00:00.000Z",
+   "writer": [
+    "Namit Malhotra",
+    "Shridhar Raghavan"
+   ],
+   "year": "2026",
+   "runtime": "195 min",
    "trailers": [
     {
-     "source": "N7Gu6GUfazA",
+     "source": "AYkPRN874m8",
+     "type": "Trailer"
+    },
+    {
+     "source": "74nF-FWAS6M",
      "type": "Trailer"
     }
    ],
-   "cast": [
-    "Gábor Jászberényi",
-    "Blanka Mészáros",
-    "Tamás Borovics"
+   "background": "https://images.metahub.space/background/medium/tt27988879/img",
+   "logo": "https://images.metahub.space/logo/medium/tt27988879/img",
+   "id": "tt27988879",
+   "genres": [
+    "Ação",
+    "Aventura",
+    "Fantasia"
    ],
-   "credits_cast": [
+   "releaseInfo": "2026",
+   "trailerStreams": [
     {
-     "character": "Second Lieutenant Bálint Kerekes",
-     "name": "Gábor Jászberényi",
-     "profile_path": "/pdz8TH37K5cLGRAk65QdFbYJ3Om.jpg",
-     "id": 1711705
+     "title": "Ramayana",
+     "ytId": "AYkPRN874m8"
     },
     {
-     "character": "dr. Eszter Takács",
-     "name": "Blanka Mészáros",
-     "profile_path": "/hvmfrYvoigjmQlGormzogNjgZPI.jpg",
-     "id": 1777648
-    },
-    {
-     "character": "Lieutenant Colonel Péter Herceg",
-     "name": "Tamás Borovics",
-     "profile_path": "/7jyfqKgbyH6hwccllnn2lRrS4Lg.jpg",
-     "id": 1803668
-    },
-    {
-     "character": "Sergeant Petrov",
-     "name": "Dávid Hajmási",
-     "profile_path": "/lFKBapEpRMj7BAWhOHY9FEe7wxt.jpg",
-     "id": 2303715
-    },
-    {
-     "character": "Staff Sergeant Berti",
-     "name": "Gusztáv Dietz",
-     "profile_path": "/cMx6xFt3rKPEIvfUVd0f9zG3f7x.jpg",
-     "id": 3215290
-    },
-    {
-     "character": "Sergeant Zsuzsa Székely",
-     "name": "Nóra Trokán",
-     "profile_path": "/7PcFzlPQZVXRRz40slgpMtV4uPm.jpg",
-     "id": 1439024
-    },
-    {
-     "character": "Erik",
-     "name": "Marton Mathe",
-     "profile_path": "/cscm8NcMoF9inStGqASFX2lKMjJ.jpg",
-     "id": 4276831
-    },
-    {
-     "character": "TBA",
-     "name": "Zsombor Ertl",
-     "profile_path": "/oeGr1CKXK8OoHYoYXkj2X26y9qu.jpg",
-     "id": 2646642
-    },
-    {
-     "character": "Colonel Bodó",
-     "name": "András Stohl",
-     "profile_path": "/q3CCmNFHblL0SzkEChY7AbPB9aH.jpg",
-     "id": 125407
-    },
-    {
-     "character": "TBA",
-     "name": "Szilveszter Pálinkás",
-     "profile_path": "/7aJAhJsai1FQTDh71rV8NJfKTWn.jpg",
-     "id": 5440421
+     "title": "Ramayana",
+     "ytId": "74nF-FWAS6M"
     }
    ],
-   "credits_crew": [
+   "links": [
     {
-     "department": "Directing",
-     "job": "Director",
-     "name": "Zsombor Dyga",
-     "profile_path": null,
-     "id": 1044940
+     "name": "Ramayana",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/ramayana-27988879"
     },
     {
-     "department": "Production",
-     "job": "Producer",
-     "name": "Tamás Lajos",
-     "profile_path": "/thRRYQkVa4WAaRBJcvyzJGaZDjN.jpg",
-     "id": 1210160
+     "name": "Action",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
     },
     {
-     "department": "Writing",
-     "job": "Screenplay",
-     "name": "Áron Horvàth",
-     "profile_path": null,
-     "id": 2984948
+     "name": "Adventure",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Adventure"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
+    },
+    {
+     "name": "Ranbir Kapoor",
+     "category": "Cast",
+     "url": "stremio:///search?search=Ranbir%20Kapoor"
+    },
+    {
+     "name": "Yash",
+     "category": "Cast",
+     "url": "stremio:///search?search=Yash"
+    },
+    {
+     "name": "Sai Pallavi",
+     "category": "Cast",
+     "url": "stremio:///search?search=Sai%20Pallavi"
+    },
+    {
+     "name": "Namit Malhotra",
+     "category": "Writers",
+     "url": "stremio:///search?search=Namit%20Malhotra"
+    },
+    {
+     "name": "Shridhar Raghavan",
+     "category": "Writers",
+     "url": "stremio:///search?search=Shridhar%20Raghavan"
+    },
+    {
+     "name": "Nitesh Tiwari",
+     "category": "Directors",
+     "url": "stremio:///search?search=Nitesh%20Tiwari"
     }
    ],
-   "director": [
-    "Zsombor Dyga"
-   ],
-   "imdbRating": "5.4",
-   "language": "Hungarian",
-   "country": "Hungary",
    "behaviorHints": {
-    "defaultVideoId": "tt34375721",
+    "defaultVideoId": "tt27988879",
     "hasScheduledVideos": false
    },
    "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt34375721.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt27988879.jpg"
+  },
+  {
+   "name": "I Play Rocky",
+   "cast": [
+    "AnnaSophia Robb",
+    "Toby Kebbell",
+    "Matt Dillon"
+   ],
+   "country": "United States",
+   "description": "A eletrizante história verídica de um ator desconhecido com a convicção inabalável de que não estava destinado apenas a escrever Rocky — estava destinado a ser Rocky Balboa. Ouvindo \"não\" a cada tentativa, Sylvester Stallone aposta tudo em si próprio, mantendo-se firme na busca pelo papel principal contra todas as probabilidades.",
+   "director": [
+    "Peter Farrelly"
+   ],
+   "genre": [
+    "Biography",
+    "Drama"
+   ],
+   "imdbRating": "8.2",
+   "released": "2026-11-20T00:00:00.000Z",
+   "writer": [
+    "Peter Gamble"
+   ],
+   "year": "2026",
+   "runtime": "128 min",
+   "trailers": [
+    {
+     "source": "jq5oCjhQtIc",
+     "type": "Trailer"
+    },
+    {
+     "source": "Kpc4o2J28QE",
+     "type": "Trailer"
+    },
+    {
+     "source": "V_g_Ut0jO-0",
+     "type": "Trailer"
+    }
+   ],
+   "background": "https://images.metahub.space/background/medium/tt11995650/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11995650/img",
+   "id": "tt11995650",
+   "genres": [
+    "Drama",
+    "História"
+   ],
+   "releaseInfo": "2026",
+   "trailerStreams": [
+    {
+     "title": "I Play Rocky",
+     "ytId": "jq5oCjhQtIc"
+    },
+    {
+     "title": "I Play Rocky",
+     "ytId": "Kpc4o2J28QE"
+    },
+    {
+     "title": "I Play Rocky",
+     "ytId": "V_g_Ut0jO-0"
+    }
+   ],
+   "links": [
+    {
+     "name": "I Play Rocky",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/i-play-rocky-11995650"
+    },
+    {
+     "name": "Biography",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Biography"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
+    },
+    {
+     "name": "AnnaSophia Robb",
+     "category": "Cast",
+     "url": "stremio:///search?search=AnnaSophia%20Robb"
+    },
+    {
+     "name": "Toby Kebbell",
+     "category": "Cast",
+     "url": "stremio:///search?search=Toby%20Kebbell"
+    },
+    {
+     "name": "Matt Dillon",
+     "category": "Cast",
+     "url": "stremio:///search?search=Matt%20Dillon"
+    },
+    {
+     "name": "Peter Gamble",
+     "category": "Writers",
+     "url": "stremio:///search?search=Peter%20Gamble"
+    },
+    {
+     "name": "Peter Farrelly",
+     "category": "Directors",
+     "url": "stremio:///search?search=Peter%20Farrelly"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt11995650",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt11995650.jpg"
   },
   {
    "id": "tt2056785",
@@ -689,351 +789,127 @@
    "imdbRating": "8.4"
   },
   {
-   "name": "I Play Rocky",
-   "cast": [
-    "AnnaSophia Robb",
-    "Toby Kebbell",
-    "Matt Dillon"
-   ],
-   "country": "United States",
-   "description": "A eletrizante história verídica de um ator desconhecido com a convicção inabalável de que não estava destinado apenas a escrever Rocky — estava destinado a ser Rocky Balboa. Ouvindo \"não\" a cada tentativa, Sylvester Stallone aposta tudo em si próprio, mantendo-se firme na busca pelo papel principal contra todas as probabilidades.",
-   "director": [
-    "Peter Farrelly"
-   ],
-   "genre": [
-    "Biography",
-    "Drama"
-   ],
-   "imdbRating": "8.2",
-   "released": "2026-11-20T00:00:00.000Z",
-   "writer": [
-    "Peter Gamble"
-   ],
-   "year": "2026",
-   "runtime": "128 min",
-   "trailers": [
-    {
-     "source": "jq5oCjhQtIc",
-     "type": "Trailer"
-    },
-    {
-     "source": "Kpc4o2J28QE",
-     "type": "Trailer"
-    },
-    {
-     "source": "V_g_Ut0jO-0",
-     "type": "Trailer"
-    }
-   ],
-   "background": "https://images.metahub.space/background/medium/tt11995650/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11995650/img",
-   "id": "tt11995650",
-   "genres": [
-    "Drama",
-    "História"
-   ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "I Play Rocky",
-     "ytId": "jq5oCjhQtIc"
-    },
-    {
-     "title": "I Play Rocky",
-     "ytId": "Kpc4o2J28QE"
-    },
-    {
-     "title": "I Play Rocky",
-     "ytId": "V_g_Ut0jO-0"
-    }
-   ],
-   "links": [
-    {
-     "name": "I Play Rocky",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/i-play-rocky-11995650"
-    },
-    {
-     "name": "Biography",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Biography"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
-    },
-    {
-     "name": "AnnaSophia Robb",
-     "category": "Cast",
-     "url": "stremio:///search?search=AnnaSophia%20Robb"
-    },
-    {
-     "name": "Toby Kebbell",
-     "category": "Cast",
-     "url": "stremio:///search?search=Toby%20Kebbell"
-    },
-    {
-     "name": "Matt Dillon",
-     "category": "Cast",
-     "url": "stremio:///search?search=Matt%20Dillon"
-    },
-    {
-     "name": "Peter Gamble",
-     "category": "Writers",
-     "url": "stremio:///search?search=Peter%20Gamble"
-    },
-    {
-     "name": "Peter Farrelly",
-     "category": "Directors",
-     "url": "stremio:///search?search=Peter%20Farrelly"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt11995650",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt11995650.jpg"
-  },
-  {
-   "name": "How to Rob a Bank",
-   "cast": [
-    "Nicholas Hoult",
-    "Tati Gabrielle",
-    "John C. Reilly"
-   ],
-   "country": "United States",
-   "description": "Uma quadrilha de ladrões de bancos, especialistas em redes sociais, transmite os seus ousados ​​assaltos em direto, sem saber que a sua crescente fama viral os colocou na mira de um agente veterano do FBI e de um brilhante engenheiro de software. Apesar da improvável dupla se estar a aproximar, o grupo criminoso ultrapassa os seus limites, arriscando tudo no seu assalto mais ambicioso até então.",
-   "director": [
-    "David Leitch"
-   ],
-   "genre": [
-    "Action",
-    "Crime",
-    "Thriller"
-   ],
-   "imdbRating": "6.2",
-   "released": "2026-09-04T00:00:00.000Z",
-   "writer": [
-    "Mark Bianculli"
-   ],
-   "year": "2026",
-   "runtime": "122 min",
-   "trailers": [
-    {
-     "source": "MVvWKh336m4",
-     "type": "Trailer"
-    },
-    {
-     "source": "B9XOzCUvFB8",
-     "type": "Trailer"
-    },
-    {
-     "source": "hoXld2b0TCs",
-     "type": "Trailer"
-    },
-    {
-     "source": "ORxw68y3lyw",
-     "type": "Trailer"
-    }
-   ],
-   "background": "https://images.metahub.space/background/medium/tt35866986/img",
-   "logo": "https://images.metahub.space/logo/medium/tt35866986/img",
-   "id": "tt35866986",
+   "id": "tt34375721",
+   "logo": "https://live.metahub.space/logo/medium/tt34375721/img",
+   "background": "https://live.metahub.space/background/medium/tt34375721/img",
+   "name": "Operation Kabul",
+   "description": "A história de um médico húngaro se entrelaça com a luta sacrificial de soldados e a fuga desesperada de refugiados de uma cidade devastada pela guerra.",
    "genres": [
     "Ação",
-    "Crime",
-    "Thriller"
+    "História",
+    "Drama"
    ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "How to Rob a Bank",
-     "ytId": "MVvWKh336m4"
-    },
-    {
-     "title": "How to Rob a Bank",
-     "ytId": "B9XOzCUvFB8"
-    },
-    {
-     "title": "How to Rob a Bank",
-     "ytId": "hoXld2b0TCs"
-    },
-    {
-     "title": "How to Rob a Bank",
-     "ytId": "ORxw68y3lyw"
-    }
-   ],
-   "links": [
-    {
-     "name": "How to Rob a Bank",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/how-to-rob-a-bank-35866986"
-    },
-    {
-     "name": "Action",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
-    },
-    {
-     "name": "Crime",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Crime"
-    },
-    {
-     "name": "Thriller",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Thriller"
-    },
-    {
-     "name": "Nicholas Hoult",
-     "category": "Cast",
-     "url": "stremio:///search?search=Nicholas%20Hoult"
-    },
-    {
-     "name": "Tati Gabrielle",
-     "category": "Cast",
-     "url": "stremio:///search?search=Tati%20Gabrielle"
-    },
-    {
-     "name": "John C. Reilly",
-     "category": "Cast",
-     "url": "stremio:///search?search=John%20C.%20Reilly"
-    },
-    {
-     "name": "Mark Bianculli",
-     "category": "Writers",
-     "url": "stremio:///search?search=Mark%20Bianculli"
-    },
-    {
-     "name": "David Leitch",
-     "category": "Directors",
-     "url": "stremio:///search?search=David%20Leitch"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt35866986",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt35866986.jpg"
-  },
-  {
-   "name": "Paper Tiger",
-   "awards": "1 win & 3 nominations total",
-   "cast": [
-    "Adam Driver",
-    "Scarlett Johansson",
-    "Miles Teller"
-   ],
-   "country": "France, United States, Poland, Italy",
-   "description": "Dois irmãos envolvem-se num esquema que acaba por ser bom demais para ser verdade. À medida que tentam sobreviver ao perigoso mundo da máfia russa, os laços familiares começam a deteriorar-se, com consequências que irão mudar as suas vidas.",
-   "director": [
-    "James Gray"
-   ],
-   "genre": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "imdbRating": "7.0",
-   "released": "2026-11-20T00:00:00.000Z",
-   "writer": [
-    "James Gray"
-   ],
-   "year": "2026",
-   "runtime": "115 min",
+   "releaseInfo": "2025",
+   "runtime": "97 min",
    "trailers": [
     {
-     "source": "dUxQ3ltEEwU",
-     "type": "Trailer"
-    },
-    {
-     "source": "MLwTyQOhBkw",
+     "source": "N7Gu6GUfazA",
      "type": "Trailer"
     }
    ],
-   "background": "https://images.metahub.space/background/medium/tt34385689/img",
-   "logo": "https://images.metahub.space/logo/medium/tt34385689/img",
-   "id": "tt34385689",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
+   "cast": [
+    "Gábor Jászberényi",
+    "Blanka Mészáros",
+    "Tamás Borovics"
    ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
+   "credits_cast": [
     {
-     "title": "Paper Tiger",
-     "ytId": "dUxQ3ltEEwU"
+     "character": "Second Lieutenant Bálint Kerekes",
+     "name": "Gábor Jászberényi",
+     "profile_path": "/pdz8TH37K5cLGRAk65QdFbYJ3Om.jpg",
+     "id": 1711705
     },
     {
-     "title": "Paper Tiger",
-     "ytId": "MLwTyQOhBkw"
+     "character": "dr. Eszter Takács",
+     "name": "Blanka Mészáros",
+     "profile_path": "/hvmfrYvoigjmQlGormzogNjgZPI.jpg",
+     "id": 1777648
+    },
+    {
+     "character": "Lieutenant Colonel Péter Herceg",
+     "name": "Tamás Borovics",
+     "profile_path": "/7jyfqKgbyH6hwccllnn2lRrS4Lg.jpg",
+     "id": 1803668
+    },
+    {
+     "character": "Sergeant Petrov",
+     "name": "Dávid Hajmási",
+     "profile_path": "/lFKBapEpRMj7BAWhOHY9FEe7wxt.jpg",
+     "id": 2303715
+    },
+    {
+     "character": "Staff Sergeant Berti",
+     "name": "Gusztáv Dietz",
+     "profile_path": "/cMx6xFt3rKPEIvfUVd0f9zG3f7x.jpg",
+     "id": 3215290
+    },
+    {
+     "character": "Sergeant Zsuzsa Székely",
+     "name": "Nóra Trokán",
+     "profile_path": "/7PcFzlPQZVXRRz40slgpMtV4uPm.jpg",
+     "id": 1439024
+    },
+    {
+     "character": "Erik",
+     "name": "Marton Mathe",
+     "profile_path": "/cscm8NcMoF9inStGqASFX2lKMjJ.jpg",
+     "id": 4276831
+    },
+    {
+     "character": "TBA",
+     "name": "Zsombor Ertl",
+     "profile_path": "/oeGr1CKXK8OoHYoYXkj2X26y9qu.jpg",
+     "id": 2646642
+    },
+    {
+     "character": "Colonel Bodó",
+     "name": "András Stohl",
+     "profile_path": "/q3CCmNFHblL0SzkEChY7AbPB9aH.jpg",
+     "id": 125407
+    },
+    {
+     "character": "TBA",
+     "name": "Szilveszter Pálinkás",
+     "profile_path": "/7aJAhJsai1FQTDh71rV8NJfKTWn.jpg",
+     "id": 5440421
     }
    ],
-   "links": [
+   "credits_crew": [
     {
-     "name": "7.0",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt34385689"
+     "department": "Directing",
+     "job": "Director",
+     "name": "Zsombor Dyga",
+     "profile_path": null,
+     "id": 1044940
     },
     {
-     "name": "Paper Tiger",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/paper-tiger-34385689"
+     "department": "Production",
+     "job": "Producer",
+     "name": "Tamás Lajos",
+     "profile_path": "/thRRYQkVa4WAaRBJcvyzJGaZDjN.jpg",
+     "id": 1210160
     },
     {
-     "name": "Crime",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Crime"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
-    },
-    {
-     "name": "Thriller",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Thriller"
-    },
-    {
-     "name": "Adam Driver",
-     "category": "Cast",
-     "url": "stremio:///search?search=Adam%20Driver"
-    },
-    {
-     "name": "Scarlett Johansson",
-     "category": "Cast",
-     "url": "stremio:///search?search=Scarlett%20Johansson"
-    },
-    {
-     "name": "Miles Teller",
-     "category": "Cast",
-     "url": "stremio:///search?search=Miles%20Teller"
-    },
-    {
-     "name": "James Gray",
-     "category": "Writers",
-     "url": "stremio:///search?search=James%20Gray"
-    },
-    {
-     "name": "James Gray",
-     "category": "Directors",
-     "url": "stremio:///search?search=James%20Gray"
+     "department": "Writing",
+     "job": "Screenplay",
+     "name": "Áron Horvàth",
+     "profile_path": null,
+     "id": 2984948
     }
    ],
+   "director": [
+    "Zsombor Dyga"
+   ],
+   "imdbRating": "5.4",
+   "language": "Hungarian",
+   "country": "Hungary",
    "behaviorHints": {
-    "defaultVideoId": "tt34385689",
+    "defaultVideoId": "tt34375721",
     "hasScheduledVideos": false
    },
    "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt34385689.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt34375721.jpg"
   },
   {
    "name": "Resident Evil",
@@ -1258,6 +1134,337 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38807532.jpg"
   },
   {
+   "name": "Paper Tiger",
+   "awards": "1 win & 3 nominations total",
+   "cast": [
+    "Adam Driver",
+    "Scarlett Johansson",
+    "Miles Teller"
+   ],
+   "country": "France, United States, Poland, Italy",
+   "description": "Dois irmãos envolvem-se num esquema que acaba por ser bom demais para ser verdade. À medida que tentam sobreviver ao perigoso mundo da máfia russa, os laços familiares começam a deteriorar-se, com consequências que irão mudar as suas vidas.",
+   "director": [
+    "James Gray"
+   ],
+   "genre": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "imdbRating": "6.9",
+   "released": "2026-11-20T00:00:00.000Z",
+   "writer": [
+    "James Gray"
+   ],
+   "year": "2026",
+   "runtime": "115 min",
+   "trailers": [
+    {
+     "source": "dUxQ3ltEEwU",
+     "type": "Trailer"
+    },
+    {
+     "source": "MLwTyQOhBkw",
+     "type": "Trailer"
+    }
+   ],
+   "background": "https://images.metahub.space/background/medium/tt34385689/img",
+   "logo": "https://images.metahub.space/logo/medium/tt34385689/img",
+   "id": "tt34385689",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "releaseInfo": "2026",
+   "trailerStreams": [
+    {
+     "title": "Paper Tiger",
+     "ytId": "dUxQ3ltEEwU"
+    },
+    {
+     "title": "Paper Tiger",
+     "ytId": "MLwTyQOhBkw"
+    }
+   ],
+   "links": [
+    {
+     "name": "7.0",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt34385689"
+    },
+    {
+     "name": "Paper Tiger",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/paper-tiger-34385689"
+    },
+    {
+     "name": "Crime",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Crime"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
+    },
+    {
+     "name": "Thriller",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Thriller"
+    },
+    {
+     "name": "Adam Driver",
+     "category": "Cast",
+     "url": "stremio:///search?search=Adam%20Driver"
+    },
+    {
+     "name": "Scarlett Johansson",
+     "category": "Cast",
+     "url": "stremio:///search?search=Scarlett%20Johansson"
+    },
+    {
+     "name": "Miles Teller",
+     "category": "Cast",
+     "url": "stremio:///search?search=Miles%20Teller"
+    },
+    {
+     "name": "James Gray",
+     "category": "Writers",
+     "url": "stremio:///search?search=James%20Gray"
+    },
+    {
+     "name": "James Gray",
+     "category": "Directors",
+     "url": "stremio:///search?search=James%20Gray"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt34385689",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt34385689.jpg"
+  },
+  {
+   "name": "How to Rob a Bank",
+   "cast": [
+    "Nicholas Hoult",
+    "Tati Gabrielle",
+    "John C. Reilly"
+   ],
+   "country": "United States",
+   "description": "Uma quadrilha de ladrões de bancos, especialistas em redes sociais, transmite os seus ousados ​​assaltos em direto, sem saber que a sua crescente fama viral os colocou na mira de um agente veterano do FBI e de um brilhante engenheiro de software. Apesar da improvável dupla se estar a aproximar, o grupo criminoso ultrapassa os seus limites, arriscando tudo no seu assalto mais ambicioso até então.",
+   "director": [
+    "David Leitch"
+   ],
+   "genre": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "imdbRating": "6.2",
+   "released": "2026-09-04T00:00:00.000Z",
+   "writer": [
+    "Mark Bianculli"
+   ],
+   "year": "2026",
+   "runtime": "122 min",
+   "trailers": [
+    {
+     "source": "MVvWKh336m4",
+     "type": "Trailer"
+    },
+    {
+     "source": "B9XOzCUvFB8",
+     "type": "Trailer"
+    },
+    {
+     "source": "hoXld2b0TCs",
+     "type": "Trailer"
+    },
+    {
+     "source": "ORxw68y3lyw",
+     "type": "Trailer"
+    }
+   ],
+   "background": "https://images.metahub.space/background/medium/tt35866986/img",
+   "logo": "https://images.metahub.space/logo/medium/tt35866986/img",
+   "id": "tt35866986",
+   "genres": [
+    "Ação",
+    "Crime",
+    "Thriller"
+   ],
+   "releaseInfo": "2026",
+   "trailerStreams": [
+    {
+     "title": "How to Rob a Bank",
+     "ytId": "MVvWKh336m4"
+    },
+    {
+     "title": "How to Rob a Bank",
+     "ytId": "B9XOzCUvFB8"
+    },
+    {
+     "title": "How to Rob a Bank",
+     "ytId": "hoXld2b0TCs"
+    },
+    {
+     "title": "How to Rob a Bank",
+     "ytId": "ORxw68y3lyw"
+    }
+   ],
+   "links": [
+    {
+     "name": "How to Rob a Bank",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/how-to-rob-a-bank-35866986"
+    },
+    {
+     "name": "Action",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
+    },
+    {
+     "name": "Crime",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Crime"
+    },
+    {
+     "name": "Thriller",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Thriller"
+    },
+    {
+     "name": "Nicholas Hoult",
+     "category": "Cast",
+     "url": "stremio:///search?search=Nicholas%20Hoult"
+    },
+    {
+     "name": "Tati Gabrielle",
+     "category": "Cast",
+     "url": "stremio:///search?search=Tati%20Gabrielle"
+    },
+    {
+     "name": "John C. Reilly",
+     "category": "Cast",
+     "url": "stremio:///search?search=John%20C.%20Reilly"
+    },
+    {
+     "name": "Mark Bianculli",
+     "category": "Writers",
+     "url": "stremio:///search?search=Mark%20Bianculli"
+    },
+    {
+     "name": "David Leitch",
+     "category": "Directors",
+     "url": "stremio:///search?search=David%20Leitch"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt35866986",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt35866986.jpg"
+  },
+  {
+   "name": "The Only Living Pickpocket in New York",
+   "cast": [
+    "Karina Arroyave",
+    "Tommy Bayiokos",
+    "Steve Buscemi"
+   ],
+   "country": "United States",
+   "description": "Quando um roubo corre mal, um carteirista experiente é enviado numa missão por Nova Iorque para recuperar o que foi roubado.",
+   "director": [
+    "Noah Segan"
+   ],
+   "genre": [
+    "Crime",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "imdbRating": "7.1",
+   "released": "2026-01-27T00:00:00.000Z",
+   "year": "2026",
+   "runtime": "88 min",
+   "trailers": [
+    {
+     "source": "iXA7BmrBBxs",
+     "type": "Trailer"
+    }
+   ],
+   "writer": [],
+   "logo": "https://images.metahub.space/logo/medium/tt36482679/img",
+   "background": "https://images.metahub.space/background/medium/tt36482679/img",
+   "id": "tt36482679",
+   "genres": [
+    "Drama",
+    "Thriller",
+    "Crime"
+   ],
+   "releaseInfo": "2026",
+   "trailerStreams": [
+    {
+     "title": "The Only Living Pickpocket in New York",
+     "ytId": "iXA7BmrBBxs"
+    }
+   ],
+   "links": [
+    {
+     "name": "The Only Living Pickpocket in New York",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/the-only-living-pickpocket-in-new-york-36482679"
+    },
+    {
+     "name": "Crime",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Crime"
+    },
+    {
+     "name": "Sci-Fi",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Sci-Fi"
+    },
+    {
+     "name": "Thriller",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Thriller"
+    },
+    {
+     "name": "Karina Arroyave",
+     "category": "Cast",
+     "url": "stremio:///search?search=Karina%20Arroyave"
+    },
+    {
+     "name": "Tommy Bayiokos",
+     "category": "Cast",
+     "url": "stremio:///search?search=Tommy%20Bayiokos"
+    },
+    {
+     "name": "Steve Buscemi",
+     "category": "Cast",
+     "url": "stremio:///search?search=Steve%20Buscemi"
+    },
+    {
+     "name": "Noah Segan",
+     "category": "Directors",
+     "url": "stremio:///search?search=Noah%20Segan"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt36482679",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt36482679.jpg"
+  },
+  {
    "name": "Suriya 47",
    "cast": [
     "Suriya",
@@ -1464,213 +1671,6 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt27419420.jpg"
   },
   {
-   "name": "The Only Living Pickpocket in New York",
-   "cast": [
-    "Karina Arroyave",
-    "Tommy Bayiokos",
-    "Steve Buscemi"
-   ],
-   "country": "United States",
-   "description": "Quando um roubo corre mal, um carteirista experiente é enviado numa missão por Nova Iorque para recuperar o que foi roubado.",
-   "director": [
-    "Noah Segan"
-   ],
-   "genre": [
-    "Crime",
-    "Sci-Fi",
-    "Thriller"
-   ],
-   "imdbRating": "7.2",
-   "released": "2026-01-27T00:00:00.000Z",
-   "year": "2026",
-   "runtime": "88 min",
-   "trailers": [
-    {
-     "source": "iXA7BmrBBxs",
-     "type": "Trailer"
-    }
-   ],
-   "writer": [],
-   "logo": "https://images.metahub.space/logo/medium/tt36482679/img",
-   "background": "https://images.metahub.space/background/medium/tt36482679/img",
-   "id": "tt36482679",
-   "genres": [
-    "Drama",
-    "Thriller",
-    "Crime"
-   ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "The Only Living Pickpocket in New York",
-     "ytId": "iXA7BmrBBxs"
-    }
-   ],
-   "links": [
-    {
-     "name": "The Only Living Pickpocket in New York",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/the-only-living-pickpocket-in-new-york-36482679"
-    },
-    {
-     "name": "Crime",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Crime"
-    },
-    {
-     "name": "Sci-Fi",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Sci-Fi"
-    },
-    {
-     "name": "Thriller",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Thriller"
-    },
-    {
-     "name": "Karina Arroyave",
-     "category": "Cast",
-     "url": "stremio:///search?search=Karina%20Arroyave"
-    },
-    {
-     "name": "Tommy Bayiokos",
-     "category": "Cast",
-     "url": "stremio:///search?search=Tommy%20Bayiokos"
-    },
-    {
-     "name": "Steve Buscemi",
-     "category": "Cast",
-     "url": "stremio:///search?search=Steve%20Buscemi"
-    },
-    {
-     "name": "Noah Segan",
-     "category": "Directors",
-     "url": "stremio:///search?search=Noah%20Segan"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt36482679",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt36482679.jpg"
-  },
-  {
-   "name": "Ramayana",
-   "cast": [
-    "Ranbir Kapoor",
-    "Yash",
-    "Sai Pallavi"
-   ],
-   "country": "India",
-   "description": "Baseado na célebre epopeia ancestral conhecida por milhares de milhões de pessoas, Ramayana: Rise of a Legend, de Namit Malhotra, conta a história de Rama, um príncipe marcado pelo sacrifício; Ravana, um rei imortal movido pela vingança; e a profecia que une os seus destinos. O filme é protagonizado por Ranbir Kapoor, Yash e Sai Pallavi.",
-   "director": [
-    "Nitesh Tiwari"
-   ],
-   "genre": [
-    "Action",
-    "Adventure",
-    "Drama"
-   ],
-   "imdbRating": "8.1",
-   "released": "2026-11-08T00:00:00.000Z",
-   "writer": [
-    "Namit Malhotra",
-    "Shridhar Raghavan"
-   ],
-   "year": "2026",
-   "runtime": "195 min",
-   "trailers": [
-    {
-     "source": "AYkPRN874m8",
-     "type": "Trailer"
-    },
-    {
-     "source": "74nF-FWAS6M",
-     "type": "Trailer"
-    }
-   ],
-   "background": "https://images.metahub.space/background/medium/tt27988879/img",
-   "logo": "https://images.metahub.space/logo/medium/tt27988879/img",
-   "id": "tt27988879",
-   "genres": [
-    "Ação",
-    "Aventura",
-    "Fantasia"
-   ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "Ramayana",
-     "ytId": "AYkPRN874m8"
-    },
-    {
-     "title": "Ramayana",
-     "ytId": "74nF-FWAS6M"
-    }
-   ],
-   "links": [
-    {
-     "name": "Ramayana",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/ramayana-27988879"
-    },
-    {
-     "name": "Action",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
-    },
-    {
-     "name": "Adventure",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Adventure"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
-    },
-    {
-     "name": "Ranbir Kapoor",
-     "category": "Cast",
-     "url": "stremio:///search?search=Ranbir%20Kapoor"
-    },
-    {
-     "name": "Yash",
-     "category": "Cast",
-     "url": "stremio:///search?search=Yash"
-    },
-    {
-     "name": "Sai Pallavi",
-     "category": "Cast",
-     "url": "stremio:///search?search=Sai%20Pallavi"
-    },
-    {
-     "name": "Namit Malhotra",
-     "category": "Writers",
-     "url": "stremio:///search?search=Namit%20Malhotra"
-    },
-    {
-     "name": "Shridhar Raghavan",
-     "category": "Writers",
-     "url": "stremio:///search?search=Shridhar%20Raghavan"
-    },
-    {
-     "name": "Nitesh Tiwari",
-     "category": "Directors",
-     "url": "stremio:///search?search=Nitesh%20Tiwari"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt27988879",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt27988879.jpg"
-  },
-  {
    "name": "Hope",
    "cast": [
     "Hwang Jung-min",
@@ -1808,7 +1808,7 @@
     "Action",
     "Adventure"
    ],
-   "imdbRating": "3.0",
+   "imdbRating": "3.1",
    "released": "2026-10-29T00:00:00.000Z",
    "year": "2026",
    "runtime": "85 min",
@@ -1992,216 +1992,194 @@
    "imdbRating": "5.9"
   },
   {
-   "name": "Victorian Psycho",
-   "awards": "2 nominations total",
+   "name": "Klara and the Sun",
    "cast": [
-    "Maika Monroe",
-    "Jason Isaacs",
-    "Thomasin McKenzie"
+    "Jenna Ortega",
+    "Amy Adams",
+    "Natasha Lyonne"
    ],
-   "country": "United Kingdom, Ireland, United States",
-   "description": "Inglaterra, 1858. Winifred Notty (Maika Monroe), uma excêntrica e aparentemente impecável preceptora, chega à isolada mansão de Ensor House para educar os filhos da respeitável família Pounds (Jason Isaacs e Ruth Wilson). Determinada a fazer desta a sua última e definitiva colocação após um passado sombrio noutras casas, Winifred esconde uma natureza profundamente perturbada e sádica — um lado obscuro a que chama \"Fred\" — que ameaça transformar a aparente respeitabilidade vitoriana num verdadeiro banho de sangue.",
+   "country": "United States, United Kingdom",
+   "description": "Klara, um Amigo Artificial com habilidades de observação impressionantes, estuda com cuidado o comportamento de todos que passam pela vitrine. Do lugar onde foi designada a ficar na loja, ela continua na esperança de que um dia alguém entrará e a escolherá como companheira...",
    "director": [
-    "Zachary Wigon"
+    "Taika Waititi"
    ],
    "genre": [
-    "Horror",
-    "Thriller"
+    "Drama",
+    "Sci-Fi"
    ],
    "imdbRating": "6.2",
-   "released": "2026-11-13T00:00:00.000Z",
+   "released": null,
    "writer": [
-    "Virginia Feito"
+    "Kazuo Ishiguro",
+    "Dahvi Waller"
    ],
-   "year": "2026",
-   "runtime": "102 min",
+   "year": "2025",
+   "runtime": "116 min",
    "trailers": [
     {
-     "source": "sDiFol_2j2I",
+     "source": "wixzainceAE",
      "type": "Trailer"
     }
    ],
-   "logo": "https://images.metahub.space/logo/medium/tt34374553/img",
-   "background": "https://images.metahub.space/background/medium/tt34374553/img",
-   "id": "tt34374553",
+   "logo": "https://images.metahub.space/logo/medium/tt14371256/img",
+   "background": "https://images.metahub.space/background/medium/tt14371256/img",
+   "id": "tt14371256",
    "genres": [
-    "Terror",
-    "Thriller"
+    "Ficção científica",
+    "Drama"
    ],
    "releaseInfo": "2026",
    "trailerStreams": [
     {
-     "title": "Victorian Psycho",
-     "ytId": "sDiFol_2j2I"
+     "title": "Klara and the Sun",
+     "ytId": "wixzainceAE"
     }
    ],
    "links": [
     {
-     "name": "6.1",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt34374553"
-    },
-    {
-     "name": "Victorian Psycho",
+     "name": "Klara and the Sun",
      "category": "share",
-     "url": "https://www.strem.io/s/movie/victorian-psycho-34374553"
+     "url": "https://www.strem.io/s/movie/klara-and-the-sun-14371256"
     },
     {
-     "name": "Horror",
+     "name": "Drama",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Horror"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
     },
     {
-     "name": "Thriller",
+     "name": "Sci-Fi",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Thriller"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Sci-Fi"
     },
     {
-     "name": "Maika Monroe",
+     "name": "Jenna Ortega",
      "category": "Cast",
-     "url": "stremio:///search?search=Maika%20Monroe"
+     "url": "stremio:///search?search=Jenna%20Ortega"
     },
     {
-     "name": "Jason Isaacs",
+     "name": "Amy Adams",
      "category": "Cast",
-     "url": "stremio:///search?search=Jason%20Isaacs"
+     "url": "stremio:///search?search=Amy%20Adams"
     },
     {
-     "name": "Thomasin McKenzie",
+     "name": "Natasha Lyonne",
      "category": "Cast",
-     "url": "stremio:///search?search=Thomasin%20McKenzie"
+     "url": "stremio:///search?search=Natasha%20Lyonne"
     },
     {
-     "name": "Virginia Feito",
+     "name": "Kazuo Ishiguro",
      "category": "Writers",
-     "url": "stremio:///search?search=Virginia%20Feito"
+     "url": "stremio:///search?search=Kazuo%20Ishiguro"
     },
     {
-     "name": "Zachary Wigon",
+     "name": "Dahvi Waller",
+     "category": "Writers",
+     "url": "stremio:///search?search=Dahvi%20Waller"
+    },
+    {
+     "name": "Taika Waititi",
      "category": "Directors",
-     "url": "stremio:///search?search=Zachary%20Wigon"
+     "url": "stremio:///search?search=Taika%20Waititi"
     }
    ],
    "behaviorHints": {
-    "defaultVideoId": "tt34374553",
+    "defaultVideoId": "tt14371256",
     "hasScheduledVideos": false
    },
    "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt34374553.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt14371256.jpg"
   },
   {
-   "name": "Batman: Knightfall - Part 1: Knightfall",
-   "country": "United States, South Korea",
-   "description": "O Asilo de Arkham foi destruído e todos os seus reclusos foram libertados em Gotham City. Enquanto o Batman corre para capturar alguns dos seus maiores inimigos, é levado ao limite das suas capacidades físicas e mentais e a um confronto final com uma nova ameaça: o homem chamado Bane!",
-   "genre": [
-    "Animation",
-    "Action",
-    "Adventure"
+   "name": "'Tis So Sweet",
+   "cast": [
+    "Kai N. Ture",
+    "Steven Rho",
+    "Taraji P. Henson"
    ],
-   "imdbRating": "7.8",
-   "released": "2026-08-25T00:00:00.000Z",
+   "country": "United States",
+   "description": "A dona de uma padaria em Chicago fica chocada com uma descoberta milagrosa que a desafia a recuperar o tempo perdido, a curar feridas antigas e a encontrar um propósito no inesperado.",
+   "director": [
+    "Tasha Smith"
+   ],
+   "genre": [
+    "Drama"
+   ],
+   "imdbRating": "6.7",
+   "released": null,
+   "writer": [
+    "Randy Brown",
+    "Lenore Lindsey"
+   ],
    "year": "2026",
-   "runtime": "79 min",
    "trailers": [
     {
-     "source": "90HAqMk7qv0",
-     "type": "Trailer"
-    },
-    {
-     "source": "9NApbwwm4aU",
+     "source": "tLdpJLVaVRQ",
      "type": "Trailer"
     }
    ],
-   "cast": [
-    "Jeff Bennett",
-    "Luis Bermudez",
-    "Bruce Boxleitner"
-   ],
-   "director": [
-    "Jeff Wamester"
-   ],
-   "writer": [
-    "Jeremy Adams"
-   ],
-   "background": "https://images.metahub.space/background/medium/tt32333324/img",
-   "logo": "https://images.metahub.space/logo/medium/tt32333324/img",
-   "id": "tt32333324",
+   "logo": "https://images.metahub.space/logo/medium/tt38884617/img",
+   "background": "https://images.metahub.space/background/medium/tt38884617/img",
+   "id": "tt38884617",
    "genres": [
-    "Animação",
-    "Ação",
-    "Aventura"
+    "Drama"
    ],
    "releaseInfo": "2026",
    "trailerStreams": [
     {
-     "title": "Batman: Knightfall - Part 1: Knightfall",
-     "ytId": "90HAqMk7qv0"
-    },
-    {
-     "title": "Batman: Knightfall - Part 1: Knightfall",
-     "ytId": "9NApbwwm4aU"
+     "title": "'Tis So Sweet",
+     "ytId": "tLdpJLVaVRQ"
     }
    ],
    "links": [
     {
-     "name": "7.8",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt32333324"
-    },
-    {
-     "name": "Batman: Knightfall - Part 1: Knightfall",
+     "name": "'Tis So Sweet",
      "category": "share",
-     "url": "https://www.strem.io/s/movie/batman-knightfall-part-1-knightfall-32333324"
+     "url": "https://www.strem.io/s/movie/tis-so-sweet-38884617"
     },
     {
-     "name": "Animation",
+     "name": "Drama",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Animation"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
     },
     {
-     "name": "Action",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
-    },
-    {
-     "name": "Adventure",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Adventure"
-    },
-    {
-     "name": "Jeff Bennett",
+     "name": "Kai N. Ture",
      "category": "Cast",
-     "url": "stremio:///search?search=Jeff%20Bennett"
+     "url": "stremio:///search?search=Kai%20N.%20Ture"
     },
     {
-     "name": "Luis Bermudez",
+     "name": "Steven Rho",
      "category": "Cast",
-     "url": "stremio:///search?search=Luis%20Bermudez"
+     "url": "stremio:///search?search=Steven%20Rho"
     },
     {
-     "name": "Bruce Boxleitner",
+     "name": "Taraji P. Henson",
      "category": "Cast",
-     "url": "stremio:///search?search=Bruce%20Boxleitner"
+     "url": "stremio:///search?search=Taraji%20P.%20Henson"
     },
     {
-     "name": "Jeremy Adams",
+     "name": "Randy Brown",
      "category": "Writers",
-     "url": "stremio:///search?search=Jeremy%20Adams"
+     "url": "stremio:///search?search=Randy%20Brown"
     },
     {
-     "name": "Jeff Wamester",
+     "name": "Lenore Lindsey",
+     "category": "Writers",
+     "url": "stremio:///search?search=Lenore%20Lindsey"
+    },
+    {
+     "name": "Tasha Smith",
      "category": "Directors",
-     "url": "stremio:///search?search=Jeff%20Wamester"
+     "url": "stremio:///search?search=Tasha%20Smith"
     }
    ],
    "behaviorHints": {
-    "defaultVideoId": "tt32333324",
+    "defaultVideoId": "tt38884617",
     "hasScheduledVideos": false
    },
    "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt32333324.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38884617.jpg"
   }
  ]
 }

@@ -297,7 +297,7 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31614143.jpg",
-   "imdbRating": "7.0"
+   "imdbRating": "6.9"
   },
   {
    "name": "Dexter: Resurrection",
@@ -406,30 +406,6 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt33043892.jpg"
-  },
-  {
-   "cast": [
-    "Samuel Naor",
-    "Giovanna Cremonezi",
-    "Traplaudo",
-    "MC Chaverin",
-    "MC Drika",
-    "Mc GP",
-    "Nath Fischer",
-    "Nilo"
-   ],
-   "id": "tt52075430",
-   "type": "series",
-   "name": "Grifters",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52075430.jpg",
-   "description": "Farto de estar sem dinheiro e enterrado em dívidas familiares, Gabriel sente-se tentado a juntar-se aos seus amigos vigaristas, que cometem burlas online e levam uma vida de luxo.",
-   "releaseInfo": "2026",
-   "genres": [
-    "Drama",
-    "Crime"
-   ],
-   "imdbRating": "6.2"
   },
   {
    "id": "tt32375763",
@@ -594,53 +570,68 @@
    "description": "Um homem entra numa esquadra para confessar um crime. Mas o que parece uma simples confissão esconde um plano muito maior e desencadeia um perigoso jogo psicológico."
   },
   {
+   "name": "Yellowjackets",
    "cast": [
-    "Sara Boustany",
-    "Bella Neuspiel",
-    "Al Sapienza"
+    "Melanie Lynskey",
+    "Sophie Nélisse",
+    "Jasmin Savoy Brown"
    ],
    "country": "United States",
-   "description": "Depois que sua iniciação na dança dá errado, um grupo de garotas indisciplinadas de um colégio católico começa a ter visões proféticas que deixam a cidade toda em pânico.",
+   "description": "Nesta épica série de sobrevivência, acompanhamos uma história de terror com uma equipa de futebol do secundário extremamente, talentosa, que se torna nos (ou não)sortudos sobreviventes de um acidente de avião numa terra remota no norte. A série narra a história de sobrevivência desta equipa, que acabou por sobreviver a estes eventos aterradores. Prepara-te para o que aconteceu 25 anos depois.",
    "genre": [
     "Drama",
     "Horror",
-    "Thriller"
+    "Mystery"
    ],
-   "imdbRating": "7.3",
-   "name": "The Body",
-   "released": "2026-11-11T00:00:00.000Z",
+   "imdbRating": "7.7",
+   "released": "2021-11-14T00:00:00.000Z",
    "writer": [
-    "Quinn Shephard"
+    "Ashley Lyle",
+    "Bart Nickerson"
    ],
-   "year": "2026–",
-   "runtime": null,
-   "status": "Upcoming",
+   "year": "2021–",
+   "status": "Continuing",
+   "director": [],
+   "background": "https://images.metahub.space/background/medium/tt11041332/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11041332/img",
+   "awards": "Nominated for 10 Primetime Emmys. 23 wins & 107 nominations total",
+   "runtime": "57 min",
    "trailers": [
     {
-     "source": "wl7uj7n7DoY",
+     "source": "Axx9Qhct49w",
+     "type": "Trailer"
+    },
+    {
+     "source": "mX22D65TqAs",
      "type": "Trailer"
     }
    ],
-   "director": [],
-   "logo": "https://images.metahub.space/logo/medium/tt8014982/img",
-   "background": "https://images.metahub.space/background/medium/tt8014982/img",
-   "id": "tt8014982",
+   "id": "tt11041332",
    "genres": [
     "Drama",
-    "Sci-Fi & Fantasy"
+    "Mistério"
    ],
-   "releaseInfo": "2026",
+   "releaseInfo": "2021",
    "trailerStreams": [
     {
-     "title": "The Body",
-     "ytId": "wl7uj7n7DoY"
+     "title": "Yellowjackets",
+     "ytId": "Axx9Qhct49w"
+    },
+    {
+     "title": "Yellowjackets",
+     "ytId": "mX22D65TqAs"
     }
    ],
    "links": [
     {
-     "name": "The Body",
+     "name": "7.7",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt11041332"
+    },
+    {
+     "name": "Yellowjackets",
      "category": "share",
-     "url": "https://www.strem.io/s/series/the-body-8014982"
+     "url": "https://www.strem.io/s/series/yellowjackets-11041332"
     },
     {
      "name": "Drama",
@@ -653,29 +644,34 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Horror"
     },
     {
-     "name": "Thriller",
+     "name": "Mystery",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Thriller"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Mystery"
     },
     {
-     "name": "Sara Boustany",
+     "name": "Melanie Lynskey",
      "category": "Cast",
-     "url": "stremio:///search?search=Sara%20Boustany"
+     "url": "stremio:///search?search=Melanie%20Lynskey"
     },
     {
-     "name": "Bella Neuspiel",
+     "name": "Sophie Nélisse",
      "category": "Cast",
-     "url": "stremio:///search?search=Bella%20Neuspiel"
+     "url": "stremio:///search?search=Sophie%20N%C3%A9lisse"
     },
     {
-     "name": "Al Sapienza",
+     "name": "Jasmin Savoy Brown",
      "category": "Cast",
-     "url": "stremio:///search?search=Al%20Sapienza"
+     "url": "stremio:///search?search=Jasmin%20Savoy%20Brown"
     },
     {
-     "name": "Quinn Shephard",
+     "name": "Ashley Lyle",
      "category": "Writers",
-     "url": "stremio:///search?search=Quinn%20Shephard"
+     "url": "stremio:///search?search=Ashley%20Lyle"
+    },
+    {
+     "name": "Bart Nickerson",
+     "category": "Writers",
+     "url": "stremio:///search?search=Bart%20Nickerson"
     }
    ],
    "behaviorHints": {
@@ -684,7 +680,31 @@
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt8014982.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt11041332.jpg"
+  },
+  {
+   "cast": [
+    "Samuel Naor",
+    "Giovanna Cremonezi",
+    "Traplaudo",
+    "MC Chaverin",
+    "MC Drika",
+    "Mc GP",
+    "Nath Fischer",
+    "Nilo"
+   ],
+   "id": "tt52075430",
+   "type": "series",
+   "name": "Grifters",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52075430.jpg",
+   "description": "Farto de estar sem dinheiro e enterrado em dívidas familiares, Gabriel sente-se tentado a juntar-se aos seus amigos vigaristas, que cometem burlas online e levam uma vida de luxo.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "Crime"
+   ],
+   "imdbRating": "6.3"
   },
   {
    "name": "Slow Horses",
@@ -781,122 +801,65 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt5875444.jpg"
   },
   {
-   "awards": "5 wins & 22 nominations total",
-   "cast": [
-    "Ryan Gosling",
-    "Bradley Cooper",
-    "Eva Mendes"
+   "id": "tt18224594",
+   "logo": "https://live.metahub.space/logo/medium/tt18224594/img",
+   "background": "https://live.metahub.space/background/medium/tt18224594/img",
+   "name": "Blade Runner 2099",
+   "description": "Cinquenta anos após os acontecimentos de Blade Runner 2049, Los Angeles renasceu, mas não pelas mãos da humanidade. Cora, uma fugitiva numa última tentativa de parar de correr, assume uma identidade final: a de Blade Runner. Forçada a unir-se a Olwen, uma replicante à beira da morte, caça uma fugitiva que esconde uma verdade que pode destruir a sua frágil cidade.",
+   "genres": [
+    "Sci-Fi & Fantasy"
    ],
-   "country": "United States",
-   "description": "Um duplo de acrobacias transforma-se num ladrão para poder levar uma vida feliz com o seu filho e a sua namorada e chama a atenção de um agente da polícia. Os dois entram numa rota de colisão que afeta as suas famílias.",
-   "director": [
-    "Derek Cianfrance"
-   ],
-   "dvdRelease": "2015-12-09T00:00:00.000Z",
-   "genre": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "imdbRating": "7.3",
-   "name": "The Place Beyond the Pines",
-   "released": "2013-04-19T00:00:00.000Z",
-   "runtime": "140 min",
+   "releaseInfo": "2026",
+   "status": "Upcoming",
    "trailers": [
     {
-     "source": "KepnbJT5nBw",
+     "source": "vfTiEyJTcjU",
      "type": "Trailer"
     }
    ],
-   "writer": [
-    "Derek Cianfrance",
-    "Ben Coccio",
-    "Darius Marder"
+   "cast": [
+    "Hunter Schafer",
+    "Michelle Yeoh",
+    "Dimitri Abold"
    ],
-   "year": "2013",
-   "background": "https://images.metahub.space/background/medium/tt1817273/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1817273/img",
-   "id": "tt1817273",
-   "genres": [
-    "Drama",
-    "Crime"
-   ],
-   "releaseInfo": "2013",
-   "trailerStreams": [
+   "credits_cast": [
     {
-     "title": "The Place Beyond the Pines",
-     "ytId": "KepnbJT5nBw"
+     "character": "Cora",
+     "name": "Hunter Schafer",
+     "profile_path": "/AilBKow2NuvPBQbvGRx69RxKUBi.jpg",
+     "id": 2340180
+    },
+    {
+     "character": "Olwen",
+     "name": "Michelle Yeoh",
+     "profile_path": "/i6fHvGt7Rb8oVyjjdQVV6vEHB94.jpg",
+     "id": 1620
+    },
+    {
+     "character": "",
+     "name": "Dimitri Abold",
+     "profile_path": "/aMWxgEAyDIvV9GtbKaMxqOsGCxG.jpg",
+     "id": 2478417
+    },
+    {
+     "character": "",
+     "name": "Lewis Gribben",
+     "profile_path": "/EpYHJL9DlxVpPDMSwi2wFZwaBd.jpg",
+     "id": 2240655
     }
    ],
-   "links": [
-    {
-     "name": "7.3",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt1817273"
-    },
-    {
-     "name": "The Place Beyond the Pines",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/the-place-beyond-the-pines-1817273"
-    },
-    {
-     "name": "Crime",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Crime"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
-    },
-    {
-     "name": "Thriller",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Thriller"
-    },
-    {
-     "name": "Ryan Gosling",
-     "category": "Cast",
-     "url": "stremio:///search?search=Ryan%20Gosling"
-    },
-    {
-     "name": "Bradley Cooper",
-     "category": "Cast",
-     "url": "stremio:///search?search=Bradley%20Cooper"
-    },
-    {
-     "name": "Eva Mendes",
-     "category": "Cast",
-     "url": "stremio:///search?search=Eva%20Mendes"
-    },
-    {
-     "name": "Derek Cianfrance",
-     "category": "Writers",
-     "url": "stremio:///search?search=Derek%20Cianfrance"
-    },
-    {
-     "name": "Ben Coccio",
-     "category": "Writers",
-     "url": "stremio:///search?search=Ben%20Coccio"
-    },
-    {
-     "name": "Darius Marder",
-     "category": "Writers",
-     "url": "stremio:///search?search=Darius%20Marder"
-    },
-    {
-     "name": "Derek Cianfrance",
-     "category": "Directors",
-     "url": "stremio:///search?search=Derek%20Cianfrance"
-    }
-   ],
+   "credits_crew": [],
+   "director": [],
+   "language": "English",
+   "country": "United States, Czech Republic",
    "behaviorHints": {
-    "defaultVideoId": "tt1817273",
-    "hasScheduledVideos": false
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
    },
-   "type": "movie",
+   "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt1817273.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt18224594.jpg",
+   "imdbRating": "6.5"
   }
  ]
 }
