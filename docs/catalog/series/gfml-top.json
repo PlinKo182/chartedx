@@ -115,132 +115,6 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt12324366.jpg"
   },
   {
-   "name": "Black Clover",
-   "year": "2017–2021",
-   "genre": [
-    "Animation",
-    "Action",
-    "Adventure"
-   ],
-   "released": "2017-10-03T00:00:00.000Z",
-   "cast": [
-    "Dallas Reid",
-    "Gakuto Kajiwara",
-    "Jill Harris"
-   ],
-   "imdbRating": "8.3",
-   "description": "Num mundo onde magia é tudo, Asta e Yuno são abandonados em uma igreja no mesmo dia. Enquanto Yuno possui poderes mágicos excepcionais, Asta é a única pessoa do mundo todo desprovida desse dom. Aos quinze anos, ambos recebem grimórios, livros mágicos que amplificam os poderes do detentor. Asta recebe um raro grimório de anti magia, capaz de negar e repelir os feitiços do oponente. Dois opostos que nutrem uma rivalidade amigável, Yuno e Asta estão prontos para encarar os mais difíceis desafios para conquistar seu sonho em comum: tornar-se o Rei dos Feiticeiros. Desistir não é opção!",
-   "country": "Japan",
-   "status": "Continuing",
-   "director": [],
-   "writer": [],
-   "runtime": "25 min",
-   "background": "https://images.metahub.space/background/medium/tt7441658/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7441658/img",
-   "awards": "3 nominations total",
-   "trailers": [
-    {
-     "source": "QwNWY6z93O4",
-     "type": "Trailer"
-    },
-    {
-     "source": "v5acEAkbEOM",
-     "type": "Trailer"
-    },
-    {
-     "source": "uaDeobqouGQ",
-     "type": "Trailer"
-    }
-   ],
-   "id": "tt7441658",
-   "genres": [
-    "Animação",
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
-   ],
-   "releaseInfo": "2017",
-   "trailerStreams": [
-    {
-     "title": "Black Clover",
-     "ytId": "QwNWY6z93O4"
-    },
-    {
-     "title": "Black Clover",
-     "ytId": "v5acEAkbEOM"
-    },
-    {
-     "title": "Black Clover",
-     "ytId": "uaDeobqouGQ"
-    }
-   ],
-   "links": [
-    {
-     "name": "8.2",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt7441658"
-    },
-    {
-     "name": "Black Clover",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/black-clover-7441658"
-    },
-    {
-     "name": "Animation",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Animation"
-    },
-    {
-     "name": "Action",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Action"
-    },
-    {
-     "name": "Adventure",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Adventure"
-    },
-    {
-     "name": "Dallas Reid",
-     "category": "Cast",
-     "url": "stremio:///search?search=Dallas%20Reid"
-    },
-    {
-     "name": "Gakuto Kajiwara",
-     "category": "Cast",
-     "url": "stremio:///search?search=Gakuto%20Kajiwara"
-    },
-    {
-     "name": "Jill Harris",
-     "category": "Cast",
-     "url": "stremio:///search?search=Jill%20Harris"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt7441658.jpg"
-  },
-  {
-   "status": "Ended",
-   "id": "tt23640964",
-   "name": "Pokémon Ultimate Journeys",
-   "releaseInfo": "2021–2023",
-   "description": "Further adventures of Ash and Goh as they travel and encounter Galar region Pokémon.",
-   "language": "Japanese",
-   "country": "Japan",
-   "imdbRating": "7.5",
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://images.metahub.space/poster/medium/tt23640964/img"
-  },
-  {
    "id": "tt36634761",
    "logo": "https://live.metahub.space/logo/medium/tt36634761/img",
    "background": "https://live.metahub.space/background/medium/tt36634761/img",
@@ -344,7 +218,25 @@
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://image.tmdb.org/t/p/w500/fqX0KJie80Rj8f0pZS0Pzzaf5yv.jpg"
+   "poster": "https://image.tmdb.org/t/p/w500/fqX0KJie80Rj8f0pZS0Pzzaf5yv.jpg",
+   "imdbRating": "6.4"
+  },
+  {
+   "status": "Ended",
+   "id": "tt23640964",
+   "name": "Pokémon Ultimate Journeys",
+   "releaseInfo": "2021–2023",
+   "description": "Further adventures of Ash and Goh as they travel and encounter Galar region Pokémon.",
+   "language": "Japanese",
+   "country": "Japan",
+   "imdbRating": "7.5",
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://images.metahub.space/poster/medium/tt23640964/img"
   },
   {
    "id": "tt1281973",
@@ -382,98 +274,28 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt1281973.jpg"
   },
   {
-   "name": "Coven Academy",
    "cast": [
-    "Lucia Morris",
-    "Saylor McPherson",
-    "Everett Andres"
+    "Buster Crabbe",
+    "Jean Rogers",
+    "Frank Shannon",
+    "Charles Middleton",
+    "Beatrice Roberts",
+    "Donald Kerr",
+    "Richard Alexander",
+    "C. Montague Shaw"
    ],
-   "country": "United States",
-   "description": "A série acompanha três bruxas adolescentes e os seus companheiros bruxos perigosamente charmosos num exclusivo colégio interno de magia, onde o poder é moeda corrente, os segredos são mortais e a atração é uma desvantagem. Entaladas entre antigas guerras sobrenaturais e amores proibidos, o clã tem de decidir até onde estão dispostos a ir para proteger a sua cidade e a si próprios.",
-   "genre": [
-    "Comedy",
-    "Drama",
-    "Family"
-   ],
-   "imdbRating": "6.2",
-   "released": null,
-   "writer": [
-    "Tim Federle"
-   ],
-   "year": "2026–",
-   "runtime": "16 min",
-   "status": "Continuing",
-   "trailers": [
-    {
-     "source": "zz9nAM9qa3c",
-     "type": "Trailer"
-    }
-   ],
-   "director": [],
-   "logo": "https://images.metahub.space/logo/medium/tt36064406/img",
-   "background": "https://images.metahub.space/background/medium/tt36064406/img",
-   "id": "tt36064406",
-   "genres": [
-    "Mistério",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "Coven Academy",
-     "ytId": "zz9nAM9qa3c"
-    }
-   ],
-   "links": [
-    {
-     "name": "Coven Academy",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/coven-academy-36064406"
-    },
-    {
-     "name": "Comedy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Comedy"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
-    },
-    {
-     "name": "Family",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Family"
-    },
-    {
-     "name": "Lucia Morris",
-     "category": "Cast",
-     "url": "stremio:///search?search=Lucia%20Morris"
-    },
-    {
-     "name": "Saylor McPherson",
-     "category": "Cast",
-     "url": "stremio:///search?search=Saylor%20McPherson"
-    },
-    {
-     "name": "Everett Andres",
-     "category": "Cast",
-     "url": "stremio:///search?search=Everett%20Andres"
-    },
-    {
-     "name": "Tim Federle",
-     "category": "Writers",
-     "url": "stremio:///search?search=Tim%20Federle"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
+   "id": "tt0030138",
    "type": "series",
+   "name": "Flash Gordon (1936-1940)",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt36064406.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0030138.jpg",
+   "releaseInfo": "1938",
+   "genres": [
+    "Ficção científica",
+    "Ação",
+    "Aventura"
+   ],
+   "imdbRating": "6.9"
   },
   {
    "awards": "Won 1 Primetime Emmy. 9 wins & 7 nominations total",
@@ -583,6 +405,292 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0417299.jpg"
   },
   {
+   "awards": "Won 1 Primetime Emmy. 6 wins & 19 nominations total",
+   "cast": [
+    "Kevin Conroy",
+    "Loren Lester",
+    "Efrem Zimbalist Jr."
+   ],
+   "country": "United States",
+   "description": "Com a ajuda do seu fiel mordomo Alfred, do policia Jim Gordon, entre outros personagens, Bruce Wayne regressa a Gotham e liberta o seu alter-ego: Batman, o vingador mascarado que utiliza a sua inteligência, proeza física, e um arsenal de alta tecnologia para combater as forças sinistras que ameaçam apoderar-se da sua cidade.",
+   "director": null,
+   "dvdRelease": null,
+   "genre": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "imdbRating": "9.0",
+   "name": "Batman: The Animated Series",
+   "released": "1992-09-05T00:00:00.000Z",
+   "runtime": "23 min",
+   "status": "Ended",
+   "writer": [
+    "Bill Finger",
+    "Carmine Infantino",
+    "Robert Kanigher"
+   ],
+   "year": "1992–1995",
+   "background": "https://images.metahub.space/background/medium/tt0103359/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0103359/img",
+   "id": "tt0103359",
+   "genres": [
+    "Action & Adventure",
+    "Animação",
+    "Drama"
+   ],
+   "releaseInfo": "1992",
+   "links": [
+    {
+     "name": "9.0",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt0103359"
+    },
+    {
+     "name": "Batman: The Animated Series",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/batman-the-animated-series-0103359"
+    },
+    {
+     "name": "Animation",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Animation"
+    },
+    {
+     "name": "Action",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Action"
+    },
+    {
+     "name": "Adventure",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Adventure"
+    },
+    {
+     "name": "Kevin Conroy",
+     "category": "Cast",
+     "url": "stremio:///search?search=Kevin%20Conroy"
+    },
+    {
+     "name": "Loren Lester",
+     "category": "Cast",
+     "url": "stremio:///search?search=Loren%20Lester"
+    },
+    {
+     "name": "Efrem Zimbalist Jr.",
+     "category": "Cast",
+     "url": "stremio:///search?search=Efrem%20Zimbalist%20Jr."
+    },
+    {
+     "name": "Bill Finger",
+     "category": "Writers",
+     "url": "stremio:///search?search=Bill%20Finger"
+    },
+    {
+     "name": "Carmine Infantino",
+     "category": "Writers",
+     "url": "stremio:///search?search=Carmine%20Infantino"
+    },
+    {
+     "name": "Robert Kanigher",
+     "category": "Writers",
+     "url": "stremio:///search?search=Robert%20Kanigher"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0103359.jpg"
+  },
+  {
+   "country": "United Kingdom, United States",
+   "description": "Ebenezer Scrooge experiences a dark night of the soul - past, present and future.",
+   "imdbRating": "7.3",
+   "name": "A Christmas Carol",
+   "released": "2019-12-19T00:00:00.000Z",
+   "year": "2019",
+   "cast": [
+    "Guy Pearce",
+    "Andy Serkis",
+    "Stephen Graham"
+   ],
+   "genre": [
+    "Drama",
+    "Fantasy"
+   ],
+   "status": "Ended",
+   "director": [],
+   "writer": [],
+   "background": "https://images.metahub.space/background/medium/tt7686464/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7686464/img",
+   "runtime": "57 min",
+   "trailers": [],
+   "awards": "2 wins & 4 nominations total",
+   "id": "tt7686464",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "releaseInfo": "2019",
+   "trailerStreams": [],
+   "links": [
+    {
+     "name": "7.3",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt7686464"
+    },
+    {
+     "name": "A Christmas Carol",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/a-christmas-carol-7686464"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
+    },
+    {
+     "name": "Fantasy",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Fantasy"
+    },
+    {
+     "name": "Guy Pearce",
+     "category": "Cast",
+     "url": "stremio:///search?search=Guy%20Pearce"
+    },
+    {
+     "name": "Andy Serkis",
+     "category": "Cast",
+     "url": "stremio:///search?search=Andy%20Serkis"
+    },
+    {
+     "name": "Stephen Graham",
+     "category": "Cast",
+     "url": "stremio:///search?search=Stephen%20Graham"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt7686464.jpg"
+  },
+  {
+   "name": "Black Clover",
+   "year": "2017–2021",
+   "genre": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "released": "2017-10-03T00:00:00.000Z",
+   "cast": [
+    "Dallas Reid",
+    "Gakuto Kajiwara",
+    "Jill Harris"
+   ],
+   "imdbRating": "8.3",
+   "description": "Num mundo onde magia é tudo, Asta e Yuno são abandonados em uma igreja no mesmo dia. Enquanto Yuno possui poderes mágicos excepcionais, Asta é a única pessoa do mundo todo desprovida desse dom. Aos quinze anos, ambos recebem grimórios, livros mágicos que amplificam os poderes do detentor. Asta recebe um raro grimório de anti magia, capaz de negar e repelir os feitiços do oponente. Dois opostos que nutrem uma rivalidade amigável, Yuno e Asta estão prontos para encarar os mais difíceis desafios para conquistar seu sonho em comum: tornar-se o Rei dos Feiticeiros. Desistir não é opção!",
+   "country": "Japan",
+   "status": "Continuing",
+   "director": [],
+   "writer": [],
+   "runtime": "25 min",
+   "background": "https://images.metahub.space/background/medium/tt7441658/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7441658/img",
+   "awards": "3 nominations total",
+   "trailers": [
+    {
+     "source": "QwNWY6z93O4",
+     "type": "Trailer"
+    },
+    {
+     "source": "v5acEAkbEOM",
+     "type": "Trailer"
+    },
+    {
+     "source": "uaDeobqouGQ",
+     "type": "Trailer"
+    }
+   ],
+   "id": "tt7441658",
+   "genres": [
+    "Animação",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ],
+   "releaseInfo": "2017",
+   "trailerStreams": [
+    {
+     "title": "Black Clover",
+     "ytId": "QwNWY6z93O4"
+    },
+    {
+     "title": "Black Clover",
+     "ytId": "v5acEAkbEOM"
+    },
+    {
+     "title": "Black Clover",
+     "ytId": "uaDeobqouGQ"
+    }
+   ],
+   "links": [
+    {
+     "name": "8.2",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt7441658"
+    },
+    {
+     "name": "Black Clover",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/black-clover-7441658"
+    },
+    {
+     "name": "Animation",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Animation"
+    },
+    {
+     "name": "Action",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Action"
+    },
+    {
+     "name": "Adventure",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Adventure"
+    },
+    {
+     "name": "Dallas Reid",
+     "category": "Cast",
+     "url": "stremio:///search?search=Dallas%20Reid"
+    },
+    {
+     "name": "Gakuto Kajiwara",
+     "category": "Cast",
+     "url": "stremio:///search?search=Gakuto%20Kajiwara"
+    },
+    {
+     "name": "Jill Harris",
+     "category": "Cast",
+     "url": "stremio:///search?search=Jill%20Harris"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt7441658.jpg"
+  },
+  {
    "name": "Harry Potter",
    "cast": [
     "Arabella Stanton",
@@ -674,172 +782,6 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt13918446.jpg"
-  },
-  {
-   "country": "United Kingdom, United States",
-   "description": "Ebenezer Scrooge experiences a dark night of the soul - past, present and future.",
-   "imdbRating": "7.3",
-   "name": "A Christmas Carol",
-   "released": "2019-12-19T00:00:00.000Z",
-   "year": "2019",
-   "cast": [
-    "Guy Pearce",
-    "Andy Serkis",
-    "Stephen Graham"
-   ],
-   "genre": [
-    "Drama",
-    "Fantasy"
-   ],
-   "status": "Ended",
-   "director": [],
-   "writer": [],
-   "background": "https://images.metahub.space/background/medium/tt7686464/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7686464/img",
-   "runtime": "57 min",
-   "trailers": [],
-   "awards": "2 wins & 4 nominations total",
-   "id": "tt7686464",
-   "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "releaseInfo": "2019",
-   "trailerStreams": [],
-   "links": [
-    {
-     "name": "7.3",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt7686464"
-    },
-    {
-     "name": "A Christmas Carol",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/a-christmas-carol-7686464"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
-    },
-    {
-     "name": "Fantasy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Fantasy"
-    },
-    {
-     "name": "Guy Pearce",
-     "category": "Cast",
-     "url": "stremio:///search?search=Guy%20Pearce"
-    },
-    {
-     "name": "Andy Serkis",
-     "category": "Cast",
-     "url": "stremio:///search?search=Andy%20Serkis"
-    },
-    {
-     "name": "Stephen Graham",
-     "category": "Cast",
-     "url": "stremio:///search?search=Stephen%20Graham"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt7686464.jpg"
-  },
-  {
-   "id": "tt44230388",
-   "logo": "https://live.metahub.space/logo/medium/tt44230388/img",
-   "background": "https://live.metahub.space/background/medium/tt44230388/img",
-   "name": "Sunshine Girls",
-   "description": "A sudden move from NYC to California lands go-getter Olivia at Valley High, where influencer Riley and horse-loving Taylor shake up her freshman year.",
-   "genres": [
-    "Drama"
-   ],
-   "releaseInfo": "2026",
-   "status": "Upcoming",
-   "trailers": [],
-   "cast": [
-    "Alma Marian",
-    "Isabella Fowler",
-    "Erin Rose Park"
-   ],
-   "credits_cast": [
-    {
-     "character": "Olivia",
-     "name": "Alma Marian",
-     "profile_path": "/9Ek6F3Pv6BQPPlFfWKQRClFsvja.jpg",
-     "id": 4044095
-    },
-    {
-     "character": "Taylor",
-     "name": "Isabella Fowler",
-     "profile_path": null,
-     "id": 6415200
-    },
-    {
-     "character": "Riley",
-     "name": "Erin Rose Park",
-     "profile_path": null,
-     "id": 6415201
-    },
-    {
-     "character": "Nick",
-     "name": "Richard Flippo",
-     "profile_path": null,
-     "id": 6415203
-    },
-    {
-     "character": "Milo",
-     "name": "Cal Tolentino",
-     "profile_path": null,
-     "id": 5407045
-    },
-    {
-     "character": "Becca",
-     "name": "Dylan Kate",
-     "profile_path": null,
-     "id": 4688861
-    },
-    {
-     "character": "Jordan",
-     "name": "Andrew Ozuna",
-     "profile_path": null,
-     "id": 2644002
-    },
-    {
-     "character": "Mr. Nelson",
-     "name": "Trevor Van Uden",
-     "profile_path": "/a0QiACO7QM2JhxWw4etsXOzl6KF.jpg",
-     "id": 2589498
-    },
-    {
-     "character": "Stephanie",
-     "name": "Sara Quiriconi",
-     "profile_path": "/t5wXMMt5uzgSslFHwPCft5ofzcg.jpg",
-     "id": 2922477
-    },
-    {
-     "character": "Tabitha",
-     "name": "Nora J. Novak",
-     "profile_path": null,
-     "id": 1547352
-    }
-   ],
-   "credits_crew": [],
-   "director": [],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt44230388.jpg",
-   "imdbRating": "6.0"
   }
  ]
 }

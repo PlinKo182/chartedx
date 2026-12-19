@@ -140,7 +140,7 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52101992.jpg",
-   "imdbRating": "4.2"
+   "imdbRating": "4.3"
   },
   {
    "id": "tt30422102",
@@ -365,144 +365,43 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt33745056.jpg"
   },
   {
-   "id": "tt51612504",
-   "logo": "https://live.metahub.space/logo/medium/tt51612504/img",
-   "background": "https://live.metahub.space/background/medium/tt51612504/img",
-   "name": "My Favorite Murder",
-   "description": "Karen Kilgariff e Georgia Hardstark levam o seu podcast, de enorme sucesso, numa digressão pelos Estados Unidos, combinando \"true crime\", comédia e relatos profundamente pessoais da sua apaixonada comunidade de \"Murderinos\".",
+   "id": "tt27766537",
+   "logo": "https://live.metahub.space/logo/medium/tt27766537/img",
+   "background": "https://live.metahub.space/background/medium/tt27766537/img",
+   "name": "The Man Who Played with Fire",
+   "description": "Gripping docuseries exploring the 1986 assassination of Sweden's Prime Minister Olof Palme - a case dubbed \"Europe's JFK\" - and author Stieg Larsson's extraordinary investigation into the case.",
    "genres": [
     "Documentário",
     "Crime"
    ],
-   "releaseInfo": "2026",
-   "status": "Continuing",
-   "trailers": [
+   "releaseInfo": "2023",
+   "status": "Ended",
+   "trailers": [],
+   "cast": [],
+   "credits_cast": [],
+   "credits_crew": [
     {
-     "source": "6wejTPRi7KA",
-     "type": "Trailer"
+     "department": "Directing",
+     "job": "Director",
+     "name": "Matt Rudge",
+     "profile_path": null,
+     "id": 4228386
     }
    ],
-   "cast": [
-    "Karen Kilgariff",
-    "Georgia Hardstark"
+   "director": [
+    "Matt Rudge"
    ],
-   "credits_cast": [
-    {
-     "character": "Self - Host",
-     "name": "Karen Kilgariff",
-     "profile_path": "/4GBJJkzzNQFyAL9knurHFFP69RX.jpg",
-     "id": 162609
-    },
-    {
-     "character": "Self - Host",
-     "name": "Georgia Hardstark",
-     "profile_path": "/5vCWHW3IYF0wrnA9Z421cXFNfmJ.jpg",
-     "id": 1732760
-    }
-   ],
-   "credits_crew": [],
-   "director": [],
+   "imdbRating": "7.4",
+   "language": "English",
+   "country": "United Kingdom",
+   "awards": "Nominated for 1 BAFTA Award2 wins & 2 nominations total",
    "behaviorHints": {
     "defaultVideoId": null,
     "hasScheduledVideos": true
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt51612504.jpg",
-   "imdbRating": "7.1"
-  },
-  {
-   "name": "The Rehearsal",
-   "genre": [
-    "Documentary",
-    "Comedy"
-   ],
-   "imdbRating": "8.5",
-   "released": "2022-07-15T00:00:00.000Z",
-   "year": "2022–",
-   "cast": [
-    "Nathan Fielder",
-    "Journey Baker",
-    "Anna Lamadrid"
-   ],
-   "country": "United States",
-   "description": "Nesta série, pessoas comuns podem se preparar para os maiores momentos da vida \"ensaiando-os\" em simulações cuidadosamente elaboradas. Quando um único passo em falso pode destruir seu mundo inteiro, por que deixar a vida ao acaso?",
-   "director": null,
-   "writer": [
-    "Nathan Fielder"
-   ],
-   "status": "Continuing",
-   "background": "https://images.metahub.space/background/medium/tt10802170/img",
-   "logo": "https://images.metahub.space/logo/medium/tt10802170/img",
-   "awards": "Nominated for 4 Primetime Emmys. 3 wins & 22 nominations total",
-   "runtime": "35 min",
-   "trailers": [
-    {
-     "source": "2fjPFt8cpic",
-     "type": "Trailer"
-    }
-   ],
-   "id": "tt10802170",
-   "genres": [
-    "Comédia",
-    "Documentário"
-   ],
-   "releaseInfo": "2022",
-   "trailerStreams": [
-    {
-     "title": "The Rehearsal",
-     "ytId": "2fjPFt8cpic"
-    }
-   ],
-   "links": [
-    {
-     "name": "8.5",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt10802170"
-    },
-    {
-     "name": "The Rehearsal",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/the-rehearsal-10802170"
-    },
-    {
-     "name": "Documentary",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Documentary"
-    },
-    {
-     "name": "Comedy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Comedy"
-    },
-    {
-     "name": "Nathan Fielder",
-     "category": "Cast",
-     "url": "stremio:///search?search=Nathan%20Fielder"
-    },
-    {
-     "name": "Journey Baker",
-     "category": "Cast",
-     "url": "stremio:///search?search=Journey%20Baker"
-    },
-    {
-     "name": "Anna Lamadrid",
-     "category": "Cast",
-     "url": "stremio:///search?search=Anna%20Lamadrid"
-    },
-    {
-     "name": "Nathan Fielder",
-     "category": "Writers",
-     "url": "stremio:///search?search=Nathan%20Fielder"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt10802170.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt27766537.jpg"
   },
   {
    "id": "tt50986405",
@@ -553,12 +452,96 @@
    "imdbRating": "7.6"
   },
   {
-   "id": "tt23552982",
+   "id": "tt43659288",
+   "logo": "https://live.metahub.space/logo/medium/tt43659288/img",
+   "background": "https://live.metahub.space/background/medium/tt43659288/img",
+   "name": "Beyond Society",
+   "description": "O acidente aéreo nos Andes não terminou com o resgate. Quando os sobreviventes voltaram ao bairro onde as famílias daqueles que nunca voltaram continuavam esperando, começou outra história. Enquanto o mundo transformava essa tragédia em uma narrativa universal, eles tiveram que aprender a conviver com o peso de tudo o que fizeram. Esta série abrange meio século em uma comunidade marcada pela divisão entre vivos e mortos, e explora como contar uma história pode mudar a forma como a encaramos.",
+   "genres": [
+    "Documentário"
+   ],
+   "releaseInfo": "2026",
+   "status": "Upcoming",
+   "trailers": [],
+   "cast": [],
+   "credits_cast": [],
+   "credits_crew": [
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "J. A. Bayona",
+     "profile_path": "/gp2jMYjJqG6AsY3cvwNSQcFgEkN.jpg",
+     "id": 51894
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Sandra Hermida",
+     "profile_path": "/tZuWS7OA3M2mprRvxBK4240Rgo5.jpg",
+     "id": 1115664
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Belén Atienza",
+     "profile_path": null,
+     "id": 17003
+    }
+   ],
+   "director": [],
+   "imdbRating": "7.0",
+   "language": "Spanish",
+   "country": "Spain",
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
    "type": "series",
-   "name": "U.S. Navy SEALs",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt23552982.jpg",
-   "imdbRating": "8.1"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43659288.jpg"
+  },
+  {
+   "id": "tt37535930",
+   "logo": "https://live.metahub.space/logo/medium/tt37535930/img",
+   "background": "https://live.metahub.space/background/medium/tt37535930/img",
+   "name": "Rubiales Vs Hermoso: The World Cup Kiss",
+   "description": "Acesso exclusivo aos bastidores do julgamento do ex-presidente da federação espanhola de futebol, Luis Rubiales, acusado de agressão sexual por beijar a atacante Jenni Hermoso na Copa do Mundo Feminina. Ele é culpado ou vítima da mídia?",
+   "genres": [
+    "Documentário"
+   ],
+   "releaseInfo": "2025",
+   "status": "Ended",
+   "trailers": [],
+   "cast": [
+    "Luis Rubiales",
+    "Jenni Hermoso"
+   ],
+   "credits_cast": [
+    {
+     "character": "Self (archive footage)",
+     "name": "Luis Rubiales",
+     "profile_path": "/dqYiKS9pLimXSmKmxOdAKs5RXWJ.jpg",
+     "id": 3318016
+    },
+    {
+     "character": "Self (archive footage)",
+     "name": "Jenni Hermoso",
+     "profile_path": null,
+     "id": 4595512
+    }
+   ],
+   "credits_crew": [],
+   "director": [],
+   "imdbRating": "5.1",
+   "language": "English, Spanish",
+   "country": "Spain",
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37535930.jpg"
   }
  ]
 }
