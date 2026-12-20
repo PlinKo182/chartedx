@@ -140,15 +140,7 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52101992.jpg",
-   "imdbRating": "4.3"
-  },
-  {
-   "id": "tt30422102",
-   "type": "series",
-   "name": "The Lost Tapes",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt30422102.jpg",
-   "imdbRating": "7.6"
+   "imdbRating": "4.5"
   },
   {
    "awards": "2 wins & 1 nomination",
@@ -227,102 +219,61 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt2044056.jpg"
   },
   {
-   "name": "It's Florida, Man",
-   "cast": [
-    "Stephen Root",
-    "Ernest Harden Jr.",
-    "Steven Ogg"
-   ],
-   "country": "United States",
-   "description": "Esta série de comédia tardia destaca as histórias mais estranhas da Florida - reconstituídas por alguns dos atores favoritos de Hollywood.",
-   "genre": [
-    "Documentary",
-    "Comedy"
-   ],
-   "imdbRating": "6.4",
-   "released": "2024-10-18T00:00:00.000Z",
-   "writer": [
-    "Mark Herwick",
-    "Jeff Tomsic"
-   ],
-   "year": "2024–",
-   "trailers": [
-    {
-     "source": "TAkBkyTA5Eo",
-     "type": "Trailer"
-    }
-   ],
-   "runtime": "22 min",
-   "status": "Continuing",
-   "director": [],
-   "background": "https://images.metahub.space/background/medium/tt33745056/img",
-   "logo": "https://images.metahub.space/logo/medium/tt33745056/img",
-   "id": "tt33745056",
+   "id": "tt30422102",
+   "type": "series",
+   "name": "The Lost Tapes",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt30422102.jpg",
+   "imdbRating": "7.6"
+  },
+  {
+   "id": "tt43659288",
+   "logo": "https://live.metahub.space/logo/medium/tt43659288/img",
+   "background": "https://live.metahub.space/background/medium/tt43659288/img",
+   "name": "Beyond Society",
+   "description": "O acidente aéreo nos Andes não terminou com o resgate. Quando os sobreviventes voltaram ao bairro onde as famílias daqueles que nunca voltaram continuavam esperando, começou outra história. Enquanto o mundo transformava essa tragédia em uma narrativa universal, eles tiveram que aprender a conviver com o peso de tudo o que fizeram. Esta série abrange meio século em uma comunidade marcada pela divisão entre vivos e mortos, e explora como contar uma história pode mudar a forma como a encaramos.",
    "genres": [
-    "Comédia",
-    "Drama"
+    "Documentário"
    ],
-   "releaseInfo": "2024",
-   "trailerStreams": [
+   "releaseInfo": "2026",
+   "status": "Upcoming",
+   "trailers": [],
+   "cast": [],
+   "credits_cast": [],
+   "credits_crew": [
     {
-     "title": "It's Florida, Man",
-     "ytId": "TAkBkyTA5Eo"
+     "department": "Production",
+     "job": "Producer",
+     "name": "J. A. Bayona",
+     "profile_path": "/gp2jMYjJqG6AsY3cvwNSQcFgEkN.jpg",
+     "id": 51894
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Sandra Hermida",
+     "profile_path": "/tZuWS7OA3M2mprRvxBK4240Rgo5.jpg",
+     "id": 1115664
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Belén Atienza",
+     "profile_path": null,
+     "id": 17003
     }
    ],
-   "links": [
-    {
-     "name": "6.4",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt33745056"
-    },
-    {
-     "name": "It's Florida, Man",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/its-florida-man-33745056"
-    },
-    {
-     "name": "Documentary",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Documentary"
-    },
-    {
-     "name": "Comedy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Comedy"
-    },
-    {
-     "name": "Stephen Root",
-     "category": "Cast",
-     "url": "stremio:///search?search=Stephen%20Root"
-    },
-    {
-     "name": "Ernest Harden Jr.",
-     "category": "Cast",
-     "url": "stremio:///search?search=Ernest%20Harden%20Jr."
-    },
-    {
-     "name": "Steven Ogg",
-     "category": "Cast",
-     "url": "stremio:///search?search=Steven%20Ogg"
-    },
-    {
-     "name": "Mark Herwick",
-     "category": "Writers",
-     "url": "stremio:///search?search=Mark%20Herwick"
-    },
-    {
-     "name": "Jeff Tomsic",
-     "category": "Writers",
-     "url": "stremio:///search?search=Jeff%20Tomsic"
-    }
-   ],
+   "director": [],
+   "imdbRating": "7.4",
+   "language": "Spanish",
+   "country": "Spain",
    "behaviorHints": {
     "defaultVideoId": null,
     "hasScheduledVideos": true
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt33745056.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43659288.jpg"
   },
   {
    "id": "tt27766537",
@@ -362,6 +313,196 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt27766537.jpg"
+  },
+  {
+   "id": "tt38866478",
+   "logo": "https://live.metahub.space/logo/medium/tt38866478/img",
+   "background": "https://live.metahub.space/background/medium/tt38866478/img",
+   "name": "Who Hired the Hitman?",
+   "description": "Esta série documental investiga crimes onde detetives sabem quem atirou, mas tentam descobrir quem \"puxou as cordas\" (o mandante). A trama envolve histórias de figuras misteriosas contratando assassinos, incluindo casos com tramas complexas de vingança e segredos.",
+   "genres": [
+    "Crime",
+    "Documentário"
+   ],
+   "releaseInfo": "2025",
+   "status": "Continuing",
+   "trailers": [
+    {
+     "source": "CbBJi5TLp84",
+     "type": "Trailer"
+    }
+   ],
+   "cast": [
+    "Frank DiMatteo",
+    "Glenn E. Mate",
+    "Pat Melton"
+   ],
+   "credits_cast": [
+    {
+     "character": "",
+     "name": "Frank DiMatteo",
+     "profile_path": null,
+     "id": 6001702
+    },
+    {
+     "character": "",
+     "name": "Glenn E. Mate",
+     "profile_path": null,
+     "id": 6001703
+    },
+    {
+     "character": "",
+     "name": "Pat Melton",
+     "profile_path": null,
+     "id": 121270
+    },
+    {
+     "character": "",
+     "name": "Whitney Blair Rogers",
+     "profile_path": null,
+     "id": 6001704
+    },
+    {
+     "character": "",
+     "name": "Frank Forzano",
+     "profile_path": null,
+     "id": 6001705
+    },
+    {
+     "character": "",
+     "name": "Jeffrey S. Leslie",
+     "profile_path": null,
+     "id": 6001706
+    }
+   ],
+   "credits_crew": [
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Rachel Rowan",
+     "profile_path": null,
+     "id": 5827877
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Tracy Ullman",
+     "profile_path": null,
+     "id": 4054296
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Lisa Werner",
+     "profile_path": null,
+     "id": 5461988
+    }
+   ],
+   "director": [],
+   "imdbRating": "7.0",
+   "language": "English",
+   "country": "United States",
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38866478.jpg"
+  },
+  {
+   "id": "tt33343774",
+   "logo": "https://live.metahub.space/logo/medium/tt33343774/img",
+   "background": "https://live.metahub.space/background/medium/tt33343774/img",
+   "name": "Cabin in the Woods",
+   "description": "Nesta série instigante relata crimes reais que parecem saídos de um filme de terror. Os eventos acontecem em chalés remotos, onde indivíduos com intenções malignas cometem atos brutais sem serem vistos.",
+   "genres": [
+    "Documentário",
+    "Crime"
+   ],
+   "releaseInfo": "2024",
+   "status": "Ended",
+   "trailers": [
+    {
+     "source": "1oribLM5xkA",
+     "type": "Trailer"
+    }
+   ],
+   "cast": [],
+   "credits_cast": [],
+   "credits_crew": [],
+   "director": [],
+   "imdbRating": "6.2",
+   "language": "English",
+   "country": "United States",
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt33343774.jpg"
+  },
+  {
+   "name": "Taken: Natalee Holloway",
+   "cast": [
+    "Natalee Holloway",
+    "Beth Holloway"
+   ],
+   "country": "United States",
+   "description": "Em 2005, Natalee Holloway desapareceu em Aruba. Esta série acompanha a busca que durou anos e colocou a mãe dela frente a frente com o suposto assassino.",
+   "genre": [
+    "Documentary",
+    "Crime"
+   ],
+   "imdbRating": "6.5",
+   "released": "2026-11-04T00:00:00.000Z",
+   "year": "2026",
+   "runtime": "37 min",
+   "status": "Ended",
+   "director": [],
+   "writer": [],
+   "logo": "https://images.metahub.space/logo/medium/tt43681696/img",
+   "background": "https://images.metahub.space/background/medium/tt43681696/img",
+   "id": "tt43681696",
+   "genres": [
+    "Documentário"
+   ],
+   "releaseInfo": "2026",
+   "links": [
+    {
+     "name": "Taken: Natalee Holloway",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/taken-natalee-holloway-43681696"
+    },
+    {
+     "name": "Documentary",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Documentary"
+    },
+    {
+     "name": "Crime",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Crime"
+    },
+    {
+     "name": "Natalee Holloway",
+     "category": "Cast",
+     "url": "stremio:///search?search=Natalee%20Holloway"
+    },
+    {
+     "name": "Beth Holloway",
+     "category": "Cast",
+     "url": "stremio:///search?search=Beth%20Holloway"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43681696.jpg"
   },
   {
    "id": "tt50986405",
@@ -410,174 +551,6 @@
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50986405.jpg",
    "imdbRating": "7.6"
-  },
-  {
-   "id": "tt43659288",
-   "logo": "https://live.metahub.space/logo/medium/tt43659288/img",
-   "background": "https://live.metahub.space/background/medium/tt43659288/img",
-   "name": "Beyond Society",
-   "description": "O acidente aéreo nos Andes não terminou com o resgate. Quando os sobreviventes voltaram ao bairro onde as famílias daqueles que nunca voltaram continuavam esperando, começou outra história. Enquanto o mundo transformava essa tragédia em uma narrativa universal, eles tiveram que aprender a conviver com o peso de tudo o que fizeram. Esta série abrange meio século em uma comunidade marcada pela divisão entre vivos e mortos, e explora como contar uma história pode mudar a forma como a encaramos.",
-   "genres": [
-    "Documentário"
-   ],
-   "releaseInfo": "2026",
-   "status": "Upcoming",
-   "trailers": [],
-   "cast": [],
-   "credits_cast": [],
-   "credits_crew": [
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "J. A. Bayona",
-     "profile_path": "/gp2jMYjJqG6AsY3cvwNSQcFgEkN.jpg",
-     "id": 51894
-    },
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "Sandra Hermida",
-     "profile_path": "/tZuWS7OA3M2mprRvxBK4240Rgo5.jpg",
-     "id": 1115664
-    },
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "Belén Atienza",
-     "profile_path": null,
-     "id": 17003
-    }
-   ],
-   "director": [],
-   "imdbRating": "7.0",
-   "language": "Spanish",
-   "country": "Spain",
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43659288.jpg"
-  },
-  {
-   "id": "tt50688819",
-   "logo": "https://live.metahub.space/logo/medium/tt50688819/img",
-   "background": "https://live.metahub.space/background/medium/tt50688819/img",
-   "name": "Oobah: Scams for a Better Tomorrow",
-   "description": "Oobah Butler sets his sights on the world’s biggest industries and most powerful institutions. To infiltrate the worlds of wine, wellness, royalty, and more, Oobah hatches elaborate and increasingly audacious schemes by gaming online reviews, assuming made-up personas, and launching fake companies with entirely bogus backstories.",
-   "genres": [
-    "Comédia",
-    "Documentário"
-   ],
-   "releaseInfo": "2026",
-   "status": "Upcoming",
-   "trailers": [
-    {
-     "source": "i3fXiJ40WOw",
-     "type": "Trailer"
-    }
-   ],
-   "cast": [
-    "Oobah Butler"
-   ],
-   "credits_cast": [
-    {
-     "character": "Self",
-     "name": "Oobah Butler",
-     "profile_path": "/9UuILq5CjRsKtZ9GO6oInyBofEI.jpg",
-     "id": 3065844
-    }
-   ],
-   "credits_crew": [],
-   "director": [],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50688819.jpg",
-   "imdbRating": "7.8"
-  },
-  {
-   "name": "Couples Therapy",
-   "cast": [
-    "Orna Guralnik",
-    "Virginia Goldner",
-    "Kali Cyrus"
-   ],
-   "country": "United States",
-   "description": "A Dra. Orna Guralnik orienta quatro casais verdadeiros por meio de sessões de terapia semanais, na qual os pares tentam resolver suas questões mais profundas.",
-   "genre": [
-    "Reality-TV"
-   ],
-   "imdbRating": "8.5",
-   "released": "2019-09-06T00:00:00.000Z",
-   "runtime": "28 min",
-   "year": "2019–",
-   "status": "Continuing",
-   "director": [],
-   "writer": [],
-   "awards": "2 wins & 8 nominations total",
-   "trailers": [
-    {
-     "source": "po84EnCr9EE",
-     "type": "Trailer"
-    }
-   ],
-   "background": "https://images.metahub.space/background/medium/tt10665386/img",
-   "logo": "https://images.metahub.space/logo/medium/tt10665386/img",
-   "id": "tt10665386",
-   "genres": [
-    "Documentário"
-   ],
-   "releaseInfo": "2019",
-   "trailerStreams": [
-    {
-     "title": "Couples Therapy",
-     "ytId": "po84EnCr9EE"
-    }
-   ],
-   "links": [
-    {
-     "name": "8.5",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt10665386"
-    },
-    {
-     "name": "Couples Therapy",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/couples-therapy-10665386"
-    },
-    {
-     "name": "Reality-TV",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Reality-TV"
-    },
-    {
-     "name": "Orna Guralnik",
-     "category": "Cast",
-     "url": "stremio:///search?search=Orna%20Guralnik"
-    },
-    {
-     "name": "Virginia Goldner",
-     "category": "Cast",
-     "url": "stremio:///search?search=Virginia%20Goldner"
-    },
-    {
-     "name": "Kali Cyrus",
-     "category": "Cast",
-     "url": "stremio:///search?search=Kali%20Cyrus"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt10665386.jpg"
   }
  ]
 }

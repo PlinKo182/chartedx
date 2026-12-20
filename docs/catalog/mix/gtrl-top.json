@@ -93,6 +93,168 @@
    "imdbRating": "7.4"
   },
   {
+   "name": "En nombre de otro",
+   "cast": [
+    "Josep Maria Alejandre",
+    "Mario Casas",
+    "Eduard Fernández"
+   ],
+   "country": "Spain",
+   "director": [
+    "Oriol Paulo"
+   ],
+   "genre": [
+    "Thriller"
+   ],
+   "imdbRating": "7.5",
+   "released": null,
+   "year": "2026",
+   "runtime": "126 min",
+   "trailers": [
+    {
+     "source": "drVqSxPSa6w",
+     "type": "Trailer"
+    }
+   ],
+   "writer": [],
+   "logo": "https://images.metahub.space/logo/medium/tt38973703/img",
+   "background": "https://images.metahub.space/background/medium/tt38973703/img",
+   "id": "tt38973703",
+   "genres": [
+    "Drama",
+    "Thriller",
+    "Mistério"
+   ],
+   "releaseInfo": "2026",
+   "trailerStreams": [
+    {
+     "title": "En nombre de otro",
+     "ytId": "drVqSxPSa6w"
+    }
+   ],
+   "links": [
+    {
+     "name": "En nombre de otro",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/en-nombre-de-otro-38973703"
+    },
+    {
+     "name": "Thriller",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Thriller"
+    },
+    {
+     "name": "Josep Maria Alejandre",
+     "category": "Cast",
+     "url": "stremio:///search?search=Josep%20Maria%20Alejandre"
+    },
+    {
+     "name": "Mario Casas",
+     "category": "Cast",
+     "url": "stremio:///search?search=Mario%20Casas"
+    },
+    {
+     "name": "Eduard Fernández",
+     "category": "Cast",
+     "url": "stremio:///search?search=Eduard%20Fern%C3%A1ndez"
+    },
+    {
+     "name": "Oriol Paulo",
+     "category": "Directors",
+     "url": "stremio:///search?search=Oriol%20Paulo"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt38973703",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38973703.jpg",
+   "description": "Um homem entra numa esquadra para confessar um crime. Mas o que parece uma simples confissão esconde um plano muito maior e desencadeia um perigoso jogo psicológico."
+  },
+  {
+   "id": "tt32375763",
+   "logo": "https://live.metahub.space/logo/medium/tt32375763/img",
+   "background": "https://live.metahub.space/background/medium/tt32375763/img",
+   "name": "12 12 12",
+   "description": "Um assalto leva 12 meses a planear, 12 horas a executar, e, um ladrão que não seja apanhado nos 12 dias seguintes, não é apanhado de todo. Através destas três linhas temporais entusiasmantes, um agente do FBI e um criminoso reincidente enfrentam-se num jogo mortífero do gato e do rato pela Europa.",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+   ],
+   "releaseInfo": "2026",
+   "status": "Upcoming",
+   "trailers": [
+    {
+     "source": "pWdt8WMCqnc",
+     "type": "Trailer"
+    }
+   ],
+   "cast": [
+    "Anthony Mackie",
+    "Jamie Dornan",
+    "Jack Kesy"
+   ],
+   "credits_cast": [
+    {
+     "character": "Jack Strickland",
+     "name": "Anthony Mackie",
+     "profile_path": "/vecvTm7SimizluJkyIwBxeLbvRm.jpg",
+     "id": 53650
+    },
+    {
+     "character": "Paul Galvin",
+     "name": "Jamie Dornan",
+     "profile_path": "/qmTiAm3LII5moykSriVkJCeysKC.jpg",
+     "id": 1254583
+    },
+    {
+     "character": "Bobby Galvin",
+     "name": "Jack Kesy",
+     "profile_path": "/lQ8nUYK6InbCFk2TWNnXjjvG9IY.jpg",
+     "id": 1292258
+    },
+    {
+     "character": "Severine",
+     "name": "Agathe Rousselle",
+     "profile_path": "/xVeismLfDnAnM6dh2Nwh6s7fzon.jpg",
+     "id": 2418333
+    },
+    {
+     "character": "Lena",
+     "name": "Sallie Harmsen",
+     "profile_path": "/2JNkJ7UUAKwLkaPeOdzi0bQUzK4.jpg",
+     "id": 544096
+    },
+    {
+     "character": "",
+     "name": "Kali Reis",
+     "profile_path": "/ruLDXHnKA4aHEQCcFGDAJ7bLTdt.jpg",
+     "id": 3119545
+    },
+    {
+     "character": "",
+     "name": "José Garcia",
+     "profile_path": "/ml8JHunZl2TCBrcaseqtiEfpykm.jpg",
+     "id": 24895
+    }
+   ],
+   "credits_crew": [],
+   "director": [],
+   "language": "English",
+   "country": "United States",
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt32375763.jpg",
+   "imdbRating": "5.6"
+  },
+  {
    "name": "Only Murders in the Building",
    "awards": "Won 7 Primetime Emmys. 89 wins & 324 nominations total",
    "cast": [
@@ -315,85 +477,159 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt33043892.jpg"
   },
   {
-   "name": "En nombre de otro",
-   "cast": [
-    "Josep Maria Alejandre",
-    "Mario Casas",
-    "Eduard Fernández"
+   "id": "tt18224594",
+   "logo": "https://live.metahub.space/logo/medium/tt18224594/img",
+   "background": "https://live.metahub.space/background/medium/tt18224594/img",
+   "name": "Blade Runner 2099",
+   "description": "Cinquenta anos após os acontecimentos de Blade Runner 2049, Los Angeles renasceu, mas não pelas mãos da humanidade. Cora, uma fugitiva numa última tentativa de parar de correr, assume uma identidade final: a de Blade Runner. Forçada a unir-se a Olwen, uma replicante à beira da morte, caça uma fugitiva que esconde uma verdade que pode destruir a sua frágil cidade.",
+   "genres": [
+    "Sci-Fi & Fantasy"
    ],
-   "country": "Spain",
-   "director": [
-    "Oriol Paulo"
-   ],
-   "genre": [
-    "Thriller"
-   ],
-   "imdbRating": "7.5",
-   "released": null,
-   "year": "2026",
-   "runtime": "126 min",
+   "releaseInfo": "2026",
+   "status": "Upcoming",
    "trailers": [
     {
-     "source": "drVqSxPSa6w",
+     "source": "vfTiEyJTcjU",
      "type": "Trailer"
     }
    ],
-   "writer": [],
-   "logo": "https://images.metahub.space/logo/medium/tt38973703/img",
-   "background": "https://images.metahub.space/background/medium/tt38973703/img",
-   "id": "tt38973703",
-   "genres": [
+   "cast": [
+    "Hunter Schafer",
+    "Michelle Yeoh",
+    "Dimitri Abold"
+   ],
+   "credits_cast": [
+    {
+     "character": "Cora",
+     "name": "Hunter Schafer",
+     "profile_path": "/AilBKow2NuvPBQbvGRx69RxKUBi.jpg",
+     "id": 2340180
+    },
+    {
+     "character": "Olwen",
+     "name": "Michelle Yeoh",
+     "profile_path": "/i6fHvGt7Rb8oVyjjdQVV6vEHB94.jpg",
+     "id": 1620
+    },
+    {
+     "character": "",
+     "name": "Dimitri Abold",
+     "profile_path": "/aMWxgEAyDIvV9GtbKaMxqOsGCxG.jpg",
+     "id": 2478417
+    },
+    {
+     "character": "",
+     "name": "Lewis Gribben",
+     "profile_path": "/EpYHJL9DlxVpPDMSwi2wFZwaBd.jpg",
+     "id": 2240655
+    }
+   ],
+   "credits_crew": [],
+   "director": [],
+   "language": "English",
+   "country": "United States, Czech Republic",
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt18224594.jpg",
+   "imdbRating": "6.5"
+  },
+  {
+   "name": "Slow Horses",
+   "cast": [
+    "Gary Oldman",
+    "Jack Lowden",
+    "Kristin Scott Thomas"
+   ],
+   "country": "United Kingdom, United States",
+   "description": "Este drama de espiões perspicaz e inteligente segue uma equipa disfuncional de agentes do MI5 e o seu patrão detestável, o famoso Jackson Lamb, enquanto navegam pelos truques e enganos do mundo da espionagem para defender a Inglaterra de forças sinistras.",
+   "genre": [
     "Drama",
-    "Thriller",
+    "Thriller"
+   ],
+   "imdbRating": "8.4",
+   "released": "2022-04-01T00:00:00.000Z",
+   "year": "2022–",
+   "status": "Continuing",
+   "director": [],
+   "writer": [
+    "Mick Herron"
+   ],
+   "background": "https://images.metahub.space/background/medium/tt5875444/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5875444/img",
+   "awards": "Won 3 Primetime Emmys. 20 wins & 125 nominations total",
+   "runtime": "46 min",
+   "trailers": [
+    {
+     "source": "O9ZJChzPn0U",
+     "type": "Trailer"
+    }
+   ],
+   "id": "tt5875444",
+   "genres": [
+    "Crime",
+    "Drama",
     "Mistério"
    ],
-   "releaseInfo": "2026",
+   "releaseInfo": "2022",
    "trailerStreams": [
     {
-     "title": "En nombre de otro",
-     "ytId": "drVqSxPSa6w"
+     "title": "Slow Horses",
+     "ytId": "O9ZJChzPn0U"
     }
    ],
    "links": [
     {
-     "name": "En nombre de otro",
+     "name": "8.4",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt5875444"
+    },
+    {
+     "name": "Slow Horses",
      "category": "share",
-     "url": "https://www.strem.io/s/movie/en-nombre-de-otro-38973703"
+     "url": "https://www.strem.io/s/series/slow-horses-5875444"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
     },
     {
      "name": "Thriller",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Thriller"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Thriller"
     },
     {
-     "name": "Josep Maria Alejandre",
+     "name": "Gary Oldman",
      "category": "Cast",
-     "url": "stremio:///search?search=Josep%20Maria%20Alejandre"
+     "url": "stremio:///search?search=Gary%20Oldman"
     },
     {
-     "name": "Mario Casas",
+     "name": "Jack Lowden",
      "category": "Cast",
-     "url": "stremio:///search?search=Mario%20Casas"
+     "url": "stremio:///search?search=Jack%20Lowden"
     },
     {
-     "name": "Eduard Fernández",
+     "name": "Kristin Scott Thomas",
      "category": "Cast",
-     "url": "stremio:///search?search=Eduard%20Fern%C3%A1ndez"
+     "url": "stremio:///search?search=Kristin%20Scott%20Thomas"
     },
     {
-     "name": "Oriol Paulo",
-     "category": "Directors",
-     "url": "stremio:///search?search=Oriol%20Paulo"
+     "name": "Mick Herron",
+     "category": "Writers",
+     "url": "stremio:///search?search=Mick%20Herron"
     }
    ],
    "behaviorHints": {
-    "defaultVideoId": "tt38973703",
-    "hasScheduledVideos": false
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
    },
-   "type": "movie",
+   "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38973703.jpg",
-   "description": "Um homem entra numa esquadra para confessar um crime. Mas o que parece uma simples confissão esconde um plano muito maior e desencadeia um perigoso jogo psicológico."
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt5875444.jpg"
   },
   {
    "name": "Yellowjackets",
@@ -509,71 +745,76 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt11041332.jpg"
   },
   {
-   "id": "tt32375763",
-   "logo": "https://live.metahub.space/logo/medium/tt32375763/img",
-   "background": "https://live.metahub.space/background/medium/tt32375763/img",
-   "name": "12 12 12",
-   "description": "Um assalto leva 12 meses a planear, 12 horas a executar, e, um ladrão que não seja apanhado nos 12 dias seguintes, não é apanhado de todo. Através destas três linhas temporais entusiasmantes, um agente do FBI e um criminoso reincidente enfrentam-se num jogo mortífero do gato e do rato pela Europa.",
+   "id": "tt31842126",
+   "logo": "https://live.metahub.space/logo/medium/tt31842126/img",
+   "background": "https://live.metahub.space/background/medium/tt31842126/img",
+   "name": "The Good Daughter",
+   "description": "The Good Daughter acompanha duas irmãs afastadas que se reencontram após uma situação perigosa em uma escola de sua cidade natal.",
    "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Drama"
+    "Drama",
+    "Mistério"
    ],
    "releaseInfo": "2026",
-   "status": "Upcoming",
+   "status": "Continuing",
    "trailers": [
     {
-     "source": "pWdt8WMCqnc",
+     "source": "Kjwbn5AF_3E",
      "type": "Trailer"
     }
    ],
    "cast": [
-    "Anthony Mackie",
-    "Jamie Dornan",
-    "Jack Kesy"
+    "Rose Byrne",
+    "Meghann Fahy",
+    "Brendan Gleeson"
    ],
    "credits_cast": [
     {
-     "character": "Jack Strickland",
-     "name": "Anthony Mackie",
-     "profile_path": "/vecvTm7SimizluJkyIwBxeLbvRm.jpg",
-     "id": 53650
+     "character": "Samantha Quinn",
+     "name": "Rose Byrne",
+     "profile_path": "/wR8YZlrewVW2FixRBrJcxaXU3R1.jpg",
+     "id": 9827
     },
     {
-     "character": "Paul Galvin",
-     "name": "Jamie Dornan",
-     "profile_path": "/qmTiAm3LII5moykSriVkJCeysKC.jpg",
-     "id": 1254583
+     "character": "Charlotte Quinn",
+     "name": "Meghann Fahy",
+     "profile_path": "/vn1JwgdLoFerqqgzcg61tgCJ0ZE.jpg",
+     "id": 1028899
     },
     {
-     "character": "Bobby Galvin",
-     "name": "Jack Kesy",
-     "profile_path": "/lQ8nUYK6InbCFk2TWNnXjjvG9IY.jpg",
-     "id": 1292258
+     "character": "Rusty",
+     "name": "Brendan Gleeson",
+     "profile_path": "/ctPPJu5ZYDZr1IPmzoNpezczrm0.jpg",
+     "id": 2039
     },
     {
-     "character": "Severine",
-     "name": "Agathe Rousselle",
-     "profile_path": "/xVeismLfDnAnM6dh2Nwh6s7fzon.jpg",
-     "id": 2418333
+     "character": "Lenore",
+     "name": "Harper Steele",
+     "profile_path": "/jWo1tHt9UDUBaf8m5YgNyH7kOUV.jpg",
+     "id": 1215937
     },
     {
-     "character": "Lena",
-     "name": "Sallie Harmsen",
-     "profile_path": "/2JNkJ7UUAKwLkaPeOdzi0bQUzK4.jpg",
-     "id": 544096
+     "character": "Ben",
+     "name": "Michael Dorman",
+     "profile_path": "/7Ut9ofZ7fJAvLZ95LVLO1Lepbuc.jpg",
+     "id": 76068
     },
     {
-     "character": "",
-     "name": "Kali Reis",
-     "profile_path": "/ruLDXHnKA4aHEQCcFGDAJ7bLTdt.jpg",
-     "id": 3119545
+     "character": "Young Sam",
+     "name": "Audrey Grace Marshall",
+     "profile_path": "/u9j51KnphsW0zg05nCOXxXKlWex.jpg",
+     "id": 1918851
     },
     {
-     "character": "",
-     "name": "José Garcia",
-     "profile_path": "/ml8JHunZl2TCBrcaseqtiEfpykm.jpg",
-     "id": 24895
+     "character": "Young Charlie",
+     "name": "Drew Cheek",
+     "profile_path": null,
+     "id": 5319631
+    },
+    {
+     "character": "Harriet 'Gamma' Quinn",
+     "name": "Olivia Williams",
+     "profile_path": "/gnL7XGfLiAbhqIjV4jAGIZgySJh.jpg",
+     "id": 11616
     }
    ],
    "credits_crew": [],
@@ -586,8 +827,8 @@
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt32375763.jpg",
-   "imdbRating": "5.6"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31842126.jpg",
+   "imdbRating": "7.6"
   },
   {
    "id": "tt31614143",
@@ -681,234 +922,6 @@
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31614143.jpg",
    "imdbRating": "6.9"
-  },
-  {
-   "name": "Slow Horses",
-   "cast": [
-    "Gary Oldman",
-    "Jack Lowden",
-    "Kristin Scott Thomas"
-   ],
-   "country": "United Kingdom, United States",
-   "description": "Este drama de espiões perspicaz e inteligente segue uma equipa disfuncional de agentes do MI5 e o seu patrão detestável, o famoso Jackson Lamb, enquanto navegam pelos truques e enganos do mundo da espionagem para defender a Inglaterra de forças sinistras.",
-   "genre": [
-    "Drama",
-    "Thriller"
-   ],
-   "imdbRating": "8.4",
-   "released": "2022-04-01T00:00:00.000Z",
-   "year": "2022–",
-   "status": "Continuing",
-   "director": [],
-   "writer": [
-    "Mick Herron"
-   ],
-   "background": "https://images.metahub.space/background/medium/tt5875444/img",
-   "logo": "https://images.metahub.space/logo/medium/tt5875444/img",
-   "awards": "Won 3 Primetime Emmys. 20 wins & 125 nominations total",
-   "runtime": "46 min",
-   "trailers": [
-    {
-     "source": "O9ZJChzPn0U",
-     "type": "Trailer"
-    }
-   ],
-   "id": "tt5875444",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mistério"
-   ],
-   "releaseInfo": "2022",
-   "trailerStreams": [
-    {
-     "title": "Slow Horses",
-     "ytId": "O9ZJChzPn0U"
-    }
-   ],
-   "links": [
-    {
-     "name": "8.4",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt5875444"
-    },
-    {
-     "name": "Slow Horses",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/slow-horses-5875444"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
-    },
-    {
-     "name": "Thriller",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Thriller"
-    },
-    {
-     "name": "Gary Oldman",
-     "category": "Cast",
-     "url": "stremio:///search?search=Gary%20Oldman"
-    },
-    {
-     "name": "Jack Lowden",
-     "category": "Cast",
-     "url": "stremio:///search?search=Jack%20Lowden"
-    },
-    {
-     "name": "Kristin Scott Thomas",
-     "category": "Cast",
-     "url": "stremio:///search?search=Kristin%20Scott%20Thomas"
-    },
-    {
-     "name": "Mick Herron",
-     "category": "Writers",
-     "url": "stremio:///search?search=Mick%20Herron"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt5875444.jpg"
-  },
-  {
-   "id": "tt18224594",
-   "logo": "https://live.metahub.space/logo/medium/tt18224594/img",
-   "background": "https://live.metahub.space/background/medium/tt18224594/img",
-   "name": "Blade Runner 2099",
-   "description": "Cinquenta anos após os acontecimentos de Blade Runner 2049, Los Angeles renasceu, mas não pelas mãos da humanidade. Cora, uma fugitiva numa última tentativa de parar de correr, assume uma identidade final: a de Blade Runner. Forçada a unir-se a Olwen, uma replicante à beira da morte, caça uma fugitiva que esconde uma verdade que pode destruir a sua frágil cidade.",
-   "genres": [
-    "Sci-Fi & Fantasy"
-   ],
-   "releaseInfo": "2026",
-   "status": "Upcoming",
-   "trailers": [
-    {
-     "source": "vfTiEyJTcjU",
-     "type": "Trailer"
-    }
-   ],
-   "cast": [
-    "Hunter Schafer",
-    "Michelle Yeoh",
-    "Dimitri Abold"
-   ],
-   "credits_cast": [
-    {
-     "character": "Cora",
-     "name": "Hunter Schafer",
-     "profile_path": "/AilBKow2NuvPBQbvGRx69RxKUBi.jpg",
-     "id": 2340180
-    },
-    {
-     "character": "Olwen",
-     "name": "Michelle Yeoh",
-     "profile_path": "/i6fHvGt7Rb8oVyjjdQVV6vEHB94.jpg",
-     "id": 1620
-    },
-    {
-     "character": "",
-     "name": "Dimitri Abold",
-     "profile_path": "/aMWxgEAyDIvV9GtbKaMxqOsGCxG.jpg",
-     "id": 2478417
-    },
-    {
-     "character": "",
-     "name": "Lewis Gribben",
-     "profile_path": "/EpYHJL9DlxVpPDMSwi2wFZwaBd.jpg",
-     "id": 2240655
-    }
-   ],
-   "credits_crew": [],
-   "director": [],
-   "language": "English",
-   "country": "United States, Czech Republic",
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt18224594.jpg",
-   "imdbRating": "6.5"
-  },
-  {
-   "name": "Tip Toe",
-   "cast": [
-    "David Morrissey",
-    "Alan Cumming",
-    "Elizabeth Berrington"
-   ],
-   "country": "United Kingdom",
-   "description": "Os vizinhos Leo, dono de um bar na Canal Street, e Clive, um eletricista com dois filhos, vêem as suas vidas a desmoronarem-se à medida que as tensões sociais aumentam. Simples desacordos transformam-se em hostilidade perigosa no seu subúrbio de Manchester.",
-   "genre": [
-    "Drama"
-   ],
-   "imdbRating": "8.1",
-   "released": "2026-05-31T00:00:00.000Z",
-   "year": "2026–",
-   "runtime": "46 min",
-   "status": "Ended",
-   "trailers": [
-    {
-     "source": "SWIR5sGTVjM",
-     "type": "Trailer"
-    }
-   ],
-   "director": [],
-   "writer": [],
-   "background": "https://images.metahub.space/background/medium/tt35768911/img",
-   "logo": "https://images.metahub.space/logo/medium/tt35768911/img",
-   "id": "tt35768911",
-   "genres": [
-    "Drama"
-   ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "Tip Toe",
-     "ytId": "SWIR5sGTVjM"
-    }
-   ],
-   "links": [
-    {
-     "name": "Tip Toe",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/tip-toe-35768911"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
-    },
-    {
-     "name": "David Morrissey",
-     "category": "Cast",
-     "url": "stremio:///search?search=David%20Morrissey"
-    },
-    {
-     "name": "Alan Cumming",
-     "category": "Cast",
-     "url": "stremio:///search?search=Alan%20Cumming"
-    },
-    {
-     "name": "Elizabeth Berrington",
-     "category": "Cast",
-     "url": "stremio:///search?search=Elizabeth%20Berrington"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt35768911.jpg"
   }
  ]
 }
