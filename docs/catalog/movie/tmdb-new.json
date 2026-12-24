@@ -1,87 +1,6 @@
 {
  "metas": [
   {
-   "name": "En nombre de otro",
-   "cast": [
-    "Josep Maria Alejandre",
-    "Mario Casas",
-    "Eduard Fernández"
-   ],
-   "country": "Spain",
-   "director": [
-    "Oriol Paulo"
-   ],
-   "genre": [
-    "Thriller"
-   ],
-   "imdbRating": "7.5",
-   "released": null,
-   "year": "2026",
-   "runtime": "126 min",
-   "trailers": [
-    {
-     "source": "drVqSxPSa6w",
-     "type": "Trailer"
-    }
-   ],
-   "writer": [],
-   "logo": "https://images.metahub.space/logo/medium/tt38973703/img",
-   "background": "https://images.metahub.space/background/medium/tt38973703/img",
-   "id": "tt38973703",
-   "genres": [
-    "Drama",
-    "Thriller",
-    "Mistério"
-   ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "En nombre de otro",
-     "ytId": "drVqSxPSa6w"
-    }
-   ],
-   "links": [
-    {
-     "name": "En nombre de otro",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/en-nombre-de-otro-38973703"
-    },
-    {
-     "name": "Thriller",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Thriller"
-    },
-    {
-     "name": "Josep Maria Alejandre",
-     "category": "Cast",
-     "url": "stremio:///search?search=Josep%20Maria%20Alejandre"
-    },
-    {
-     "name": "Mario Casas",
-     "category": "Cast",
-     "url": "stremio:///search?search=Mario%20Casas"
-    },
-    {
-     "name": "Eduard Fernández",
-     "category": "Cast",
-     "url": "stremio:///search?search=Eduard%20Fern%C3%A1ndez"
-    },
-    {
-     "name": "Oriol Paulo",
-     "category": "Directors",
-     "url": "stremio:///search?search=Oriol%20Paulo"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt38973703",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38973703.jpg",
-   "description": "Um homem entra numa esquadra para confessar um crime. Mas o que parece uma simples confissão esconde um plano muito maior e desencadeia um perigoso jogo psicológico."
-  },
-  {
    "name": "Ray Gunn",
    "country": "United States, Spain",
    "description": "Em Metropia, uma cidade gigantesca em um futuro alternativo imaginado a partir de 1939, o detetive particular Raymond Gunn envolve-se em um caso que reúne alienígenas, assassinatos e uma estrela multimídia chamada Venus Nova.",
@@ -184,6 +103,87 @@
    "type": "movie",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt18270542.jpg"
+  },
+  {
+   "name": "En nombre de otro",
+   "cast": [
+    "Josep Maria Alejandre",
+    "Mario Casas",
+    "Eduard Fernández"
+   ],
+   "country": "Spain",
+   "director": [
+    "Oriol Paulo"
+   ],
+   "genre": [
+    "Thriller"
+   ],
+   "imdbRating": "7.5",
+   "released": null,
+   "year": "2026",
+   "runtime": "126 min",
+   "trailers": [
+    {
+     "source": "drVqSxPSa6w",
+     "type": "Trailer"
+    }
+   ],
+   "writer": [],
+   "logo": "https://images.metahub.space/logo/medium/tt38973703/img",
+   "background": "https://images.metahub.space/background/medium/tt38973703/img",
+   "id": "tt38973703",
+   "genres": [
+    "Drama",
+    "Thriller",
+    "Mistério"
+   ],
+   "releaseInfo": "2026",
+   "trailerStreams": [
+    {
+     "title": "En nombre de otro",
+     "ytId": "drVqSxPSa6w"
+    }
+   ],
+   "links": [
+    {
+     "name": "En nombre de otro",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/en-nombre-de-otro-38973703"
+    },
+    {
+     "name": "Thriller",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Thriller"
+    },
+    {
+     "name": "Josep Maria Alejandre",
+     "category": "Cast",
+     "url": "stremio:///search?search=Josep%20Maria%20Alejandre"
+    },
+    {
+     "name": "Mario Casas",
+     "category": "Cast",
+     "url": "stremio:///search?search=Mario%20Casas"
+    },
+    {
+     "name": "Eduard Fernández",
+     "category": "Cast",
+     "url": "stremio:///search?search=Eduard%20Fern%C3%A1ndez"
+    },
+    {
+     "name": "Oriol Paulo",
+     "category": "Directors",
+     "url": "stremio:///search?search=Oriol%20Paulo"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt38973703",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38973703.jpg",
+   "description": "Um homem entra numa esquadra para confessar um crime. Mas o que parece uma simples confissão esconde um plano muito maior e desencadeia um perigoso jogo psicológico."
   },
   {
    "id": "tt49892305",
@@ -307,6 +307,120 @@
    "imdbRating": "4.7"
   },
   {
+   "name": "The Further Mis-Adventures of Cliff Booth",
+   "cast": [
+    "Brad Pitt",
+    "Elizabeth Debicki",
+    "Scott Caan"
+   ],
+   "country": "United States",
+   "description": "O ano é 1977. A cidade de Los Angeles está muito mudada, mas Cliff Booth continua a conhecer como ninguém os meandros da indústria cinematográfica. Oito anos depois dos acontecimentos relatados em “Era Uma Vez em... Hollywood” resolve, tão discretamente quanto possível, os problemas que os estúdios preferem manter longe dos olhares do público. Quando é chamado a intervir num caso que envolve um agente de talentos, uma estrela de televisão e dois misteriosos irmãos criminosos, vê-se a reavaliar não só as suas lealdades, mas também os seus próprios instintos.",
+   "director": [
+    "David Fincher"
+   ],
+   "genre": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ],
+   "imdbRating": "7.7",
+   "released": "2026-12-23T00:00:00.000Z",
+   "writer": [
+    "Quentin Tarantino"
+   ],
+   "year": "2026",
+   "runtime": "141 min",
+   "trailers": [
+    {
+     "source": "fJH-wfSXnWg",
+     "type": "Trailer"
+    },
+    {
+     "source": "RjEZaUBbUvU",
+     "type": "Trailer"
+    }
+   ],
+   "background": "https://images.metahub.space/background/medium/tt36408401/img",
+   "logo": "https://images.metahub.space/logo/medium/tt36408401/img",
+   "awards": "2 wins & 5 nominations total",
+   "id": "tt36408401",
+   "genres": [
+    "Thriller",
+    "Comédia",
+    "Drama"
+   ],
+   "releaseInfo": "2026",
+   "trailerStreams": [
+    {
+     "title": "The Further Mis-Adventures of Cliff Booth",
+     "ytId": "fJH-wfSXnWg"
+    },
+    {
+     "title": "The Further Mis-Adventures of Cliff Booth",
+     "ytId": "RjEZaUBbUvU"
+    }
+   ],
+   "links": [
+    {
+     "name": "7.7",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt36408401"
+    },
+    {
+     "name": "The Further Mis-Adventures of Cliff Booth",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/the-further-mis-adventures-of-cliff-booth-36408401"
+    },
+    {
+     "name": "Action",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
+    },
+    {
+     "name": "Comedy",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
+    },
+    {
+     "name": "Crime",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Crime"
+    },
+    {
+     "name": "Brad Pitt",
+     "category": "Cast",
+     "url": "stremio:///search?search=Brad%20Pitt"
+    },
+    {
+     "name": "Elizabeth Debicki",
+     "category": "Cast",
+     "url": "stremio:///search?search=Elizabeth%20Debicki"
+    },
+    {
+     "name": "Scott Caan",
+     "category": "Cast",
+     "url": "stremio:///search?search=Scott%20Caan"
+    },
+    {
+     "name": "Quentin Tarantino",
+     "category": "Writers",
+     "url": "stremio:///search?search=Quentin%20Tarantino"
+    },
+    {
+     "name": "David Fincher",
+     "category": "Directors",
+     "url": "stremio:///search?search=David%20Fincher"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt36408401",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt36408401.jpg"
+  },
+  {
    "name": "Ramayana",
    "cast": [
     "Ranbir Kapoor",
@@ -419,115 +533,6 @@
    "type": "movie",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt27988879.jpg"
-  },
-  {
-   "name": "I Play Rocky",
-   "cast": [
-    "AnnaSophia Robb",
-    "Toby Kebbell",
-    "Matt Dillon"
-   ],
-   "country": "United States",
-   "description": "A eletrizante história verídica de um ator desconhecido com a convicção inabalável de que não estava destinado apenas a escrever Rocky — estava destinado a ser Rocky Balboa. Ouvindo \"não\" a cada tentativa, Sylvester Stallone aposta tudo em si próprio, mantendo-se firme na busca pelo papel principal contra todas as probabilidades.",
-   "director": [
-    "Peter Farrelly"
-   ],
-   "genre": [
-    "Biography",
-    "Drama"
-   ],
-   "imdbRating": "8.1",
-   "released": "2026-11-20T00:00:00.000Z",
-   "writer": [
-    "Peter Gamble"
-   ],
-   "year": "2026",
-   "runtime": "128 min",
-   "trailers": [
-    {
-     "source": "jq5oCjhQtIc",
-     "type": "Trailer"
-    },
-    {
-     "source": "Kpc4o2J28QE",
-     "type": "Trailer"
-    },
-    {
-     "source": "V_g_Ut0jO-0",
-     "type": "Trailer"
-    }
-   ],
-   "background": "https://images.metahub.space/background/medium/tt11995650/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11995650/img",
-   "id": "tt11995650",
-   "genres": [
-    "Drama",
-    "História"
-   ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "I Play Rocky",
-     "ytId": "jq5oCjhQtIc"
-    },
-    {
-     "title": "I Play Rocky",
-     "ytId": "Kpc4o2J28QE"
-    },
-    {
-     "title": "I Play Rocky",
-     "ytId": "V_g_Ut0jO-0"
-    }
-   ],
-   "links": [
-    {
-     "name": "I Play Rocky",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/i-play-rocky-11995650"
-    },
-    {
-     "name": "Biography",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Biography"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
-    },
-    {
-     "name": "AnnaSophia Robb",
-     "category": "Cast",
-     "url": "stremio:///search?search=AnnaSophia%20Robb"
-    },
-    {
-     "name": "Toby Kebbell",
-     "category": "Cast",
-     "url": "stremio:///search?search=Toby%20Kebbell"
-    },
-    {
-     "name": "Matt Dillon",
-     "category": "Cast",
-     "url": "stremio:///search?search=Matt%20Dillon"
-    },
-    {
-     "name": "Peter Gamble",
-     "category": "Writers",
-     "url": "stremio:///search?search=Peter%20Gamble"
-    },
-    {
-     "name": "Peter Farrelly",
-     "category": "Directors",
-     "url": "stremio:///search?search=Peter%20Farrelly"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt11995650",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt11995650.jpg"
   },
   {
    "country": "United States",
@@ -677,95 +682,183 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt2321555.jpg"
   },
   {
-   "name": "Bad Day",
-   "cast": [
-    "Cameron Diaz",
-    "Sherry Cola",
-    "Mark Duplass"
-   ],
-   "description": "Nesta comédia protagonizada por Cameron Diaz, Joy é uma mãe solteira que luta para cumprir uma pequena promessa que fez à filha... num dos piores dias da sua vida.",
-   "director": [
-    "Jake Szymanski"
-   ],
-   "genre": [
-    "Action",
-    "Comedy"
-   ],
-   "imdbRating": "5.7",
-   "released": "2026-12-11T00:00:00.000Z",
-   "writer": [
-    "Laura Solon"
-   ],
-   "year": "2026",
-   "runtime": "100 min",
-   "trailers": [
-    {
-     "source": "zHSYXDLH4io",
-     "type": "Trailer"
-    }
-   ],
-   "logo": "https://images.metahub.space/logo/medium/tt37593192/img",
-   "background": "https://images.metahub.space/background/medium/tt37593192/img",
-   "id": "tt37593192",
+   "id": "tt39384188",
+   "logo": "https://live.metahub.space/logo/medium/tt39384188/img",
+   "background": "https://live.metahub.space/background/medium/tt39384188/img",
+   "name": "Revenge",
+   "description": "Quando uma esposa se une à ex-amante do marido, a sua busca por vingança transforma-se numa jornada caótica, mas comovente, que leva à amizade e à autoaceitação.",
    "genres": [
-    "Comédia"
+    "Comédia",
+    "Thriller",
+    "Crime"
    ],
    "releaseInfo": "2026",
-   "trailerStreams": [
+   "trailers": [],
+   "cast": [
+    "Vanessa Aleksander",
+    "Izabela Kuna",
+    "Michał Żebrowski"
+   ],
+   "credits_cast": [
     {
-     "title": "Bad Day",
-     "ytId": "zHSYXDLH4io"
+     "character": "",
+     "name": "Vanessa Aleksander",
+     "profile_path": "/c7QZ7T7Tnxt9m7dS25wsOOvg0Iu.jpg",
+     "id": 1724129
+    },
+    {
+     "character": "",
+     "name": "Izabela Kuna",
+     "profile_path": "/9HlH5BCTSOwcQ5H7c1M9iPtbddn.jpg",
+     "id": 140651
+    },
+    {
+     "character": "",
+     "name": "Michał Żebrowski",
+     "profile_path": "/4qzNrGn4V17nDPF3HmJcpk0rLb2.jpg",
+     "id": 6643
+    },
+    {
+     "character": "",
+     "name": "Dawid Ptak",
+     "profile_path": "/6TKHcsr6lkJpymAKoz0myHBrRYQ.jpg",
+     "id": 3253726
+    },
+    {
+     "character": "",
+     "name": "Adam Szustak",
+     "profile_path": null,
+     "id": 4829198
     }
    ],
-   "links": [
+   "credits_crew": [
     {
-     "name": "Bad Day",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/bad-day-37593192"
-    },
-    {
-     "name": "Action",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
-    },
-    {
-     "name": "Comedy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
-    },
-    {
-     "name": "Cameron Diaz",
-     "category": "Cast",
-     "url": "stremio:///search?search=Cameron%20Diaz"
-    },
-    {
-     "name": "Sherry Cola",
-     "category": "Cast",
-     "url": "stremio:///search?search=Sherry%20Cola"
-    },
-    {
-     "name": "Mark Duplass",
-     "category": "Cast",
-     "url": "stremio:///search?search=Mark%20Duplass"
-    },
-    {
-     "name": "Laura Solon",
-     "category": "Writers",
-     "url": "stremio:///search?search=Laura%20Solon"
-    },
-    {
-     "name": "Jake Szymanski",
-     "category": "Directors",
-     "url": "stremio:///search?search=Jake%20Szymanski"
+     "department": "Directing",
+     "job": "Director",
+     "name": "Kalina Alabrudzińska",
+     "profile_path": null,
+     "id": 2539493
     }
+   ],
+   "director": [
+    "Kalina Alabrudzińska"
    ],
    "behaviorHints": {
-    "defaultVideoId": "tt37593192",
+    "defaultVideoId": "tt39384188",
     "hasScheduledVideos": false
    },
    "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37593192.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39384188.jpg"
+  },
+  {
+   "name": "I Play Rocky",
+   "cast": [
+    "AnnaSophia Robb",
+    "Toby Kebbell",
+    "Matt Dillon"
+   ],
+   "country": "United States",
+   "description": "A eletrizante história verídica de um ator desconhecido com a convicção inabalável de que não estava destinado apenas a escrever Rocky — estava destinado a ser Rocky Balboa. Ouvindo \"não\" a cada tentativa, Sylvester Stallone aposta tudo em si próprio, mantendo-se firme na busca pelo papel principal contra todas as probabilidades.",
+   "director": [
+    "Peter Farrelly"
+   ],
+   "genre": [
+    "Biography",
+    "Drama"
+   ],
+   "imdbRating": "8.1",
+   "released": "2026-11-20T00:00:00.000Z",
+   "writer": [
+    "Peter Gamble"
+   ],
+   "year": "2026",
+   "runtime": "128 min",
+   "trailers": [
+    {
+     "source": "jq5oCjhQtIc",
+     "type": "Trailer"
+    },
+    {
+     "source": "Kpc4o2J28QE",
+     "type": "Trailer"
+    },
+    {
+     "source": "V_g_Ut0jO-0",
+     "type": "Trailer"
+    }
+   ],
+   "background": "https://images.metahub.space/background/medium/tt11995650/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11995650/img",
+   "id": "tt11995650",
+   "genres": [
+    "Drama",
+    "História"
+   ],
+   "releaseInfo": "2026",
+   "trailerStreams": [
+    {
+     "title": "I Play Rocky",
+     "ytId": "jq5oCjhQtIc"
+    },
+    {
+     "title": "I Play Rocky",
+     "ytId": "Kpc4o2J28QE"
+    },
+    {
+     "title": "I Play Rocky",
+     "ytId": "V_g_Ut0jO-0"
+    }
+   ],
+   "links": [
+    {
+     "name": "I Play Rocky",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/i-play-rocky-11995650"
+    },
+    {
+     "name": "Biography",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Biography"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
+    },
+    {
+     "name": "AnnaSophia Robb",
+     "category": "Cast",
+     "url": "stremio:///search?search=AnnaSophia%20Robb"
+    },
+    {
+     "name": "Toby Kebbell",
+     "category": "Cast",
+     "url": "stremio:///search?search=Toby%20Kebbell"
+    },
+    {
+     "name": "Matt Dillon",
+     "category": "Cast",
+     "url": "stremio:///search?search=Matt%20Dillon"
+    },
+    {
+     "name": "Peter Gamble",
+     "category": "Writers",
+     "url": "stremio:///search?search=Peter%20Gamble"
+    },
+    {
+     "name": "Peter Farrelly",
+     "category": "Directors",
+     "url": "stremio:///search?search=Peter%20Farrelly"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt11995650",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt11995650.jpg"
   },
   {
    "name": "Resident Evil",
@@ -882,6 +975,341 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt35538033.jpg"
   },
   {
+   "name": "Bad Day",
+   "cast": [
+    "Cameron Diaz",
+    "Sherry Cola",
+    "Mark Duplass"
+   ],
+   "description": "Nesta comédia protagonizada por Cameron Diaz, Joy é uma mãe solteira que luta para cumprir uma pequena promessa que fez à filha... num dos piores dias da sua vida.",
+   "director": [
+    "Jake Szymanski"
+   ],
+   "genre": [
+    "Action",
+    "Comedy"
+   ],
+   "imdbRating": "5.7",
+   "released": "2026-12-11T00:00:00.000Z",
+   "writer": [
+    "Laura Solon"
+   ],
+   "year": "2026",
+   "runtime": "100 min",
+   "trailers": [
+    {
+     "source": "zHSYXDLH4io",
+     "type": "Trailer"
+    }
+   ],
+   "logo": "https://images.metahub.space/logo/medium/tt37593192/img",
+   "background": "https://images.metahub.space/background/medium/tt37593192/img",
+   "id": "tt37593192",
+   "genres": [
+    "Comédia"
+   ],
+   "releaseInfo": "2026",
+   "trailerStreams": [
+    {
+     "title": "Bad Day",
+     "ytId": "zHSYXDLH4io"
+    }
+   ],
+   "links": [
+    {
+     "name": "Bad Day",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/bad-day-37593192"
+    },
+    {
+     "name": "Action",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
+    },
+    {
+     "name": "Comedy",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
+    },
+    {
+     "name": "Cameron Diaz",
+     "category": "Cast",
+     "url": "stremio:///search?search=Cameron%20Diaz"
+    },
+    {
+     "name": "Sherry Cola",
+     "category": "Cast",
+     "url": "stremio:///search?search=Sherry%20Cola"
+    },
+    {
+     "name": "Mark Duplass",
+     "category": "Cast",
+     "url": "stremio:///search?search=Mark%20Duplass"
+    },
+    {
+     "name": "Laura Solon",
+     "category": "Writers",
+     "url": "stremio:///search?search=Laura%20Solon"
+    },
+    {
+     "name": "Jake Szymanski",
+     "category": "Directors",
+     "url": "stremio:///search?search=Jake%20Szymanski"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt37593192",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37593192.jpg"
+  },
+  {
+   "id": "tt2056785",
+   "logo": "https://live.metahub.space/logo/medium/tt2056785/img",
+   "background": "https://live.metahub.space/background/medium/tt2056785/img",
+   "name": "Wildwood",
+   "description": "Prue e o seu colega de turma Curtis são atraídos para uma floresta mágica proibida, repleta de criaturas encantadas, aliados leais e adversários formidáveis, enquanto embarcam numa missão desesperada para salvar o irmãozinho de Prue, Mac, que foi raptado pelos corvos liderados por uma mulher misteriosa chamada Alexandra.",
+   "genres": [
+    "Animação",
+    "Aventura",
+    "Fantasia"
+   ],
+   "releaseInfo": "2026",
+   "runtime": "132 min",
+   "trailers": [
+    {
+     "source": "bJQGtSeLPII",
+     "type": "Trailer"
+    },
+    {
+     "source": "dtr5JL1zkiM",
+     "type": "Trailer"
+    },
+    {
+     "source": "POneS8h1jyU",
+     "type": "Trailer"
+    }
+   ],
+   "cast": [
+    "Peyton Elizabeth Lee",
+    "Jacob Tremblay",
+    "Carey Mulligan"
+   ],
+   "credits_cast": [
+    {
+     "character": "Prue McKeel (voice)",
+     "name": "Peyton Elizabeth Lee",
+     "profile_path": "/hnEl4HxqGNGHCJ7Y8l3dJ21WHeG.jpg",
+     "id": 1768964
+    },
+    {
+     "character": "Curtis Mehlberg (voice)",
+     "name": "Jacob Tremblay",
+     "profile_path": "/h8CXDp86Y36CUENF4SXJq5ZRTsf.jpg",
+     "id": 1277188
+    },
+    {
+     "character": "Alexandra (voice)",
+     "name": "Carey Mulligan",
+     "profile_path": "/iwVHhqoz5b62FR0SDpZ7wfsuTBI.jpg",
+     "id": 36662
+    },
+    {
+     "character": "Brenden (voice)",
+     "name": "Mahershala Ali",
+     "profile_path": "/9ZmSejm5lnUVY5IJ1iNx2QEjnHb.jpg",
+     "id": 932967
+    },
+    {
+     "character": "Mac McKeel (voice)",
+     "name": "Arthur Knight",
+     "profile_path": null,
+     "id": 6210474
+    },
+    {
+     "character": "The General (voice)",
+     "name": "Angela Bassett",
+     "profile_path": "/tKnuviliyeKNGlo26IU5gIrJAtd.jpg",
+     "id": 9780
+    },
+    {
+     "character": "Septima (voice)",
+     "name": "Awkwafina",
+     "profile_path": "/l5AKkg3H1QhMuXmTTmq1EyjyiRb.jpg",
+     "id": 1625558
+    },
+    {
+     "character": "Mr. McKeel (voice)",
+     "name": "Jake Johnson",
+     "profile_path": "/3UNfW2qZgRkW81neNVfQvaRC92K.jpg",
+     "id": 543505
+    },
+    {
+     "character": "Dmitri (voice)",
+     "name": "Charlie Day",
+     "profile_path": "/c0HNhjChGybnHa4eoLyqO4dDu1j.jpg",
+     "id": 95101
+    },
+    {
+     "character": "Niamh (voice)",
+     "name": "Amandla Stenberg",
+     "profile_path": "/dGqTcwLVoVOqU6Ckp8igV3wD0CW.jpg",
+     "id": 561869
+    }
+   ],
+   "credits_crew": [
+    {
+     "department": "Writing",
+     "job": "Screenplay",
+     "name": "Chris Butler",
+     "profile_path": "/3Gi6tkPagXnoZHQkDmZUtqd2hrx.jpg",
+     "id": 154705
+    },
+    {
+     "department": "Directing",
+     "job": "Director",
+     "name": "Travis Knight",
+     "profile_path": "/5JmhiYsF0H1geSwbX5NtByZuJjC.jpg",
+     "id": 1033661
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Travis Knight",
+     "profile_path": "/5JmhiYsF0H1geSwbX5NtByZuJjC.jpg",
+     "id": 1033661
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Arianne Sutner",
+     "profile_path": "/cj4xb17Rng4CLs5078QWQUJST9z.jpg",
+     "id": 1033662
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Samuel Wilson",
+     "profile_path": null,
+     "id": 2015686
+    }
+   ],
+   "director": [
+    "Travis Knight"
+   ],
+   "language": "English",
+   "country": "United States, United Kingdom",
+   "behaviorHints": {
+    "defaultVideoId": "tt2056785",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt2056785.jpg",
+   "imdbRating": "8.4"
+  },
+  {
+   "name": "Club Kid",
+   "awards": "2 wins & 6 nominations total",
+   "cast": [
+    "Jordan Firstman",
+    "Cara Delevingne",
+    "Kirby Howell-Baptiste"
+   ],
+   "country": "United States",
+   "description": "Um promotor de discotecas de Nova Iorque, dado a noitadas intensas, vê o seu estilo de vida vertiginoso virado do avesso com a chegada do filho de 10 anos que desconhecia ter.",
+   "director": [
+    "Jordan Firstman"
+   ],
+   "genre": [
+    "Comedy",
+    "Drama"
+   ],
+   "imdbRating": "8.1",
+   "released": "2026-11-04T00:00:00.000Z",
+   "writer": [
+    "Jordan Firstman"
+   ],
+   "year": "2026",
+   "runtime": "122 min",
+   "trailers": [
+    {
+     "source": "guKEdb_iRXw",
+     "type": "Trailer"
+    }
+   ],
+   "logo": "https://images.metahub.space/logo/medium/tt38058097/img",
+   "background": "https://images.metahub.space/background/medium/tt38058097/img",
+   "id": "tt38058097",
+   "genres": [
+    "Drama",
+    "Comédia"
+   ],
+   "releaseInfo": "2026",
+   "trailerStreams": [
+    {
+     "title": "Club Kid",
+     "ytId": "guKEdb_iRXw"
+    }
+   ],
+   "links": [
+    {
+     "name": "8.1",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt38058097"
+    },
+    {
+     "name": "Club Kid",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/club-kid-38058097"
+    },
+    {
+     "name": "Comedy",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
+    },
+    {
+     "name": "Jordan Firstman",
+     "category": "Cast",
+     "url": "stremio:///search?search=Jordan%20Firstman"
+    },
+    {
+     "name": "Cara Delevingne",
+     "category": "Cast",
+     "url": "stremio:///search?search=Cara%20Delevingne"
+    },
+    {
+     "name": "Kirby Howell-Baptiste",
+     "category": "Cast",
+     "url": "stremio:///search?search=Kirby%20Howell-Baptiste"
+    },
+    {
+     "name": "Jordan Firstman",
+     "category": "Writers",
+     "url": "stremio:///search?search=Jordan%20Firstman"
+    },
+    {
+     "name": "Jordan Firstman",
+     "category": "Directors",
+     "url": "stremio:///search?search=Jordan%20Firstman"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt38058097",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38058097.jpg"
+  },
+  {
    "name": "Batman Knightfall Part 2: Knightquest",
    "cast": [
     "Jack Griffo",
@@ -988,6 +1416,126 @@
    "type": "movie",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38807532.jpg"
+  },
+  {
+   "name": "Heart of the Beast",
+   "cast": [
+    "Brad Pitt",
+    "J.K. Simmons",
+    "Anna Lambe"
+   ],
+   "country": "United States",
+   "description": "Após um terrível acidente de aviação, o oficial das Forças Especiais James Belmont e o seu cão de combate, Odin, vêem-se perdidos no meio da região selvagem do Alasca. Juntos, são obrigados a travar uma luta brutal pela sobrevivência contra os elementos.",
+   "director": [
+    "David Ayer"
+   ],
+   "genre": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "imdbRating": "7.0",
+   "released": "2026-09-25T00:00:00.000Z",
+   "writer": [
+    "Cameron Alexander"
+   ],
+   "year": "2026",
+   "runtime": "105 min",
+   "trailers": [
+    {
+     "source": "UkMuGKqAux4",
+     "type": "Trailer"
+    },
+    {
+     "source": "bfCgu83suHs",
+     "type": "Trailer"
+    },
+    {
+     "source": "JFQcDFhNh4o",
+     "type": "Trailer"
+    }
+   ],
+   "background": "https://images.metahub.space/background/medium/tt7526136/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7526136/img",
+   "id": "tt7526136",
+   "genres": [
+    "Aventura",
+    "Thriller"
+   ],
+   "releaseInfo": "2026",
+   "trailerStreams": [
+    {
+     "title": "Heart of the Beast",
+     "ytId": "UkMuGKqAux4"
+    },
+    {
+     "title": "Heart of the Beast",
+     "ytId": "bfCgu83suHs"
+    },
+    {
+     "title": "Heart of the Beast",
+     "ytId": "JFQcDFhNh4o"
+    }
+   ],
+   "links": [
+    {
+     "name": "7.2",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt7526136"
+    },
+    {
+     "name": "Heart of the Beast",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/heart-of-the-beast-7526136"
+    },
+    {
+     "name": "Action",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
+    },
+    {
+     "name": "Adventure",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Adventure"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
+    },
+    {
+     "name": "Brad Pitt",
+     "category": "Cast",
+     "url": "stremio:///search?search=Brad%20Pitt"
+    },
+    {
+     "name": "J.K. Simmons",
+     "category": "Cast",
+     "url": "stremio:///search?search=J.K.%20Simmons"
+    },
+    {
+     "name": "Anna Lambe",
+     "category": "Cast",
+     "url": "stremio:///search?search=Anna%20Lambe"
+    },
+    {
+     "name": "Cameron Alexander",
+     "category": "Writers",
+     "url": "stremio:///search?search=Cameron%20Alexander"
+    },
+    {
+     "name": "David Ayer",
+     "category": "Directors",
+     "url": "stremio:///search?search=David%20Ayer"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt7526136",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt7526136.jpg"
   },
   {
    "name": "Paper Tiger",
@@ -1202,7 +1750,7 @@
    "type": "movie",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38354266.jpg",
-   "imdbRating": "7.8"
+   "imdbRating": "7.7"
   },
   {
    "name": "The Only Living Pickpocket in New York",
@@ -1387,228 +1935,6 @@
    "type": "movie",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38884617.jpg"
-  },
-  {
-   "name": "Club Kid",
-   "awards": "2 wins & 6 nominations total",
-   "cast": [
-    "Jordan Firstman",
-    "Cara Delevingne",
-    "Kirby Howell-Baptiste"
-   ],
-   "country": "United States",
-   "description": "Um promotor de discotecas de Nova Iorque, dado a noitadas intensas, vê o seu estilo de vida vertiginoso virado do avesso com a chegada do filho de 10 anos que desconhecia ter.",
-   "director": [
-    "Jordan Firstman"
-   ],
-   "genre": [
-    "Comedy",
-    "Drama"
-   ],
-   "imdbRating": "8.1",
-   "released": "2026-11-04T00:00:00.000Z",
-   "writer": [
-    "Jordan Firstman"
-   ],
-   "year": "2026",
-   "runtime": "122 min",
-   "trailers": [
-    {
-     "source": "guKEdb_iRXw",
-     "type": "Trailer"
-    }
-   ],
-   "logo": "https://images.metahub.space/logo/medium/tt38058097/img",
-   "background": "https://images.metahub.space/background/medium/tt38058097/img",
-   "id": "tt38058097",
-   "genres": [
-    "Drama",
-    "Comédia"
-   ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "Club Kid",
-     "ytId": "guKEdb_iRXw"
-    }
-   ],
-   "links": [
-    {
-     "name": "8.1",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt38058097"
-    },
-    {
-     "name": "Club Kid",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/club-kid-38058097"
-    },
-    {
-     "name": "Comedy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
-    },
-    {
-     "name": "Jordan Firstman",
-     "category": "Cast",
-     "url": "stremio:///search?search=Jordan%20Firstman"
-    },
-    {
-     "name": "Cara Delevingne",
-     "category": "Cast",
-     "url": "stremio:///search?search=Cara%20Delevingne"
-    },
-    {
-     "name": "Kirby Howell-Baptiste",
-     "category": "Cast",
-     "url": "stremio:///search?search=Kirby%20Howell-Baptiste"
-    },
-    {
-     "name": "Jordan Firstman",
-     "category": "Writers",
-     "url": "stremio:///search?search=Jordan%20Firstman"
-    },
-    {
-     "name": "Jordan Firstman",
-     "category": "Directors",
-     "url": "stremio:///search?search=Jordan%20Firstman"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt38058097",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt38058097.jpg"
-  },
-  {
-   "id": "tt34375721",
-   "logo": "https://live.metahub.space/logo/medium/tt34375721/img",
-   "background": "https://live.metahub.space/background/medium/tt34375721/img",
-   "name": "Operation Kabul",
-   "description": "A história de um médico húngaro se entrelaça com a luta sacrificial de soldados e a fuga desesperada de refugiados de uma cidade devastada pela guerra.",
-   "genres": [
-    "Ação",
-    "História",
-    "Drama"
-   ],
-   "releaseInfo": "2025",
-   "runtime": "97 min",
-   "trailers": [
-    {
-     "source": "N7Gu6GUfazA",
-     "type": "Trailer"
-    }
-   ],
-   "cast": [
-    "Gábor Jászberényi",
-    "Blanka Mészáros",
-    "Tamás Borovics"
-   ],
-   "credits_cast": [
-    {
-     "character": "Second Lieutenant Bálint Kerekes",
-     "name": "Gábor Jászberényi",
-     "profile_path": "/pdz8TH37K5cLGRAk65QdFbYJ3Om.jpg",
-     "id": 1711705
-    },
-    {
-     "character": "dr. Eszter Takács",
-     "name": "Blanka Mészáros",
-     "profile_path": "/hvmfrYvoigjmQlGormzogNjgZPI.jpg",
-     "id": 1777648
-    },
-    {
-     "character": "Lieutenant Colonel Péter Herceg",
-     "name": "Tamás Borovics",
-     "profile_path": "/7jyfqKgbyH6hwccllnn2lRrS4Lg.jpg",
-     "id": 1803668
-    },
-    {
-     "character": "Sergeant Petrov",
-     "name": "Dávid Hajmási",
-     "profile_path": "/lFKBapEpRMj7BAWhOHY9FEe7wxt.jpg",
-     "id": 2303715
-    },
-    {
-     "character": "Staff Sergeant Berti",
-     "name": "Gusztáv Dietz",
-     "profile_path": "/cMx6xFt3rKPEIvfUVd0f9zG3f7x.jpg",
-     "id": 3215290
-    },
-    {
-     "character": "Sergeant Zsuzsa Székely",
-     "name": "Nóra Trokán",
-     "profile_path": "/7PcFzlPQZVXRRz40slgpMtV4uPm.jpg",
-     "id": 1439024
-    },
-    {
-     "character": "Erik",
-     "name": "Marton Mathe",
-     "profile_path": "/cscm8NcMoF9inStGqASFX2lKMjJ.jpg",
-     "id": 4276831
-    },
-    {
-     "character": "TBA",
-     "name": "Zsombor Ertl",
-     "profile_path": "/oeGr1CKXK8OoHYoYXkj2X26y9qu.jpg",
-     "id": 2646642
-    },
-    {
-     "character": "Colonel Bodó",
-     "name": "András Stohl",
-     "profile_path": "/q3CCmNFHblL0SzkEChY7AbPB9aH.jpg",
-     "id": 125407
-    },
-    {
-     "character": "TBA",
-     "name": "Szilveszter Pálinkás",
-     "profile_path": "/7aJAhJsai1FQTDh71rV8NJfKTWn.jpg",
-     "id": 5440421
-    }
-   ],
-   "credits_crew": [
-    {
-     "department": "Directing",
-     "job": "Director",
-     "name": "Zsombor Dyga",
-     "profile_path": null,
-     "id": 1044940
-    },
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "Tamás Lajos",
-     "profile_path": "/thRRYQkVa4WAaRBJcvyzJGaZDjN.jpg",
-     "id": 1210160
-    },
-    {
-     "department": "Writing",
-     "job": "Screenplay",
-     "name": "Áron Horvàth",
-     "profile_path": null,
-     "id": 2984948
-    }
-   ],
-   "director": [
-    "Zsombor Dyga"
-   ],
-   "imdbRating": "5.4",
-   "language": "Hungarian",
-   "country": "Hungary",
-   "behaviorHints": {
-    "defaultVideoId": "tt34375721",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt34375721.jpg"
   },
   {
    "name": "Street Fighter",
@@ -1840,375 +2166,6 @@
    "type": "movie",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt15047880.jpg"
-  },
-  {
-   "name": "Coyote vs. Acme",
-   "awards": "1 win total",
-   "cast": [
-    "Will Forte",
-    "Lana Condor",
-    "John Cena"
-   ],
-   "country": "United States",
-   "description": "Após os produtos da Acme falharem repetidamente na sua obstinada busca pelo Bip-Bip, Wile E. Coyote decide contratar um advogado especializado em outdoors para processar a empresa ACME.",
-   "director": [
-    "Dave Green"
-   ],
-   "genre": [
-    "Animation",
-    "Adventure",
-    "Comedy"
-   ],
-   "imdbRating": "7.2",
-   "released": "2026-08-28T00:00:00.000Z",
-   "writer": [
-    "Samy Burch",
-    "James Gunn",
-    "Jeremy Slater"
-   ],
-   "year": "2026",
-   "runtime": "103 min",
-   "trailers": [
-    {
-     "source": "kMsiD1Nky5I",
-     "type": "Trailer"
-    },
-    {
-     "source": "H-43VeYGiPM",
-     "type": "Trailer"
-    }
-   ],
-   "background": "https://images.metahub.space/background/medium/tt1756855/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1756855/img",
-   "id": "tt1756855",
-   "genres": [
-    "Comédia",
-    "Aventura",
-    "Família"
-   ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "Coyote vs. Acme",
-     "ytId": "kMsiD1Nky5I"
-    },
-    {
-     "title": "Coyote vs. Acme",
-     "ytId": "H-43VeYGiPM"
-    }
-   ],
-   "links": [
-    {
-     "name": "7.6",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt1756855"
-    },
-    {
-     "name": "Coyote vs. Acme",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/coyote-vs-acme-1756855"
-    },
-    {
-     "name": "Animation",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Animation"
-    },
-    {
-     "name": "Adventure",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Adventure"
-    },
-    {
-     "name": "Comedy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
-    },
-    {
-     "name": "Will Forte",
-     "category": "Cast",
-     "url": "stremio:///search?search=Will%20Forte"
-    },
-    {
-     "name": "Lana Condor",
-     "category": "Cast",
-     "url": "stremio:///search?search=Lana%20Condor"
-    },
-    {
-     "name": "John Cena",
-     "category": "Cast",
-     "url": "stremio:///search?search=John%20Cena"
-    },
-    {
-     "name": "Samy Burch",
-     "category": "Writers",
-     "url": "stremio:///search?search=Samy%20Burch"
-    },
-    {
-     "name": "James Gunn",
-     "category": "Writers",
-     "url": "stremio:///search?search=James%20Gunn"
-    },
-    {
-     "name": "Jeremy Slater",
-     "category": "Writers",
-     "url": "stremio:///search?search=Jeremy%20Slater"
-    },
-    {
-     "name": "Dave Green",
-     "category": "Directors",
-     "url": "stremio:///search?search=Dave%20Green"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt1756855",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt1756855.jpg"
-  },
-  {
-   "id": "tt34515768",
-   "logo": "https://live.metahub.space/logo/medium/tt34515768/img",
-   "background": "https://live.metahub.space/background/medium/tt34515768/img",
-   "name": "O.M: Operation Mole",
-   "description": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
-   "genres": [
-    "Crime",
-    "Ação",
-    "Thriller"
-   ],
-   "releaseInfo": "2026",
-   "runtime": "178 min",
-   "trailers": [],
-   "cast": [
-    "Dhanush",
-    "Mammootty",
-    "Sai Pallavi"
-   ],
-   "credits_cast": [
-    {
-     "character": "S. Pazhanivel \"Pazhani\" / Thirukumaran \"Thiru\" / Agent D-402",
-     "name": "Dhanush",
-     "profile_path": "/xnGKntkTDURY5mJ0sOVRI3VIDsY.jpg",
-     "id": 550165
-    },
-    {
-     "character": "Burma 'Siya' Karthikeyan",
-     "name": "Mammootty",
-     "profile_path": "/c5ewp9XtDIOwK5QWhwA7TD0GzqO.jpg",
-     "id": 124111
-    },
-    {
-     "character": "ASP Nithya Reddy IPS",
-     "name": "Sai Pallavi",
-     "profile_path": "/qAPdGKUIUEzLibdgVCey7oKvvME.jpg",
-     "id": 1473119
-    },
-    {
-     "character": "Roja",
-     "name": "Sreeleela",
-     "profile_path": "/fHrQFHy9GPII2rGsImbpBg83N3p.jpg",
-     "id": 2476557
-    },
-    {
-     "character": "M. Shanmugam",
-     "name": "Indrans",
-     "profile_path": "/vs5Acy2hJ4dWoM3xRGdnFKdVXzw.jpg",
-     "id": 1061913
-    },
-    {
-     "character": "Abdul Hameed",
-     "name": "Naseeruddin Shah",
-     "profile_path": "/iaRC8eqliA5clpsQ50sITYoNQGG.jpg",
-     "id": 6497
-    },
-    {
-     "character": "Amala",
-     "name": "Renu Desai",
-     "profile_path": "/jP99Q1Mc6QbdlAiiIy9781XRkvG.jpg",
-     "id": 1339560
-    },
-    {
-     "character": "Krishnaiah",
-     "name": "Sanjay Swaroop",
-     "profile_path": "/zVErh5DAZyNbyGoaD5ZLHsKcdal.jpg",
-     "id": 1338658
-    },
-    {
-     "character": "Ganesha",
-     "name": "Prasanna Ramkumar",
-     "profile_path": "/8NZH2yJB3qvnbUckiQvEgJ8KPAN.jpg",
-     "id": 4068715
-    },
-    {
-     "character": "Thandiyappan",
-     "name": "Saravana Kumar",
-     "profile_path": "/av08nng0vpXte2aTzjBbmwHUGrf.jpg",
-     "id": 5201983
-    }
-   ],
-   "credits_crew": [
-    {
-     "department": "Directing",
-     "job": "Director",
-     "name": "Rajkumar Periasamy",
-     "profile_path": "/sQfHZ8FMGfdUbVNrLuE44Nff63b.jpg",
-     "id": 1670825
-    },
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "Dhanush",
-     "profile_path": "/xnGKntkTDURY5mJ0sOVRI3VIDsY.jpg",
-     "id": 550165
-    },
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "Shraddha Agrawal",
-     "profile_path": null,
-     "id": 3261698
-    },
-    {
-     "department": "Production",
-     "job": "Producer",
-     "name": "Azmat Jagmag",
-     "profile_path": null,
-     "id": 5565874
-    }
-   ],
-   "director": [
-    "Rajkumar Periasamy"
-   ],
-   "imdbRating": "8.0",
-   "language": "Tamil, Telugu, Hindi",
-   "country": "India",
-   "behaviorHints": {
-    "defaultVideoId": "tt34515768",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt34515768.jpg"
-  },
-  {
-   "name": "Runner",
-   "cast": [
-    "Alan Ritchson",
-    "Owen Wilson",
-    "Rodrigo Santoro"
-   ],
-   "country": "Australia, United States, United Kingdom",
-   "description": "Um ex-soldado vê-se envolvido numa corrida brutal contra o tempo quando uma entrega médica crucial o torna alvo de um cartel implacável. Com a traição a aproximar-se por todos os lados, ele tem de sobreviver à perseguição e entregar a sua carga antes que uma criança inocente morra.",
-   "director": [
-    "Scott Waugh"
-   ],
-   "genre": [
-    "Action",
-    "Comedy",
-    "Thriller"
-   ],
-   "imdbRating": "6.2",
-   "released": "2026-09-11T00:00:00.000Z",
-   "writer": [
-    "Miles Hubley",
-    "Tommy White"
-   ],
-   "year": "2026",
-   "runtime": "97 min",
-   "trailers": [
-    {
-     "source": "B6Z9MM1LhEA",
-     "type": "Trailer"
-    },
-    {
-     "source": "m8JUmBgHejI",
-     "type": "Trailer"
-    }
-   ],
-   "background": "https://images.metahub.space/background/medium/tt31349844/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31349844/img",
-   "id": "tt31349844",
-   "genres": [
-    "Ação",
-    "Comédia"
-   ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "Runner",
-     "ytId": "B6Z9MM1LhEA"
-    },
-    {
-     "title": "Runner",
-     "ytId": "m8JUmBgHejI"
-    }
-   ],
-   "links": [
-    {
-     "name": "6.6",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt31349844"
-    },
-    {
-     "name": "Runner",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/runner-31349844"
-    },
-    {
-     "name": "Action",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
-    },
-    {
-     "name": "Comedy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
-    },
-    {
-     "name": "Thriller",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Thriller"
-    },
-    {
-     "name": "Alan Ritchson",
-     "category": "Cast",
-     "url": "stremio:///search?search=Alan%20Ritchson"
-    },
-    {
-     "name": "Owen Wilson",
-     "category": "Cast",
-     "url": "stremio:///search?search=Owen%20Wilson"
-    },
-    {
-     "name": "Rodrigo Santoro",
-     "category": "Cast",
-     "url": "stremio:///search?search=Rodrigo%20Santoro"
-    },
-    {
-     "name": "Miles Hubley",
-     "category": "Writers",
-     "url": "stremio:///search?search=Miles%20Hubley"
-    },
-    {
-     "name": "Tommy White",
-     "category": "Writers",
-     "url": "stremio:///search?search=Tommy%20White"
-    },
-    {
-     "name": "Scott Waugh",
-     "category": "Directors",
-     "url": "stremio:///search?search=Scott%20Waugh"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt31349844",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31349844.jpg"
   }
  ]
 }
