@@ -90,7 +90,7 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt26598805.jpg",
-   "imdbRating": "7.4"
+   "imdbRating": "7.3"
   },
   {
    "id": "tt18224594",
@@ -151,71 +151,134 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt18224594.jpg",
-   "imdbRating": "6.5"
+   "imdbRating": "6.6"
   },
   {
-   "name": "Yellowjackets",
+   "id": "tt37433759",
+   "logo": "https://live.metahub.space/logo/medium/tt37433759/img",
+   "background": "https://live.metahub.space/background/medium/tt37433759/img",
+   "name": "TRINITY",
+   "description": "Uma oficial da marinha se envolve com o carismático secretário de defesa, mas descobre que ele pode fazer parte de uma conspiração perigosa.",
+   "genres": [
+    "Drama",
+    "War & Politics",
+    "Crime"
+   ],
+   "releaseInfo": "2026",
+   "status": "Upcoming",
+   "trailers": [],
    "cast": [
-    "Melanie Lynskey",
-    "Sophie Nélisse",
-    "Jasmin Savoy Brown"
+    "Gugu Mbatha-Raw",
+    "Richard Madden",
+    "Marcia Gay Harden"
+   ],
+   "credits_cast": [
+    {
+     "character": "Commander Katherine Decker",
+     "name": "Gugu Mbatha-Raw",
+     "profile_path": "/sHAnv0kw5JHzWBOP7gAezwqgl8J.jpg",
+     "id": 1216606
+    },
+    {
+     "character": "Secretary of Defense Webb Preston",
+     "name": "Richard Madden",
+     "profile_path": "/9QQFfVZ6PLe3WVmOL56wGNOnbGL.jpg",
+     "id": 512991
+    },
+    {
+     "character": "Margaret Vandenburg",
+     "name": "Marcia Gay Harden",
+     "profile_path": "/5vxcHIHABJxqhweAsTiXVOhT4SE.jpg",
+     "id": 4726
+    },
+    {
+     "character": "Lt. Cmdr. Tom Reyes",
+     "name": "J. D. Pardo",
+     "profile_path": "/uS616imhPsa4kt8veloLGQffx6f.jpg",
+     "id": 81391
+    }
+   ],
+   "credits_crew": [],
+   "director": [],
+   "language": "English",
+   "country": "United States",
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37433759.jpg",
+   "imdbRating": "5.1"
+  },
+  {
+   "name": "Dexter: Resurrection",
+   "cast": [
+    "Michael C. Hall",
+    "Uma Thurman",
+    "Ntare Guma Mbaho Mwine"
    ],
    "country": "United States",
-   "description": "Nesta épica série de sobrevivência, acompanhamos uma história de terror com uma equipa de futebol do secundário extremamente, talentosa, que se torna nos (ou não)sortudos sobreviventes de um acidente de avião numa terra remota no norte. A série narra a história de sobrevivência desta equipa, que acabou por sobreviver a estes eventos aterradores. Prepara-te para o que aconteceu 25 anos depois.",
-   "genre": [
-    "Drama",
-    "Horror",
-    "Mystery"
-   ],
-   "imdbRating": "7.6",
-   "released": "2021-11-14T00:00:00.000Z",
+   "description": "Dexter Morgan acorda de um coma e parte para a cidade de Nova Iorque, determinado a encontrar Harrison e corrigir o que ficou por resolver. Mas a chegada de Angel Batista, da polícia de Miami, com várias perguntas faz Dexter perceber que o passado está a apanhar-lhe o rasto, a toda a velocidade.",
+   "imdbRating": "9.0",
+   "released": "2025-07-11T00:00:00.000Z",
    "writer": [
-    "Ashley Lyle",
-    "Bart Nickerson"
+    "Clyde Phillips"
    ],
-   "year": "2021–",
+   "year": "2025–",
+   "runtime": "52 min",
    "status": "Continuing",
-   "director": [],
-   "background": "https://images.metahub.space/background/medium/tt11041332/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11041332/img",
-   "awards": "Nominated for 10 Primetime Emmys. 23 wins & 107 nominations total",
-   "runtime": "57 min",
    "trailers": [
     {
-     "source": "Axx9Qhct49w",
+     "source": "nTOf1FIsBcs",
      "type": "Trailer"
     },
     {
-     "source": "mX22D65TqAs",
+     "source": "84o1Q6fB20k",
      "type": "Trailer"
     }
    ],
-   "id": "tt11041332",
+   "director": [],
+   "genre": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "background": "https://images.metahub.space/background/medium/tt33043892/img",
+   "logo": "https://images.metahub.space/logo/medium/tt33043892/img",
+   "awards": "3 wins & 12 nominations total",
+   "id": "tt33043892",
    "genres": [
+    "Crime",
     "Drama",
     "Mistério"
    ],
-   "releaseInfo": "2021",
+   "releaseInfo": "2025",
    "trailerStreams": [
     {
-     "title": "Yellowjackets",
-     "ytId": "Axx9Qhct49w"
+     "title": "Dexter: Resurrection",
+     "ytId": "nTOf1FIsBcs"
     },
     {
-     "title": "Yellowjackets",
-     "ytId": "mX22D65TqAs"
+     "title": "Dexter: Resurrection",
+     "ytId": "84o1Q6fB20k"
     }
    ],
    "links": [
     {
-     "name": "7.7",
+     "name": "9.0",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt11041332"
+     "url": "https://imdb.com/title/tt33043892"
     },
     {
-     "name": "Yellowjackets",
+     "name": "Dexter: Resurrection",
      "category": "share",
-     "url": "https://www.strem.io/s/series/yellowjackets-11041332"
+     "url": "https://www.strem.io/s/series/dexter-resurrection-33043892"
+    },
+    {
+     "name": "Crime",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Crime"
     },
     {
      "name": "Drama",
@@ -223,39 +286,29 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
     },
     {
-     "name": "Horror",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Horror"
-    },
-    {
      "name": "Mystery",
      "category": "Genres",
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Mystery"
     },
     {
-     "name": "Melanie Lynskey",
+     "name": "Michael C. Hall",
      "category": "Cast",
-     "url": "stremio:///search?search=Melanie%20Lynskey"
+     "url": "stremio:///search?search=Michael%20C.%20Hall"
     },
     {
-     "name": "Sophie Nélisse",
+     "name": "Uma Thurman",
      "category": "Cast",
-     "url": "stremio:///search?search=Sophie%20N%C3%A9lisse"
+     "url": "stremio:///search?search=Uma%20Thurman"
     },
     {
-     "name": "Jasmin Savoy Brown",
+     "name": "Ntare Guma Mbaho Mwine",
      "category": "Cast",
-     "url": "stremio:///search?search=Jasmin%20Savoy%20Brown"
+     "url": "stremio:///search?search=Ntare%20Guma%20Mbaho%20Mwine"
     },
     {
-     "name": "Ashley Lyle",
+     "name": "Clyde Phillips",
      "category": "Writers",
-     "url": "stremio:///search?search=Ashley%20Lyle"
-    },
-    {
-     "name": "Bart Nickerson",
-     "category": "Writers",
-     "url": "stremio:///search?search=Bart%20Nickerson"
+     "url": "stremio:///search?search=Clyde%20Phillips"
     }
    ],
    "behaviorHints": {
@@ -264,7 +317,129 @@
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt11041332.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt33043892.jpg"
+  },
+  {
+   "name": "Hope",
+   "cast": [
+    "Hwang Jung-min",
+    "Zo In-sung",
+    "Hoyeon"
+   ],
+   "country": "South Korea",
+   "description": "Na remota aldeia sul-coreana de Hope Harbor, o chefe da polícia Bum-seok e a agente Sung-ae tentam proteger os habitantes de uma criatura desconhecida que semeia o caos. Com as comunicações cortadas e as equipas de socorro mobilizadas para combater incêndios, a comunidade fica isolada. Entretanto, Sung-ki e um grupo de moradores aventuram-se pelas montanhas à procura da criatura, mas depressa descobrem que passaram de caçadores a presas. À medida que o medo e os mal-entendidos alimentam os conflitos, o que parecia ser uma ameaça local transforma-se numa tragédia de proporções cósmicas.",
+   "director": [
+    "Na Hong-jin"
+   ],
+   "genre": [
+    "Action",
+    "Drama",
+    "Horror"
+   ],
+   "imdbRating": "6.5",
+   "released": "2026-09-09T00:00:00.000Z",
+   "writer": [
+    "Na Hong-jin"
+   ],
+   "year": "2026",
+   "runtime": "157 min",
+   "trailers": [
+    {
+     "source": "OFaJzL83y0Q",
+     "type": "Trailer"
+    },
+    {
+     "source": "R5jcEBVBEbQ",
+     "type": "Trailer"
+    },
+    {
+     "source": "ODnHr2Emnf0",
+     "type": "Trailer"
+    }
+   ],
+   "awards": "2 nominations total",
+   "background": "https://images.metahub.space/background/medium/tt27369017/img",
+   "logo": "https://images.metahub.space/logo/medium/tt27369017/img",
+   "id": "tt27369017",
+   "genres": [
+    "Ficção científica",
+    "Mistério",
+    "Ação"
+   ],
+   "releaseInfo": "2026",
+   "trailerStreams": [
+    {
+     "title": "Hope",
+     "ytId": "OFaJzL83y0Q"
+    },
+    {
+     "title": "Hope",
+     "ytId": "R5jcEBVBEbQ"
+    },
+    {
+     "title": "Hope",
+     "ytId": "ODnHr2Emnf0"
+    }
+   ],
+   "links": [
+    {
+     "name": "6.9",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt27369017"
+    },
+    {
+     "name": "Hope",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/hope-27369017"
+    },
+    {
+     "name": "Action",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
+    },
+    {
+     "name": "Horror",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Horror"
+    },
+    {
+     "name": "Hwang Jung-min",
+     "category": "Cast",
+     "url": "stremio:///search?search=Hwang%20Jung-min"
+    },
+    {
+     "name": "Zo In-sung",
+     "category": "Cast",
+     "url": "stremio:///search?search=Zo%20In-sung"
+    },
+    {
+     "name": "Hoyeon",
+     "category": "Cast",
+     "url": "stremio:///search?search=Hoyeon"
+    },
+    {
+     "name": "Na Hong-jin",
+     "category": "Writers",
+     "url": "stremio:///search?search=Na%20Hong-jin"
+    },
+    {
+     "name": "Na Hong-jin",
+     "category": "Directors",
+     "url": "stremio:///search?search=Na%20Hong-jin"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt27369017",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt27369017.jpg"
   },
   {
    "name": "Avengers: Doomsday",
@@ -402,114 +577,6 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt21357150.jpg"
   },
   {
-   "name": "Dexter: Resurrection",
-   "cast": [
-    "Michael C. Hall",
-    "Uma Thurman",
-    "Ntare Guma Mbaho Mwine"
-   ],
-   "country": "United States",
-   "description": "Dexter Morgan acorda de um coma e parte para a cidade de Nova Iorque, determinado a encontrar Harrison e corrigir o que ficou por resolver. Mas a chegada de Angel Batista, da polícia de Miami, com várias perguntas faz Dexter perceber que o passado está a apanhar-lhe o rasto, a toda a velocidade.",
-   "imdbRating": "9.0",
-   "released": "2025-07-11T00:00:00.000Z",
-   "writer": [
-    "Clyde Phillips"
-   ],
-   "year": "2025–",
-   "runtime": "52 min",
-   "status": "Continuing",
-   "trailers": [
-    {
-     "source": "nTOf1FIsBcs",
-     "type": "Trailer"
-    },
-    {
-     "source": "84o1Q6fB20k",
-     "type": "Trailer"
-    }
-   ],
-   "director": [],
-   "genre": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "background": "https://images.metahub.space/background/medium/tt33043892/img",
-   "logo": "https://images.metahub.space/logo/medium/tt33043892/img",
-   "awards": "3 wins & 12 nominations total",
-   "id": "tt33043892",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mistério"
-   ],
-   "releaseInfo": "2025",
-   "trailerStreams": [
-    {
-     "title": "Dexter: Resurrection",
-     "ytId": "nTOf1FIsBcs"
-    },
-    {
-     "title": "Dexter: Resurrection",
-     "ytId": "84o1Q6fB20k"
-    }
-   ],
-   "links": [
-    {
-     "name": "9.0",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt33043892"
-    },
-    {
-     "name": "Dexter: Resurrection",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/dexter-resurrection-33043892"
-    },
-    {
-     "name": "Crime",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Crime"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
-    },
-    {
-     "name": "Mystery",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Mystery"
-    },
-    {
-     "name": "Michael C. Hall",
-     "category": "Cast",
-     "url": "stremio:///search?search=Michael%20C.%20Hall"
-    },
-    {
-     "name": "Uma Thurman",
-     "category": "Cast",
-     "url": "stremio:///search?search=Uma%20Thurman"
-    },
-    {
-     "name": "Ntare Guma Mbaho Mwine",
-     "category": "Cast",
-     "url": "stremio:///search?search=Ntare%20Guma%20Mbaho%20Mwine"
-    },
-    {
-     "name": "Clyde Phillips",
-     "category": "Writers",
-     "url": "stremio:///search?search=Clyde%20Phillips"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt33043892.jpg"
-  },
-  {
    "id": "tt37960158",
    "logo": "https://live.metahub.space/logo/medium/tt37960158/img",
    "background": "https://live.metahub.space/background/medium/tt37960158/img",
@@ -584,6 +651,106 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37960158.jpg"
+  },
+  {
+   "name": "Widow's Bay",
+   "cast": [
+    "Matthew Rhys",
+    "Kate O&apos;Flynn",
+    "Kevin Carroll"
+   ],
+   "country": "United States",
+   "description": "O Presidente da Câmara de uma cidade de Nova Inglaterra resolve transformá-la no próximo grande destino turístico, apesar de os locais avisarem sobre uma maldição.",
+   "genre": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "imdbRating": "8.0",
+   "released": "2026-04-29T00:00:00.000Z",
+   "writer": [
+    "Katie Dippold"
+   ],
+   "year": "2026–",
+   "trailers": [
+    {
+     "source": "VcpYPxKeGAc",
+     "type": "Trailer"
+    }
+   ],
+   "runtime": "38 min",
+   "status": "Continuing",
+   "director": [],
+   "background": "https://images.metahub.space/background/medium/tt33332385/img",
+   "logo": "https://images.metahub.space/logo/medium/tt33332385/img",
+   "awards": "Won 14 Primetime Emmys. 24 wins & 15 nominations total",
+   "id": "tt33332385",
+   "genres": [
+    "Drama",
+    "Comédia",
+    "Mistério"
+   ],
+   "releaseInfo": "2026",
+   "trailerStreams": [
+    {
+     "title": "Widow's Bay",
+     "ytId": "VcpYPxKeGAc"
+    }
+   ],
+   "links": [
+    {
+     "name": "8.1",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt33332385"
+    },
+    {
+     "name": "Widow's Bay",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/widows-bay-33332385"
+    },
+    {
+     "name": "Horror",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Horror"
+    },
+    {
+     "name": "Mystery",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Mystery"
+    },
+    {
+     "name": "Thriller",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Thriller"
+    },
+    {
+     "name": "Matthew Rhys",
+     "category": "Cast",
+     "url": "stremio:///search?search=Matthew%20Rhys"
+    },
+    {
+     "name": "Kate O&apos;Flynn",
+     "category": "Cast",
+     "url": "stremio:///search?search=Kate%20O%26apos%3BFlynn"
+    },
+    {
+     "name": "Kevin Carroll",
+     "category": "Cast",
+     "url": "stremio:///search?search=Kevin%20Carroll"
+    },
+    {
+     "name": "Katie Dippold",
+     "category": "Writers",
+     "url": "stremio:///search?search=Katie%20Dippold"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt33332385.jpg"
   },
   {
    "name": "Ray Gunn",
@@ -690,308 +857,68 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt18270542.jpg"
   },
   {
-   "name": "Hope",
+   "name": "Yellowjackets",
    "cast": [
-    "Hwang Jung-min",
-    "Zo In-sung",
-    "Hoyeon"
-   ],
-   "country": "South Korea",
-   "description": "Na remota aldeia sul-coreana de Hope Harbor, o chefe da polícia Bum-seok e a agente Sung-ae tentam proteger os habitantes de uma criatura desconhecida que semeia o caos. Com as comunicações cortadas e as equipas de socorro mobilizadas para combater incêndios, a comunidade fica isolada. Entretanto, Sung-ki e um grupo de moradores aventuram-se pelas montanhas à procura da criatura, mas depressa descobrem que passaram de caçadores a presas. À medida que o medo e os mal-entendidos alimentam os conflitos, o que parecia ser uma ameaça local transforma-se numa tragédia de proporções cósmicas.",
-   "director": [
-    "Na Hong-jin"
-   ],
-   "genre": [
-    "Action",
-    "Drama",
-    "Horror"
-   ],
-   "imdbRating": "6.5",
-   "released": "2026-09-09T00:00:00.000Z",
-   "writer": [
-    "Na Hong-jin"
-   ],
-   "year": "2026",
-   "runtime": "157 min",
-   "trailers": [
-    {
-     "source": "OFaJzL83y0Q",
-     "type": "Trailer"
-    },
-    {
-     "source": "R5jcEBVBEbQ",
-     "type": "Trailer"
-    },
-    {
-     "source": "ODnHr2Emnf0",
-     "type": "Trailer"
-    }
-   ],
-   "awards": "2 nominations total",
-   "background": "https://images.metahub.space/background/medium/tt27369017/img",
-   "logo": "https://images.metahub.space/logo/medium/tt27369017/img",
-   "id": "tt27369017",
-   "genres": [
-    "Ficção científica",
-    "Mistério",
-    "Ação"
-   ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "Hope",
-     "ytId": "OFaJzL83y0Q"
-    },
-    {
-     "title": "Hope",
-     "ytId": "R5jcEBVBEbQ"
-    },
-    {
-     "title": "Hope",
-     "ytId": "ODnHr2Emnf0"
-    }
-   ],
-   "links": [
-    {
-     "name": "6.9",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt27369017"
-    },
-    {
-     "name": "Hope",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/hope-27369017"
-    },
-    {
-     "name": "Action",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
-    },
-    {
-     "name": "Horror",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Horror"
-    },
-    {
-     "name": "Hwang Jung-min",
-     "category": "Cast",
-     "url": "stremio:///search?search=Hwang%20Jung-min"
-    },
-    {
-     "name": "Zo In-sung",
-     "category": "Cast",
-     "url": "stremio:///search?search=Zo%20In-sung"
-    },
-    {
-     "name": "Hoyeon",
-     "category": "Cast",
-     "url": "stremio:///search?search=Hoyeon"
-    },
-    {
-     "name": "Na Hong-jin",
-     "category": "Writers",
-     "url": "stremio:///search?search=Na%20Hong-jin"
-    },
-    {
-     "name": "Na Hong-jin",
-     "category": "Directors",
-     "url": "stremio:///search?search=Na%20Hong-jin"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt27369017",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt27369017.jpg"
-  },
-  {
-   "name": "Dune: Part Three",
-   "cast": [
-    "Timothée Chalamet",
-    "Zendaya",
-    "Jason Momoa"
+    "Melanie Lynskey",
+    "Sophie Nélisse",
+    "Jasmin Savoy Brown"
    ],
    "country": "United States",
-   "description": "Na qualidade de Imperador, Paul Atreides debate-se com as consequências da sua ascensão ao poder, enquanto conspirações políticas e uma guerra santa que se estende por toda a galáxia ameaçam o futuro que só ele consegue prever.",
-   "director": [
-    "Denis Villeneuve"
-   ],
+   "description": "Nesta épica série de sobrevivência, acompanhamos uma história de terror com uma equipa de futebol do secundário extremamente, talentosa, que se torna nos (ou não)sortudos sobreviventes de um acidente de avião numa terra remota no norte. A série narra a história de sobrevivência desta equipa, que acabou por sobreviver a estes eventos aterradores. Prepara-te para o que aconteceu 25 anos depois.",
    "genre": [
-    "Action",
-    "Adventure",
-    "Drama"
-   ],
-   "imdbRating": "7.8",
-   "released": "2026-12-18T00:00:00.000Z",
-   "writer": [
-    "Denis Villeneuve",
-    "Brian K. Vaughan",
-    "Frank Herbert"
-   ],
-   "year": "2026",
-   "background": "https://images.metahub.space/background/medium/tt31378509/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31378509/img",
-   "trailers": [
-    {
-     "source": "uJqaGLmZpGo",
-     "type": "Trailer"
-    },
-    {
-     "source": "NdvqHc56lE0",
-     "type": "Trailer"
-    },
-    {
-     "source": "3_9vCamtuPY",
-     "type": "Trailer"
-    }
-   ],
-   "runtime": "151 min",
-   "awards": "1 win & 3 nominations total",
-   "id": "tt31378509",
-   "genres": [
-    "Ficção científica",
-    "Aventura"
-   ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "Dune: Part Three",
-     "ytId": "uJqaGLmZpGo"
-    },
-    {
-     "title": "Dune: Part Three",
-     "ytId": "NdvqHc56lE0"
-    },
-    {
-     "title": "Dune: Part Three",
-     "ytId": "3_9vCamtuPY"
-    }
-   ],
-   "links": [
-    {
-     "name": "Dune: Part Three",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/dune-part-three-31378509"
-    },
-    {
-     "name": "Action",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
-    },
-    {
-     "name": "Adventure",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Adventure"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
-    },
-    {
-     "name": "Timothée Chalamet",
-     "category": "Cast",
-     "url": "stremio:///search?search=Timoth%C3%A9e%20Chalamet"
-    },
-    {
-     "name": "Zendaya",
-     "category": "Cast",
-     "url": "stremio:///search?search=Zendaya"
-    },
-    {
-     "name": "Jason Momoa",
-     "category": "Cast",
-     "url": "stremio:///search?search=Jason%20Momoa"
-    },
-    {
-     "name": "Denis Villeneuve",
-     "category": "Writers",
-     "url": "stremio:///search?search=Denis%20Villeneuve"
-    },
-    {
-     "name": "Brian K. Vaughan",
-     "category": "Writers",
-     "url": "stremio:///search?search=Brian%20K.%20Vaughan"
-    },
-    {
-     "name": "Frank Herbert",
-     "category": "Writers",
-     "url": "stremio:///search?search=Frank%20Herbert"
-    },
-    {
-     "name": "Denis Villeneuve",
-     "category": "Directors",
-     "url": "stremio:///search?search=Denis%20Villeneuve"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt31378509",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31378509.jpg"
-  },
-  {
-   "name": "Furious",
-   "cast": [
-    "Emmy Rossum",
-    "Larissa Campos",
-    "Chloe Carrillo"
-   ],
-   "country": "United States",
-   "description": "A agente do FBI Alice Black está à caça de uma misteriosa e calculista assassina em série. Ambas trilham caminhos distintos em busca de justiça, e à medida que as suas vidas se começam a entrelaçar, a linha entre o certo e o errado torna-se cada vez mais ténue.",
-   "genre": [
-    "Crime",
     "Drama",
-    "Thriller"
+    "Horror",
+    "Mystery"
    ],
-   "imdbRating": "7.8",
-   "released": "2026-07-27T00:00:00.000Z",
+   "imdbRating": "7.6",
+   "released": "2021-11-14T00:00:00.000Z",
    "writer": [
-    "Elizabeth Meriwether"
+    "Ashley Lyle",
+    "Bart Nickerson"
    ],
-   "year": "2026–",
-   "trailers": [
-    {
-     "source": "UBSqPDxmNZs",
-     "type": "Trailer"
-    }
-   ],
-   "director": [],
-   "runtime": "53 min",
+   "year": "2021–",
    "status": "Continuing",
-   "background": "https://images.metahub.space/background/medium/tt36303968/img",
-   "logo": "https://images.metahub.space/logo/medium/tt36303968/img",
-   "id": "tt36303968",
+   "director": [],
+   "background": "https://images.metahub.space/background/medium/tt11041332/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11041332/img",
+   "awards": "Nominated for 10 Primetime Emmys. 23 wins & 107 nominations total",
+   "runtime": "57 min",
+   "trailers": [
+    {
+     "source": "Axx9Qhct49w",
+     "type": "Trailer"
+    },
+    {
+     "source": "mX22D65TqAs",
+     "type": "Trailer"
+    }
+   ],
+   "id": "tt11041332",
    "genres": [
     "Drama",
-    "Crime"
+    "Mistério"
    ],
-   "releaseInfo": "2026",
+   "releaseInfo": "2021",
    "trailerStreams": [
     {
-     "title": "Furious",
-     "ytId": "UBSqPDxmNZs"
+     "title": "Yellowjackets",
+     "ytId": "Axx9Qhct49w"
+    },
+    {
+     "title": "Yellowjackets",
+     "ytId": "mX22D65TqAs"
     }
    ],
    "links": [
     {
-     "name": "Furious",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/furious-36303968"
+     "name": "7.7",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt11041332"
     },
     {
-     "name": "Crime",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Crime"
+     "name": "Yellowjackets",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/yellowjackets-11041332"
     },
     {
      "name": "Drama",
@@ -999,29 +926,39 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
     },
     {
-     "name": "Thriller",
+     "name": "Horror",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Thriller"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Horror"
     },
     {
-     "name": "Emmy Rossum",
+     "name": "Mystery",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Mystery"
+    },
+    {
+     "name": "Melanie Lynskey",
      "category": "Cast",
-     "url": "stremio:///search?search=Emmy%20Rossum"
+     "url": "stremio:///search?search=Melanie%20Lynskey"
     },
     {
-     "name": "Larissa Campos",
+     "name": "Sophie Nélisse",
      "category": "Cast",
-     "url": "stremio:///search?search=Larissa%20Campos"
+     "url": "stremio:///search?search=Sophie%20N%C3%A9lisse"
     },
     {
-     "name": "Chloe Carrillo",
+     "name": "Jasmin Savoy Brown",
      "category": "Cast",
-     "url": "stremio:///search?search=Chloe%20Carrillo"
+     "url": "stremio:///search?search=Jasmin%20Savoy%20Brown"
     },
     {
-     "name": "Elizabeth Meriwether",
+     "name": "Ashley Lyle",
      "category": "Writers",
-     "url": "stremio:///search?search=Elizabeth%20Meriwether"
+     "url": "stremio:///search?search=Ashley%20Lyle"
+    },
+    {
+     "name": "Bart Nickerson",
+     "category": "Writers",
+     "url": "stremio:///search?search=Bart%20Nickerson"
     }
    ],
    "behaviorHints": {
@@ -1030,7 +967,7 @@
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt36303968.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt11041332.jpg"
   }
  ]
 }

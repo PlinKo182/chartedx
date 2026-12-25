@@ -90,7 +90,7 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt26598805.jpg",
-   "imdbRating": "7.4"
+   "imdbRating": "7.3"
   },
   {
    "id": "tt18224594",
@@ -151,120 +151,65 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt18224594.jpg",
-   "imdbRating": "6.5"
+   "imdbRating": "6.6"
   },
   {
-   "name": "Yellowjackets",
-   "cast": [
-    "Melanie Lynskey",
-    "Sophie Nélisse",
-    "Jasmin Savoy Brown"
-   ],
-   "country": "United States",
-   "description": "Nesta épica série de sobrevivência, acompanhamos uma história de terror com uma equipa de futebol do secundário extremamente, talentosa, que se torna nos (ou não)sortudos sobreviventes de um acidente de avião numa terra remota no norte. A série narra a história de sobrevivência desta equipa, que acabou por sobreviver a estes eventos aterradores. Prepara-te para o que aconteceu 25 anos depois.",
-   "genre": [
-    "Drama",
-    "Horror",
-    "Mystery"
-   ],
-   "imdbRating": "7.6",
-   "released": "2021-11-14T00:00:00.000Z",
-   "writer": [
-    "Ashley Lyle",
-    "Bart Nickerson"
-   ],
-   "year": "2021–",
-   "status": "Continuing",
-   "director": [],
-   "background": "https://images.metahub.space/background/medium/tt11041332/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11041332/img",
-   "awards": "Nominated for 10 Primetime Emmys. 23 wins & 107 nominations total",
-   "runtime": "57 min",
-   "trailers": [
-    {
-     "source": "Axx9Qhct49w",
-     "type": "Trailer"
-    },
-    {
-     "source": "mX22D65TqAs",
-     "type": "Trailer"
-    }
-   ],
-   "id": "tt11041332",
+   "id": "tt37433759",
+   "logo": "https://live.metahub.space/logo/medium/tt37433759/img",
+   "background": "https://live.metahub.space/background/medium/tt37433759/img",
+   "name": "TRINITY",
+   "description": "Uma oficial da marinha se envolve com o carismático secretário de defesa, mas descobre que ele pode fazer parte de uma conspiração perigosa.",
    "genres": [
     "Drama",
-    "Mistério"
+    "War & Politics",
+    "Crime"
    ],
-   "releaseInfo": "2021",
-   "trailerStreams": [
+   "releaseInfo": "2026",
+   "status": "Upcoming",
+   "trailers": [],
+   "cast": [
+    "Gugu Mbatha-Raw",
+    "Richard Madden",
+    "Marcia Gay Harden"
+   ],
+   "credits_cast": [
     {
-     "title": "Yellowjackets",
-     "ytId": "Axx9Qhct49w"
+     "character": "Commander Katherine Decker",
+     "name": "Gugu Mbatha-Raw",
+     "profile_path": "/sHAnv0kw5JHzWBOP7gAezwqgl8J.jpg",
+     "id": 1216606
     },
     {
-     "title": "Yellowjackets",
-     "ytId": "mX22D65TqAs"
+     "character": "Secretary of Defense Webb Preston",
+     "name": "Richard Madden",
+     "profile_path": "/9QQFfVZ6PLe3WVmOL56wGNOnbGL.jpg",
+     "id": 512991
+    },
+    {
+     "character": "Margaret Vandenburg",
+     "name": "Marcia Gay Harden",
+     "profile_path": "/5vxcHIHABJxqhweAsTiXVOhT4SE.jpg",
+     "id": 4726
+    },
+    {
+     "character": "Lt. Cmdr. Tom Reyes",
+     "name": "J. D. Pardo",
+     "profile_path": "/uS616imhPsa4kt8veloLGQffx6f.jpg",
+     "id": 81391
     }
    ],
-   "links": [
-    {
-     "name": "7.7",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt11041332"
-    },
-    {
-     "name": "Yellowjackets",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/yellowjackets-11041332"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
-    },
-    {
-     "name": "Horror",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Horror"
-    },
-    {
-     "name": "Mystery",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Mystery"
-    },
-    {
-     "name": "Melanie Lynskey",
-     "category": "Cast",
-     "url": "stremio:///search?search=Melanie%20Lynskey"
-    },
-    {
-     "name": "Sophie Nélisse",
-     "category": "Cast",
-     "url": "stremio:///search?search=Sophie%20N%C3%A9lisse"
-    },
-    {
-     "name": "Jasmin Savoy Brown",
-     "category": "Cast",
-     "url": "stremio:///search?search=Jasmin%20Savoy%20Brown"
-    },
-    {
-     "name": "Ashley Lyle",
-     "category": "Writers",
-     "url": "stremio:///search?search=Ashley%20Lyle"
-    },
-    {
-     "name": "Bart Nickerson",
-     "category": "Writers",
-     "url": "stremio:///search?search=Bart%20Nickerson"
-    }
-   ],
+   "credits_crew": [],
+   "director": [],
+   "language": "English",
+   "country": "United States",
    "behaviorHints": {
     "defaultVideoId": null,
     "hasScheduledVideos": true
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt11041332.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37433759.jpg",
+   "imdbRating": "5.1"
   },
   {
    "name": "Dexter: Resurrection",
@@ -451,99 +396,6 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37960158.jpg"
   },
   {
-   "name": "Furious",
-   "cast": [
-    "Emmy Rossum",
-    "Larissa Campos",
-    "Chloe Carrillo"
-   ],
-   "country": "United States",
-   "description": "A agente do FBI Alice Black está à caça de uma misteriosa e calculista assassina em série. Ambas trilham caminhos distintos em busca de justiça, e à medida que as suas vidas se começam a entrelaçar, a linha entre o certo e o errado torna-se cada vez mais ténue.",
-   "genre": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "imdbRating": "7.8",
-   "released": "2026-07-27T00:00:00.000Z",
-   "writer": [
-    "Elizabeth Meriwether"
-   ],
-   "year": "2026–",
-   "trailers": [
-    {
-     "source": "UBSqPDxmNZs",
-     "type": "Trailer"
-    }
-   ],
-   "director": [],
-   "runtime": "53 min",
-   "status": "Continuing",
-   "background": "https://images.metahub.space/background/medium/tt36303968/img",
-   "logo": "https://images.metahub.space/logo/medium/tt36303968/img",
-   "id": "tt36303968",
-   "genres": [
-    "Drama",
-    "Crime"
-   ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "Furious",
-     "ytId": "UBSqPDxmNZs"
-    }
-   ],
-   "links": [
-    {
-     "name": "Furious",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/furious-36303968"
-    },
-    {
-     "name": "Crime",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Crime"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
-    },
-    {
-     "name": "Thriller",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Thriller"
-    },
-    {
-     "name": "Emmy Rossum",
-     "category": "Cast",
-     "url": "stremio:///search?search=Emmy%20Rossum"
-    },
-    {
-     "name": "Larissa Campos",
-     "category": "Cast",
-     "url": "stremio:///search?search=Larissa%20Campos"
-    },
-    {
-     "name": "Chloe Carrillo",
-     "category": "Cast",
-     "url": "stremio:///search?search=Chloe%20Carrillo"
-    },
-    {
-     "name": "Elizabeth Meriwether",
-     "category": "Writers",
-     "url": "stremio:///search?search=Elizabeth%20Meriwether"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt36303968.jpg"
-  },
-  {
    "name": "Widow's Bay",
    "cast": [
     "Matthew Rhys",
@@ -642,6 +494,119 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt33332385.jpg"
+  },
+  {
+   "name": "Yellowjackets",
+   "cast": [
+    "Melanie Lynskey",
+    "Sophie Nélisse",
+    "Jasmin Savoy Brown"
+   ],
+   "country": "United States",
+   "description": "Nesta épica série de sobrevivência, acompanhamos uma história de terror com uma equipa de futebol do secundário extremamente, talentosa, que se torna nos (ou não)sortudos sobreviventes de um acidente de avião numa terra remota no norte. A série narra a história de sobrevivência desta equipa, que acabou por sobreviver a estes eventos aterradores. Prepara-te para o que aconteceu 25 anos depois.",
+   "genre": [
+    "Drama",
+    "Horror",
+    "Mystery"
+   ],
+   "imdbRating": "7.6",
+   "released": "2021-11-14T00:00:00.000Z",
+   "writer": [
+    "Ashley Lyle",
+    "Bart Nickerson"
+   ],
+   "year": "2021–",
+   "status": "Continuing",
+   "director": [],
+   "background": "https://images.metahub.space/background/medium/tt11041332/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11041332/img",
+   "awards": "Nominated for 10 Primetime Emmys. 23 wins & 107 nominations total",
+   "runtime": "57 min",
+   "trailers": [
+    {
+     "source": "Axx9Qhct49w",
+     "type": "Trailer"
+    },
+    {
+     "source": "mX22D65TqAs",
+     "type": "Trailer"
+    }
+   ],
+   "id": "tt11041332",
+   "genres": [
+    "Drama",
+    "Mistério"
+   ],
+   "releaseInfo": "2021",
+   "trailerStreams": [
+    {
+     "title": "Yellowjackets",
+     "ytId": "Axx9Qhct49w"
+    },
+    {
+     "title": "Yellowjackets",
+     "ytId": "mX22D65TqAs"
+    }
+   ],
+   "links": [
+    {
+     "name": "7.7",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt11041332"
+    },
+    {
+     "name": "Yellowjackets",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/yellowjackets-11041332"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
+    },
+    {
+     "name": "Horror",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Horror"
+    },
+    {
+     "name": "Mystery",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Mystery"
+    },
+    {
+     "name": "Melanie Lynskey",
+     "category": "Cast",
+     "url": "stremio:///search?search=Melanie%20Lynskey"
+    },
+    {
+     "name": "Sophie Nélisse",
+     "category": "Cast",
+     "url": "stremio:///search?search=Sophie%20N%C3%A9lisse"
+    },
+    {
+     "name": "Jasmin Savoy Brown",
+     "category": "Cast",
+     "url": "stremio:///search?search=Jasmin%20Savoy%20Brown"
+    },
+    {
+     "name": "Ashley Lyle",
+     "category": "Writers",
+     "url": "stremio:///search?search=Ashley%20Lyle"
+    },
+    {
+     "name": "Bart Nickerson",
+     "category": "Writers",
+     "url": "stremio:///search?search=Bart%20Nickerson"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt11041332.jpg"
   },
   {
    "name": "From",
@@ -744,120 +709,53 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt9813792.jpg"
   },
   {
-   "id": "tt37433759",
-   "logo": "https://live.metahub.space/logo/medium/tt37433759/img",
-   "background": "https://live.metahub.space/background/medium/tt37433759/img",
-   "name": "TRINITY",
-   "description": "Uma oficial da marinha se envolve com o carismático secretário de defesa, mas descobre que ele pode fazer parte de uma conspiração perigosa.",
-   "genres": [
-    "Drama",
-    "War & Politics",
-    "Crime"
-   ],
-   "releaseInfo": "2026",
-   "status": "Upcoming",
-   "trailers": [],
+   "name": "Furious",
    "cast": [
-    "Gugu Mbatha-Raw",
-    "Richard Madden",
-    "Marcia Gay Harden"
+    "Emmy Rossum",
+    "Larissa Campos",
+    "Chloe Carrillo"
    ],
-   "credits_cast": [
-    {
-     "character": "Commander Katherine Decker",
-     "name": "Gugu Mbatha-Raw",
-     "profile_path": "/sHAnv0kw5JHzWBOP7gAezwqgl8J.jpg",
-     "id": 1216606
-    },
-    {
-     "character": "Secretary of Defense Webb Preston",
-     "name": "Richard Madden",
-     "profile_path": "/9QQFfVZ6PLe3WVmOL56wGNOnbGL.jpg",
-     "id": 512991
-    },
-    {
-     "character": "Margaret Vandenburg",
-     "name": "Marcia Gay Harden",
-     "profile_path": "/5vxcHIHABJxqhweAsTiXVOhT4SE.jpg",
-     "id": 4726
-    },
-    {
-     "character": "Lt. Cmdr. Tom Reyes",
-     "name": "J. D. Pardo",
-     "profile_path": "/uS616imhPsa4kt8veloLGQffx6f.jpg",
-     "id": 81391
-    }
-   ],
-   "credits_crew": [],
-   "director": [],
-   "language": "English",
    "country": "United States",
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37433759.jpg",
-   "imdbRating": "5.1"
-  },
-  {
-   "name": "Sweetpea",
-   "cast": [
-    "Ella Purnell",
-    "Calam Lynch",
-    "Tim Samuels"
-   ],
-   "country": "United Kingdom",
-   "description": "A rapariga que todos ignoram pode muito bem conseguir escapar impune de um homicídio.",
+   "description": "A agente do FBI Alice Black está à caça de uma misteriosa e calculista assassina em série. Ambas trilham caminhos distintos em busca de justiça, e à medida que as suas vidas se começam a entrelaçar, a linha entre o certo e o errado torna-se cada vez mais ténue.",
    "genre": [
-    "Comedy",
     "Crime",
-    "Drama"
+    "Drama",
+    "Thriller"
    ],
-   "imdbRating": "7.2",
-   "released": "2024-10-10T00:00:00.000Z",
-   "year": "2024–",
+   "imdbRating": "7.8",
+   "released": "2026-07-27T00:00:00.000Z",
+   "writer": [
+    "Elizabeth Meriwether"
+   ],
+   "year": "2026–",
    "trailers": [
     {
-     "source": "7-Zb6aYhAsk",
+     "source": "UBSqPDxmNZs",
      "type": "Trailer"
     }
    ],
-   "runtime": "44 min",
-   "status": "Continuing",
    "director": [],
-   "writer": [],
-   "background": "https://images.metahub.space/background/medium/tt11218290/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11218290/img",
-   "awards": "Won 1 BAFTA Award. 2 wins & 5 nominations total",
-   "id": "tt11218290",
+   "runtime": "53 min",
+   "status": "Continuing",
+   "background": "https://images.metahub.space/background/medium/tt36303968/img",
+   "logo": "https://images.metahub.space/logo/medium/tt36303968/img",
+   "id": "tt36303968",
    "genres": [
-    "Comédia",
-    "Drama"
+    "Drama",
+    "Crime"
    ],
-   "releaseInfo": "2024",
+   "releaseInfo": "2026",
    "trailerStreams": [
     {
-     "title": "Sweetpea",
-     "ytId": "7-Zb6aYhAsk"
+     "title": "Furious",
+     "ytId": "UBSqPDxmNZs"
     }
    ],
    "links": [
     {
-     "name": "7.2",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt11218290"
-    },
-    {
-     "name": "Sweetpea",
+     "name": "Furious",
      "category": "share",
-     "url": "https://www.strem.io/s/series/sweetpea-11218290"
-    },
-    {
-     "name": "Comedy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Comedy"
+     "url": "https://www.strem.io/s/series/furious-36303968"
     },
     {
      "name": "Crime",
@@ -870,19 +768,29 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
     },
     {
-     "name": "Ella Purnell",
-     "category": "Cast",
-     "url": "stremio:///search?search=Ella%20Purnell"
+     "name": "Thriller",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Thriller"
     },
     {
-     "name": "Calam Lynch",
+     "name": "Emmy Rossum",
      "category": "Cast",
-     "url": "stremio:///search?search=Calam%20Lynch"
+     "url": "stremio:///search?search=Emmy%20Rossum"
     },
     {
-     "name": "Tim Samuels",
+     "name": "Larissa Campos",
      "category": "Cast",
-     "url": "stremio:///search?search=Tim%20Samuels"
+     "url": "stremio:///search?search=Larissa%20Campos"
+    },
+    {
+     "name": "Chloe Carrillo",
+     "category": "Cast",
+     "url": "stremio:///search?search=Chloe%20Carrillo"
+    },
+    {
+     "name": "Elizabeth Meriwether",
+     "category": "Writers",
+     "url": "stremio:///search?search=Elizabeth%20Meriwether"
     }
    ],
    "behaviorHints": {
@@ -891,7 +799,106 @@
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt11218290.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt36303968.jpg"
+  },
+  {
+   "name": "The Institute",
+   "cast": [
+    "Ben Barnes",
+    "Joe Freeman",
+    "Simone Miller"
+   ],
+   "country": "United States",
+   "description": "Luke Ellis, um adolescente gênio, é sequestrado e desperta no Instituto, um local misterioso onde outras crianças com habilidades extraordinárias estão passando pelo mesmo. Paralelamente, em uma cidade vizinha, o ex-policial Tim Jamieson, atormentado por seu passado, tenta construir uma nova vida. No entanto, a tranquilidade é passageira, já que suas histórias estão predestinadas a colidir com a de Luke.",
+   "genre": [
+    "Horror",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "imdbRating": "6.7",
+   "released": "2025-07-13T00:00:00.000Z",
+   "year": "2025–",
+   "trailers": [
+    {
+     "source": "1BcvAdfyL5Y",
+     "type": "Trailer"
+    }
+   ],
+   "director": [],
+   "writer": [
+    "Benjamin Cavell"
+   ],
+   "runtime": "51 min",
+   "status": "Continuing",
+   "background": "https://images.metahub.space/background/medium/tt10946316/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10946316/img",
+   "awards": "4 nominations total",
+   "id": "tt10946316",
+   "genres": [
+    "Mistério",
+    "Sci-Fi & Fantasy"
+   ],
+   "releaseInfo": "2025",
+   "trailerStreams": [
+    {
+     "title": "The Institute",
+     "ytId": "1BcvAdfyL5Y"
+    }
+   ],
+   "links": [
+    {
+     "name": "6.7",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt10946316"
+    },
+    {
+     "name": "The Institute",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/the-institute-10946316"
+    },
+    {
+     "name": "Horror",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Horror"
+    },
+    {
+     "name": "Sci-Fi",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Sci-Fi"
+    },
+    {
+     "name": "Thriller",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Thriller"
+    },
+    {
+     "name": "Ben Barnes",
+     "category": "Cast",
+     "url": "stremio:///search?search=Ben%20Barnes"
+    },
+    {
+     "name": "Joe Freeman",
+     "category": "Cast",
+     "url": "stremio:///search?search=Joe%20Freeman"
+    },
+    {
+     "name": "Simone Miller",
+     "category": "Cast",
+     "url": "stremio:///search?search=Simone%20Miller"
+    },
+    {
+     "name": "Benjamin Cavell",
+     "category": "Writers",
+     "url": "stremio:///search?search=Benjamin%20Cavell"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt10946316.jpg"
   }
  ]
 }
