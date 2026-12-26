@@ -218,7 +218,7 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt26598805.jpg",
-   "imdbRating": "7.3"
+   "imdbRating": "7.2"
   },
   {
    "name": "Dune",
@@ -899,64 +899,82 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt7631058.jpg"
   },
   {
-   "name": "The Mosquito Bowl",
+   "name": "Nuremberg",
+   "awards": "4 wins & 20 nominations total",
    "cast": [
-    "Nicholas Galitzine",
-    "Bill Skarsgård",
-    "Ray Nicholson"
+    "Rami Malek",
+    "Russell Crowe",
+    "Michael Shannon"
    ],
-   "country": "United States",
-   "description": "Após o ataque a Pearl Harbor, quatro estrelas do futebol americano universitário dos EUA alistam-se nos Fuzileiros, em que descobrem o poder da irmandade e o preço da guerra.",
+   "country": "United States, Hungary",
+   "description": "O psiquiatra americano Douglas Kelley, encarregado de determinar se os prisioneiros nazis estão aptos para serem julgados pelos seus crimes de guerra, vê-se envolvido numa complexa batalha de inteligência com o braço direito de Hitler, Hermann Göring.",
    "director": [
-    "Peter Berg"
+    "James Vanderbilt"
    ],
    "genre": [
+    "Biography",
     "Drama",
-    "History",
-    "War"
+    "History"
    ],
-   "imdbRating": "6.6",
-   "released": null,
+   "imdbRating": "7.3",
+   "released": "2025-11-07T00:00:00.000Z",
    "writer": [
-    "Peter Berg",
-    "Buzz Bissinger",
-    "Mark L. Smith"
+    "James Vanderbilt",
+    "Jack El-Hai"
    ],
-   "year": "2026",
-   "runtime": "128 min",
+   "year": "2025",
+   "runtime": "149 min",
    "trailers": [
     {
-     "source": "F6YDzPfjH4I",
+     "source": "YWlCCVnZ4bo",
      "type": "Trailer"
     },
     {
-     "source": "CPFkLjHfKoc",
+     "source": "kl2V5l7H9mw",
+     "type": "Trailer"
+    },
+    {
+     "source": "WvAy9C-bipY",
      "type": "Trailer"
     }
    ],
-   "logo": "https://images.metahub.space/logo/medium/tt36413910/img",
-   "background": "https://images.metahub.space/background/medium/tt36413910/img",
-   "id": "tt36413910",
+   "background": "https://images.metahub.space/background/medium/tt29567915/img",
+   "logo": "https://images.metahub.space/logo/medium/tt29567915/img",
+   "id": "tt29567915",
    "genres": [
-    "Guerra",
+    "História",
     "Drama"
    ],
-   "releaseInfo": "2026",
+   "releaseInfo": "2025",
    "trailerStreams": [
     {
-     "title": "The Mosquito Bowl",
-     "ytId": "F6YDzPfjH4I"
+     "title": "Nuremberg",
+     "ytId": "YWlCCVnZ4bo"
     },
     {
-     "title": "The Mosquito Bowl",
-     "ytId": "CPFkLjHfKoc"
+     "title": "Nuremberg",
+     "ytId": "kl2V5l7H9mw"
+    },
+    {
+     "title": "Nuremberg",
+     "ytId": "WvAy9C-bipY"
     }
    ],
    "links": [
     {
-     "name": "The Mosquito Bowl",
+     "name": "7.3",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt29567915"
+    },
+    {
+     "name": "Nuremberg",
      "category": "share",
-     "url": "https://www.strem.io/s/movie/the-mosquito-bowl-36413910"
+     "url": "https://www.strem.io/s/movie/nuremberg-29567915"
+    },
+    {
+     "name": "Biography",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Biography"
     },
     {
      "name": "Drama",
@@ -969,146 +987,101 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=History"
     },
     {
-     "name": "War",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=War"
-    },
-    {
-     "name": "Nicholas Galitzine",
+     "name": "Rami Malek",
      "category": "Cast",
-     "url": "stremio:///search?search=Nicholas%20Galitzine"
+     "url": "stremio:///search?search=Rami%20Malek"
     },
     {
-     "name": "Bill Skarsgård",
+     "name": "Russell Crowe",
      "category": "Cast",
-     "url": "stremio:///search?search=Bill%20Skarsg%C3%A5rd"
+     "url": "stremio:///search?search=Russell%20Crowe"
     },
     {
-     "name": "Ray Nicholson",
+     "name": "Michael Shannon",
      "category": "Cast",
-     "url": "stremio:///search?search=Ray%20Nicholson"
+     "url": "stremio:///search?search=Michael%20Shannon"
     },
     {
-     "name": "Peter Berg",
+     "name": "James Vanderbilt",
      "category": "Writers",
-     "url": "stremio:///search?search=Peter%20Berg"
+     "url": "stremio:///search?search=James%20Vanderbilt"
     },
     {
-     "name": "Buzz Bissinger",
+     "name": "Jack El-Hai",
      "category": "Writers",
-     "url": "stremio:///search?search=Buzz%20Bissinger"
+     "url": "stremio:///search?search=Jack%20El-Hai"
     },
     {
-     "name": "Mark L. Smith",
-     "category": "Writers",
-     "url": "stremio:///search?search=Mark%20L.%20Smith"
-    },
-    {
-     "name": "Peter Berg",
+     "name": "James Vanderbilt",
      "category": "Directors",
-     "url": "stremio:///search?search=Peter%20Berg"
+     "url": "stremio:///search?search=James%20Vanderbilt"
     }
    ],
    "behaviorHints": {
-    "defaultVideoId": "tt36413910",
+    "defaultVideoId": "tt29567915",
     "hasScheduledVideos": false
    },
    "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt36413910.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt29567915.jpg"
   },
   {
-   "cast": [
-    "Sara Boustany",
-    "Bella Neuspiel",
-    "Al Sapienza"
-   ],
-   "country": "United States",
-   "description": "Depois que sua iniciação na dança dá errado, um grupo de garotas indisciplinadas de um colégio católico começa a ter visões proféticas que deixam a cidade toda em pânico.",
-   "genre": [
-    "Drama",
-    "Horror",
-    "Thriller"
-   ],
-   "imdbRating": "7.3",
-   "name": "The Body",
-   "released": "2026-11-11T00:00:00.000Z",
-   "writer": [
-    "Quinn Shephard"
-   ],
-   "year": "2026–",
-   "runtime": null,
-   "status": "Upcoming",
-   "trailers": [
-    {
-     "source": "wl7uj7n7DoY",
-     "type": "Trailer"
-    }
-   ],
-   "director": [],
-   "logo": "https://images.metahub.space/logo/medium/tt8014982/img",
-   "background": "https://images.metahub.space/background/medium/tt8014982/img",
-   "id": "tt8014982",
+   "id": "tt37433759",
+   "logo": "https://live.metahub.space/logo/medium/tt37433759/img",
+   "background": "https://live.metahub.space/background/medium/tt37433759/img",
+   "name": "TRINITY",
+   "description": "Uma oficial da marinha se envolve com o carismático secretário de defesa, mas descobre que ele pode fazer parte de uma conspiração perigosa.",
    "genres": [
     "Drama",
-    "Sci-Fi & Fantasy"
+    "War & Politics",
+    "Crime"
    ],
    "releaseInfo": "2026",
-   "trailerStreams": [
+   "status": "Upcoming",
+   "trailers": [],
+   "cast": [
+    "Gugu Mbatha-Raw",
+    "Richard Madden",
+    "Marcia Gay Harden"
+   ],
+   "credits_cast": [
     {
-     "title": "The Body",
-     "ytId": "wl7uj7n7DoY"
+     "character": "Commander Katherine Decker",
+     "name": "Gugu Mbatha-Raw",
+     "profile_path": "/sHAnv0kw5JHzWBOP7gAezwqgl8J.jpg",
+     "id": 1216606
+    },
+    {
+     "character": "Secretary of Defense Webb Preston",
+     "name": "Richard Madden",
+     "profile_path": "/9QQFfVZ6PLe3WVmOL56wGNOnbGL.jpg",
+     "id": 512991
+    },
+    {
+     "character": "Margaret Vandenburg",
+     "name": "Marcia Gay Harden",
+     "profile_path": "/5vxcHIHABJxqhweAsTiXVOhT4SE.jpg",
+     "id": 4726
+    },
+    {
+     "character": "Lt. Cmdr. Tom Reyes",
+     "name": "J. D. Pardo",
+     "profile_path": "/uS616imhPsa4kt8veloLGQffx6f.jpg",
+     "id": 81391
     }
    ],
-   "links": [
-    {
-     "name": "The Body",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/the-body-8014982"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
-    },
-    {
-     "name": "Horror",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Horror"
-    },
-    {
-     "name": "Thriller",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Thriller"
-    },
-    {
-     "name": "Sara Boustany",
-     "category": "Cast",
-     "url": "stremio:///search?search=Sara%20Boustany"
-    },
-    {
-     "name": "Bella Neuspiel",
-     "category": "Cast",
-     "url": "stremio:///search?search=Bella%20Neuspiel"
-    },
-    {
-     "name": "Al Sapienza",
-     "category": "Cast",
-     "url": "stremio:///search?search=Al%20Sapienza"
-    },
-    {
-     "name": "Quinn Shephard",
-     "category": "Writers",
-     "url": "stremio:///search?search=Quinn%20Shephard"
-    }
-   ],
+   "credits_crew": [],
+   "director": [],
+   "language": "English",
+   "country": "United States",
    "behaviorHints": {
     "defaultVideoId": null,
     "hasScheduledVideos": true
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt8014982.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37433759.jpg",
+   "imdbRating": "5.1"
   }
  ]
 }
