@@ -278,7 +278,7 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt44981510.jpg",
-   "imdbRating": "8.9"
+   "imdbRating": "9.0"
   },
   {
    "id": "tt35609216",
@@ -396,81 +396,7 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt35609216.jpg",
-   "imdbRating": "5.4"
-  },
-  {
-   "id": "tt36881756",
-   "logo": "https://live.metahub.space/logo/medium/tt36881756/img",
-   "background": "https://live.metahub.space/background/medium/tt36881756/img",
-   "name": "ted: the animated series",
-   "description": "Depois de dois filmes e uma série que mostrou a dupla nos anos 90, Ted e John voltam em uma animação adulta de Seth MacFarlane. Agora que Ted tem uma família, ele precisa aprender a ser pai sem abrir mão de fazer besteira com o melhor amigo.",
-   "genres": [
-    "Animação",
-    "Comédia"
-   ],
-   "releaseInfo": "2026",
-   "status": "Upcoming",
-   "trailers": [
-    {
-     "source": "5cK2fXepkoU",
-     "type": "Trailer"
-    }
-   ],
-   "cast": [
-    "Seth MacFarlane",
-    "Mark Wahlberg",
-    "Amanda Seyfried"
-   ],
-   "credits_cast": [
-    {
-     "character": "Ted (voice)",
-     "name": "Seth MacFarlane",
-     "profile_path": "/8oQJqM51Z0Qtdb7sE6ZfX1peNCB.jpg",
-     "id": 52139
-    },
-    {
-     "character": "John (voice)",
-     "name": "Mark Wahlberg",
-     "profile_path": "/1Oc3XSLyb8hxmjmlgFENu582Kqw.jpg",
-     "id": 13240
-    },
-    {
-     "character": "Sam (voice)",
-     "name": "Amanda Seyfried",
-     "profile_path": "/gtBUIpZ3dvLpOMIVORxE6sHSyZj.jpg",
-     "id": 71070
-    },
-    {
-     "character": "Tami-Lynn (voice)",
-     "name": "Jessica Barth",
-     "profile_path": "/vQBxmLtlGqT8CuOnBwtzIWdwnNH.jpg",
-     "id": 207150
-    },
-    {
-     "character": "Apollo (voice)",
-     "name": "Kyle Mooney",
-     "profile_path": "/xywmFOt1OkUGa2Ex2YnmjI6gyd7.jpg",
-     "id": 1180698
-    },
-    {
-     "character": "Ruth (voice)",
-     "name": "Liz Richman",
-     "profile_path": "/phMK5pXiZhZzov64ZGHrxpu09XF.jpg",
-     "id": 3855472
-    }
-   ],
-   "credits_crew": [],
-   "director": [],
-   "language": "English",
-   "country": "United States",
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt36881756.jpg",
-   "imdbRating": "6.4"
+   "imdbRating": "5.3"
   },
   {
    "id": "tt36634761",
@@ -580,6 +506,80 @@
    "imdbRating": "6.2"
   },
   {
+   "id": "tt36881756",
+   "logo": "https://live.metahub.space/logo/medium/tt36881756/img",
+   "background": "https://live.metahub.space/background/medium/tt36881756/img",
+   "name": "ted: the animated series",
+   "description": "Depois de dois filmes e uma série que mostrou a dupla nos anos 90, Ted e John voltam em uma animação adulta de Seth MacFarlane. Agora que Ted tem uma família, ele precisa aprender a ser pai sem abrir mão de fazer besteira com o melhor amigo.",
+   "genres": [
+    "Animação",
+    "Comédia"
+   ],
+   "releaseInfo": "2026",
+   "status": "Upcoming",
+   "trailers": [
+    {
+     "source": "5cK2fXepkoU",
+     "type": "Trailer"
+    }
+   ],
+   "cast": [
+    "Seth MacFarlane",
+    "Mark Wahlberg",
+    "Amanda Seyfried"
+   ],
+   "credits_cast": [
+    {
+     "character": "Ted (voice)",
+     "name": "Seth MacFarlane",
+     "profile_path": "/8oQJqM51Z0Qtdb7sE6ZfX1peNCB.jpg",
+     "id": 52139
+    },
+    {
+     "character": "John (voice)",
+     "name": "Mark Wahlberg",
+     "profile_path": "/1Oc3XSLyb8hxmjmlgFENu582Kqw.jpg",
+     "id": 13240
+    },
+    {
+     "character": "Sam (voice)",
+     "name": "Amanda Seyfried",
+     "profile_path": "/gtBUIpZ3dvLpOMIVORxE6sHSyZj.jpg",
+     "id": 71070
+    },
+    {
+     "character": "Tami-Lynn (voice)",
+     "name": "Jessica Barth",
+     "profile_path": "/vQBxmLtlGqT8CuOnBwtzIWdwnNH.jpg",
+     "id": 207150
+    },
+    {
+     "character": "Apollo (voice)",
+     "name": "Kyle Mooney",
+     "profile_path": "/xywmFOt1OkUGa2Ex2YnmjI6gyd7.jpg",
+     "id": 1180698
+    },
+    {
+     "character": "Ruth (voice)",
+     "name": "Liz Richman",
+     "profile_path": "/phMK5pXiZhZzov64ZGHrxpu09XF.jpg",
+     "id": 3855472
+    }
+   ],
+   "credits_crew": [],
+   "director": [],
+   "language": "English",
+   "country": "United States",
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt36881756.jpg",
+   "imdbRating": "6.4"
+  },
+  {
    "id": "tt37316163",
    "logo": "https://live.metahub.space/logo/medium/tt37316163/img",
    "background": "https://live.metahub.space/background/medium/tt37316163/img",
@@ -677,7 +677,7 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37316163.jpg",
-   "imdbRating": "8.8"
+   "imdbRating": "8.5"
   },
   {
    "id": "tt52863109",
@@ -773,43 +773,7 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52863109.jpg",
-   "imdbRating": "6.6"
-  },
-  {
-   "id": "tt51593681",
-   "logo": "https://live.metahub.space/logo/medium/tt51593681/img",
-   "background": "https://live.metahub.space/background/medium/tt51593681/img",
-   "name": "Million Dollar Secret: Mexico",
-   "description": "Nesta competição acirrada, 12 participantes precisam descobrir quem é o milionário escondido entre eles e fugir da eliminação para ficar com o dinheiro e vencer o jogo.",
-   "genres": [
-    "Reality"
-   ],
-   "releaseInfo": "2026",
-   "status": "Continuing",
-   "trailers": [],
-   "cast": [
-    "Adela Micha"
-   ],
-   "credits_cast": [
-    {
-     "character": "Host",
-     "name": "Adela Micha",
-     "profile_path": null,
-     "id": 6719952
-    }
-   ],
-   "credits_crew": [],
-   "director": [],
-   "language": "Spanish",
-   "country": "Mexico",
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt51593681.jpg",
-   "imdbRating": "6.1"
+   "imdbRating": "6.8"
   },
   {
    "id": "tt50591156",
@@ -888,7 +852,44 @@
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50591156.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50591156.jpg",
+   "imdbRating": "8.8"
+  },
+  {
+   "id": "tt51593681",
+   "logo": "https://live.metahub.space/logo/medium/tt51593681/img",
+   "background": "https://live.metahub.space/background/medium/tt51593681/img",
+   "name": "Million Dollar Secret: Mexico",
+   "description": "Nesta competição acirrada, 12 participantes precisam descobrir quem é o milionário escondido entre eles e fugir da eliminação para ficar com o dinheiro e vencer o jogo.",
+   "genres": [
+    "Reality"
+   ],
+   "releaseInfo": "2026",
+   "status": "Continuing",
+   "trailers": [],
+   "cast": [
+    "Adela Micha"
+   ],
+   "credits_cast": [
+    {
+     "character": "Host",
+     "name": "Adela Micha",
+     "profile_path": null,
+     "id": 6719952
+    }
+   ],
+   "credits_crew": [],
+   "director": [],
+   "language": "Spanish",
+   "country": "Mexico",
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt51593681.jpg",
+   "imdbRating": "6.2"
   },
   {
    "id": "tt51206121",
@@ -1129,7 +1130,7 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt39000125.jpg",
-   "imdbRating": "7.3"
+   "imdbRating": "7.2"
   },
   {
    "id": "tt50930548",
@@ -1165,7 +1166,7 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt50930548.jpg",
-   "imdbRating": "8.2"
+   "imdbRating": "7.8"
   },
   {
    "id": "tt38935871",
@@ -1299,7 +1300,7 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt44230388.jpg",
-   "imdbRating": "4.4"
+   "imdbRating": "4.5"
   },
   {
    "id": "tt43659288",
@@ -1349,6 +1350,116 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt43659288.jpg"
+  },
+  {
+   "id": "tt52775166",
+   "logo": "https://live.metahub.space/logo/medium/tt52775166/img",
+   "background": "https://live.metahub.space/background/medium/tt52775166/img",
+   "name": "Found Family",
+   "description": "A high school senior becomes unexpectedly pregnant. Unwilling to let fate dictate her future, she decides to place her baby for adoption so she can pursue the life she originally planned. Determined to find the ideal family herself, she draws interest from a same-sex couple who have not yet come out to their families and a lonely, unmarried social worker searching for a family of her own. But what is truly the best choice for the child?",
+   "genres": [
+    "Família",
+    "Drama"
+   ],
+   "releaseInfo": "2026",
+   "status": "Continuing",
+   "trailers": [],
+   "cast": [
+    "Lego Lee",
+    "Bruce He",
+    "Hsia Yu-chiao"
+   ],
+   "credits_cast": [
+    {
+     "character": "Cai Yaoming",
+     "name": "Lego Lee",
+     "profile_path": "/fLc3PiRJldvAIZa4wpxgxJRpUMP.jpg",
+     "id": 1260583
+    },
+    {
+     "character": "Wang Jiawei",
+     "name": "Bruce He",
+     "profile_path": "/mPMG2NaHAyztwLEXjKfNy45CvG1.jpg",
+     "id": 1568286
+    },
+    {
+     "character": "Fang Yaqi",
+     "name": "Hsia Yu-chiao",
+     "profile_path": "/wCJnxleBCkAZQbgOJWhsDJ7CrNj.jpg",
+     "id": 1200923
+    },
+    {
+     "character": "Lin Zhaomin",
+     "name": "Jue Jun",
+     "profile_path": "/5Am4YTzJBy5R7fFN3VbulKxeubF.jpg",
+     "id": 6063426
+    },
+    {
+     "character": "Xu Chunhai",
+     "name": "JN Yu",
+     "profile_path": "/5de10kF2Bu5cLbRJcU4w707tvCP.jpg",
+     "id": 3168639
+    },
+    {
+     "character": "Chen Jianhua",
+     "name": "Rosen Tsai",
+     "profile_path": "/9JMwB9AGsqndKg47lBNjNZbG3P5.jpg",
+     "id": 3365625
+    },
+    {
+     "character": "Caichen Jinhua",
+     "name": "Mei Zhao-Lin",
+     "profile_path": "/ereJWelph8s7dkZCBBwt9TW47hI.jpg",
+     "id": 1003913
+    },
+    {
+     "character": "Zhou Xinxin",
+     "name": "Hsu Li-ting",
+     "profile_path": "/n9cjn9ax69kHAPozgTkNJBPkL6Y.jpg",
+     "id": 3758806
+    },
+    {
+     "character": "",
+     "name": "Phoebe Huang",
+     "profile_path": "/lUmnnTcWnjzlpO3gMoVAj4RIdfW.jpg",
+     "id": 1873575
+    }
+   ],
+   "credits_crew": [
+    {
+     "department": "Directing",
+     "job": "Director",
+     "name": "Chien-hsin Wu",
+     "profile_path": null,
+     "id": 2275272
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Joy Tsai",
+     "profile_path": null,
+     "id": 3774685
+    },
+    {
+     "department": "Production",
+     "job": "Producer",
+     "name": "Lin Pei-yu",
+     "profile_path": "/tzII2MxbAhDwpiO9D49Skg5mDc3.jpg",
+     "id": 2502775
+    }
+   ],
+   "director": [
+    "Chien-hsin Wu"
+   ],
+   "language": "Min Nan",
+   "country": "Taiwan",
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt52775166.jpg"
   }
  ]
 }

@@ -314,80 +314,124 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt18270542.jpg"
   },
   {
-   "awards": "Nominated for 2 Primetime Emmys. 3 wins & 35 nominations total",
+   "awards": "Nominated for 3 Oscars. 20 wins & 75 nominations total",
    "cast": [
-    "Treat Williams",
-    "Gregory Smith",
-    "Emily VanCamp"
+    "Daniel Radcliffe",
+    "Rupert Grint",
+    "Emma Watson"
    ],
-   "country": "United States",
-   "description": "O Dr. Andrew Brown, um famoso e mundialmente reconhecido neurocirurgião, vive uma confortável existência em Nova Iorque com a sua família - até que o destino lhe leva a sua adorada mulher. A partir daí a sua vida muda para sempre. Depois da morte da mulher, Andy muda-se com a filha ainda pequena e o filho adolescente para uma pequena e afastada cidade, aninhada nas montanhas do Colorado. Um sítio onde os curativos à moda antiga ainda contam mais do que os cirúrgicos, onde as pessoas são agradáveis, onde um coração magoado pode respirar livremente e restabelecer-se. E é o lugar onde Andy se pode tornar no médico - e no pai que a mulher gostaria que ele fosse. Isto tudo se passa numa pequena cidade chamada Everwood.",
-   "director": null,
-   "dvdRelease": null,
+   "country": "United Kingdom, United States",
+   "description": "Harry Potter é um rapaz órfão que vive infeliz com a sua tia e o seu tio, os Dursley. Recebe uma carta a convidá-lo para frequentar Hogwarts, uma escola famosa especializada na formação de jovens feiticeiros. Inicialmente, o tio impede-o de ler a carta, mas pouco depois Harry recebe a visita de Hagrid, o guarda-caça de Hogwarts, que vem buscá-lo para o levar à escola. Harry entra num mundo mágico que nunca imaginou e vive muitas aventuras com os seus novos amigos, Ron Weasley e Hermione Granger.",
+   "director": [
+    "Chris Columbus"
+   ],
+   "dvdRelease": "2012-12-16T00:00:00.000Z",
    "genre": [
-    "Drama"
+    "Adventure",
+    "Family",
+    "Fantasy"
    ],
-   "imdbRating": "7.6",
-   "name": "Everwood",
-   "released": "2002-09-16T00:00:00.000Z",
-   "runtime": "60 min",
-   "status": "Ended",
+   "imdbRating": "7.7",
+   "name": "Harry Potter and the Sorcerer's Stone",
+   "released": "2001-11-16T00:00:00.000Z",
+   "runtime": "152 min",
+   "trailers": [
+    {
+     "source": "l91Km49W9qI",
+     "type": "Trailer"
+    },
+    {
+     "source": "PbdM1db3JbY",
+     "type": "Trailer"
+    }
+   ],
    "writer": [
-    "Greg Berlanti"
+    "J.K. Rowling",
+    "Steve Kloves"
    ],
-   "year": "2002–2006",
-   "logo": "https://images.metahub.space/logo/medium/tt0318883/img",
-   "background": "https://images.metahub.space/background/medium/tt0318883/img",
-   "id": "tt0318883",
+   "year": "2001",
+   "background": "https://images.metahub.space/background/medium/tt0241527/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0241527/img",
+   "id": "tt0241527",
    "genres": [
-    "Drama",
-    "Família"
+    "Aventura",
+    "Fantasia"
    ],
-   "releaseInfo": "2002",
+   "releaseInfo": "2001",
+   "trailerStreams": [
+    {
+     "title": "Harry Potter and the Sorcerer's Stone",
+     "ytId": "l91Km49W9qI"
+    },
+    {
+     "title": "Harry Potter and the Sorcerer's Stone",
+     "ytId": "PbdM1db3JbY"
+    }
+   ],
    "links": [
     {
-     "name": "7.6",
+     "name": "7.7",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt0318883"
+     "url": "https://imdb.com/title/tt0241527"
     },
     {
-     "name": "Everwood",
+     "name": "Harry Potter and the Sorcerer's Stone",
      "category": "share",
-     "url": "https://www.strem.io/s/series/everwood-0318883"
+     "url": "https://www.strem.io/s/movie/harry-potter-and-the-sorcerers-stone-0241527"
     },
     {
-     "name": "Drama",
+     "name": "Adventure",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Adventure"
     },
     {
-     "name": "Treat Williams",
+     "name": "Family",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Family"
+    },
+    {
+     "name": "Fantasy",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Fantasy"
+    },
+    {
+     "name": "Daniel Radcliffe",
      "category": "Cast",
-     "url": "stremio:///search?search=Treat%20Williams"
+     "url": "stremio:///search?search=Daniel%20Radcliffe"
     },
     {
-     "name": "Gregory Smith",
+     "name": "Rupert Grint",
      "category": "Cast",
-     "url": "stremio:///search?search=Gregory%20Smith"
+     "url": "stremio:///search?search=Rupert%20Grint"
     },
     {
-     "name": "Emily VanCamp",
+     "name": "Emma Watson",
      "category": "Cast",
-     "url": "stremio:///search?search=Emily%20VanCamp"
+     "url": "stremio:///search?search=Emma%20Watson"
     },
     {
-     "name": "Greg Berlanti",
+     "name": "J.K. Rowling",
      "category": "Writers",
-     "url": "stremio:///search?search=Greg%20Berlanti"
+     "url": "stremio:///search?search=J.K.%20Rowling"
+    },
+    {
+     "name": "Steve Kloves",
+     "category": "Writers",
+     "url": "stremio:///search?search=Steve%20Kloves"
+    },
+    {
+     "name": "Chris Columbus",
+     "category": "Directors",
+     "url": "stremio:///search?search=Chris%20Columbus"
     }
    ],
    "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
+    "defaultVideoId": "tt0241527",
+    "hasScheduledVideos": false
    },
-   "type": "series",
+   "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0318883.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0241527.jpg"
   },
   {
    "awards": "Won 1 BAFTA Award. 11 wins & 30 nominations total",
@@ -513,6 +557,82 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0314331.jpg"
   },
   {
+   "awards": "Nominated for 2 Primetime Emmys. 3 wins & 35 nominations total",
+   "cast": [
+    "Treat Williams",
+    "Gregory Smith",
+    "Emily VanCamp"
+   ],
+   "country": "United States",
+   "description": "O Dr. Andrew Brown, um famoso e mundialmente reconhecido neurocirurgião, vive uma confortável existência em Nova Iorque com a sua família - até que o destino lhe leva a sua adorada mulher. A partir daí a sua vida muda para sempre. Depois da morte da mulher, Andy muda-se com a filha ainda pequena e o filho adolescente para uma pequena e afastada cidade, aninhada nas montanhas do Colorado. Um sítio onde os curativos à moda antiga ainda contam mais do que os cirúrgicos, onde as pessoas são agradáveis, onde um coração magoado pode respirar livremente e restabelecer-se. E é o lugar onde Andy se pode tornar no médico - e no pai que a mulher gostaria que ele fosse. Isto tudo se passa numa pequena cidade chamada Everwood.",
+   "director": null,
+   "dvdRelease": null,
+   "genre": [
+    "Drama"
+   ],
+   "imdbRating": "7.6",
+   "name": "Everwood",
+   "released": "2002-09-16T00:00:00.000Z",
+   "runtime": "60 min",
+   "status": "Ended",
+   "writer": [
+    "Greg Berlanti"
+   ],
+   "year": "2002–2006",
+   "logo": "https://images.metahub.space/logo/medium/tt0318883/img",
+   "background": "https://images.metahub.space/background/medium/tt0318883/img",
+   "id": "tt0318883",
+   "genres": [
+    "Drama",
+    "Família"
+   ],
+   "releaseInfo": "2002",
+   "links": [
+    {
+     "name": "7.6",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt0318883"
+    },
+    {
+     "name": "Everwood",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/everwood-0318883"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
+    },
+    {
+     "name": "Treat Williams",
+     "category": "Cast",
+     "url": "stremio:///search?search=Treat%20Williams"
+    },
+    {
+     "name": "Gregory Smith",
+     "category": "Cast",
+     "url": "stremio:///search?search=Gregory%20Smith"
+    },
+    {
+     "name": "Emily VanCamp",
+     "category": "Cast",
+     "url": "stremio:///search?search=Emily%20VanCamp"
+    },
+    {
+     "name": "Greg Berlanti",
+     "category": "Writers",
+     "url": "stremio:///search?search=Greg%20Berlanti"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0318883.jpg"
+  },
+  {
    "awards": "Won 1 Primetime Emmy. 9 wins & 35 nominations total",
    "cast": [
     "Fran Drescher",
@@ -619,226 +739,6 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0106080.jpg"
   },
   {
-   "awards": "Nominated for 3 Oscars. 20 wins & 75 nominations total",
-   "cast": [
-    "Daniel Radcliffe",
-    "Rupert Grint",
-    "Emma Watson"
-   ],
-   "country": "United Kingdom, United States",
-   "description": "Harry Potter é um rapaz órfão que vive infeliz com a sua tia e o seu tio, os Dursley. Recebe uma carta a convidá-lo para frequentar Hogwarts, uma escola famosa especializada na formação de jovens feiticeiros. Inicialmente, o tio impede-o de ler a carta, mas pouco depois Harry recebe a visita de Hagrid, o guarda-caça de Hogwarts, que vem buscá-lo para o levar à escola. Harry entra num mundo mágico que nunca imaginou e vive muitas aventuras com os seus novos amigos, Ron Weasley e Hermione Granger.",
-   "director": [
-    "Chris Columbus"
-   ],
-   "dvdRelease": "2012-12-16T00:00:00.000Z",
-   "genre": [
-    "Adventure",
-    "Family",
-    "Fantasy"
-   ],
-   "imdbRating": "7.7",
-   "name": "Harry Potter and the Sorcerer's Stone",
-   "released": "2001-11-16T00:00:00.000Z",
-   "runtime": "152 min",
-   "trailers": [
-    {
-     "source": "l91Km49W9qI",
-     "type": "Trailer"
-    },
-    {
-     "source": "PbdM1db3JbY",
-     "type": "Trailer"
-    }
-   ],
-   "writer": [
-    "J.K. Rowling",
-    "Steve Kloves"
-   ],
-   "year": "2001",
-   "background": "https://images.metahub.space/background/medium/tt0241527/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0241527/img",
-   "id": "tt0241527",
-   "genres": [
-    "Aventura",
-    "Fantasia"
-   ],
-   "releaseInfo": "2001",
-   "trailerStreams": [
-    {
-     "title": "Harry Potter and the Sorcerer's Stone",
-     "ytId": "l91Km49W9qI"
-    },
-    {
-     "title": "Harry Potter and the Sorcerer's Stone",
-     "ytId": "PbdM1db3JbY"
-    }
-   ],
-   "links": [
-    {
-     "name": "7.7",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt0241527"
-    },
-    {
-     "name": "Harry Potter and the Sorcerer's Stone",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/harry-potter-and-the-sorcerers-stone-0241527"
-    },
-    {
-     "name": "Adventure",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Adventure"
-    },
-    {
-     "name": "Family",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Family"
-    },
-    {
-     "name": "Fantasy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Fantasy"
-    },
-    {
-     "name": "Daniel Radcliffe",
-     "category": "Cast",
-     "url": "stremio:///search?search=Daniel%20Radcliffe"
-    },
-    {
-     "name": "Rupert Grint",
-     "category": "Cast",
-     "url": "stremio:///search?search=Rupert%20Grint"
-    },
-    {
-     "name": "Emma Watson",
-     "category": "Cast",
-     "url": "stremio:///search?search=Emma%20Watson"
-    },
-    {
-     "name": "J.K. Rowling",
-     "category": "Writers",
-     "url": "stremio:///search?search=J.K.%20Rowling"
-    },
-    {
-     "name": "Steve Kloves",
-     "category": "Writers",
-     "url": "stremio:///search?search=Steve%20Kloves"
-    },
-    {
-     "name": "Chris Columbus",
-     "category": "Directors",
-     "url": "stremio:///search?search=Chris%20Columbus"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt0241527",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0241527.jpg"
-  },
-  {
-   "name": "The Man with the Bag",
-   "cast": [
-    "Alan Ritchson",
-    "Arnold Schwarzenegger",
-    "Awkwafina"
-   ],
-   "country": "United States",
-   "description": "Depois de o saco mágico do Pai Natal ser roubado, ele recorre à sua lista de crianças malcriadas para encontrar Vance, um ladrão, que o ajudará a recuperá-lo. Juntamente com a sua filha, o próprio Pai Natal e um grupo de inadaptados, Vance terá de realizar o maior roubo da sua vida para salvar o Natal.",
-   "director": [
-    "Adam Shankman"
-   ],
-   "genre": [
-    "Action",
-    "Comedy",
-    "Family"
-   ],
-   "imdbRating": "5.6",
-   "released": "2026-12-02T00:00:00.000Z",
-   "writer": [
-    "Allan Rice"
-   ],
-   "year": "2026",
-   "runtime": "113 min",
-   "trailers": [
-    {
-     "source": "PEVkJHLq4rQ",
-     "type": "Trailer"
-    }
-   ],
-   "logo": "https://images.metahub.space/logo/medium/tt16995302/img",
-   "background": "https://images.metahub.space/background/medium/tt16995302/img",
-   "id": "tt16995302",
-   "genres": [
-    "Família",
-    "Comédia",
-    "Ação"
-   ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "The Man with the Bag",
-     "ytId": "PEVkJHLq4rQ"
-    }
-   ],
-   "links": [
-    {
-     "name": "The Man with the Bag",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/the-man-with-the-bag-16995302"
-    },
-    {
-     "name": "Action",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
-    },
-    {
-     "name": "Comedy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
-    },
-    {
-     "name": "Family",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Family"
-    },
-    {
-     "name": "Alan Ritchson",
-     "category": "Cast",
-     "url": "stremio:///search?search=Alan%20Ritchson"
-    },
-    {
-     "name": "Arnold Schwarzenegger",
-     "category": "Cast",
-     "url": "stremio:///search?search=Arnold%20Schwarzenegger"
-    },
-    {
-     "name": "Awkwafina",
-     "category": "Cast",
-     "url": "stremio:///search?search=Awkwafina"
-    },
-    {
-     "name": "Allan Rice",
-     "category": "Writers",
-     "url": "stremio:///search?search=Allan%20Rice"
-    },
-    {
-     "name": "Adam Shankman",
-     "category": "Directors",
-     "url": "stremio:///search?search=Adam%20Shankman"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt16995302",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt16995302.jpg"
-  },
-  {
    "id": "tt28324464",
    "imdbRating": "7.0",
    "name": "Home Alone 2: Lost in New York",
@@ -854,72 +754,77 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt28324464.jpg"
   },
   {
-   "awards": "Won 1 Oscar. 18 wins & 37 nominations total",
+   "awards": "4 wins & 11 nominations total",
    "cast": [
-    "Jim Carrey",
-    "Taylor Momsen",
-    "Kelley"
+    "Robin Williams",
+    "Kirsten Dunst",
+    "Bonnie Hunt"
    ],
-   "country": "Germany, United States",
-   "description": "Um Grinch (Jim Carrey) que odeia o Natal resolve criar um plano para impedir que os habitantes da pequena cidade de Quemlândia possam comemorar a data festiva. Para tanto, na véspera do grande dia, o Grinch resolve invadir as casas das pessoas e furtivamente roubar delas tudo o que esteja relacionado ao Natal.",
+   "country": "United States",
+   "description": "Em 1969, Alan Parrish descobre um jogo chamado Jumanji. Ao começar a jogar com a sua amiga Sarah, é engolido pelo jogo e Sarah assusta-se, deixando o jogo como estava. Consequentemente, Alan fica preso por 26 anos na selva até que os irmãos Judy e Peter descobrem o jogo e começam a jogar. Alan acaba por ser libertado, juntamente com perigosos animais da selva. Agora, os três têm de convencer Sarah a terminar o jogo antes que tudo seja destruído.",
    "director": [
-    "Ron Howard"
+    "Joe Johnston"
    ],
-   "dvdRelease": "2015-12-01T00:00:00.000Z",
+   "dvdRelease": "2003-09-02T00:00:00.000Z",
    "genre": [
+    "Adventure",
     "Comedy",
-    "Family",
-    "Fantasy"
+    "Family"
    ],
-   "imdbRating": "6.4",
-   "name": "How the Grinch Stole Christmas",
-   "released": "2000-11-17T00:00:00.000Z",
-   "runtime": "105 min",
+   "imdbRating": "7.1",
+   "name": "Jumanji",
+   "released": "1995-12-15T00:00:00.000Z",
+   "runtime": "104 min",
    "trailers": [
     {
-     "source": "UnyPPS1Z-Vs",
+     "source": "veszTagaXik",
      "type": "Trailer"
     },
     {
-     "source": "myTaigPrbsg",
+     "source": "bFPN23BktYA",
      "type": "Trailer"
     }
    ],
    "writer": [
-    "Dr. Seuss",
-    "Jeffrey Price",
-    "Peter S. Seaman"
+    "Jonathan Hensleigh",
+    "Greg Taylor",
+    "Jim Strain"
    ],
-   "year": "2000",
-   "background": "https://images.metahub.space/background/medium/tt0170016/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0170016/img",
-   "id": "tt0170016",
+   "year": "1995",
+   "background": "https://images.metahub.space/background/medium/tt0113497/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0113497/img",
+   "id": "tt0113497",
    "genres": [
-    "Família",
-    "Comédia",
-    "Fantasia"
+    "Aventura",
+    "Fantasia",
+    "Família"
    ],
-   "releaseInfo": "2000",
+   "releaseInfo": "1995",
    "trailerStreams": [
     {
-     "title": "How the Grinch Stole Christmas",
-     "ytId": "UnyPPS1Z-Vs"
+     "title": "Jumanji",
+     "ytId": "veszTagaXik"
     },
     {
-     "title": "How the Grinch Stole Christmas",
-     "ytId": "myTaigPrbsg"
+     "title": "Jumanji",
+     "ytId": "bFPN23BktYA"
     }
    ],
    "links": [
     {
-     "name": "6.4",
+     "name": "7.1",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt0170016"
+     "url": "https://imdb.com/title/tt0113497"
     },
     {
-     "name": "How the Grinch Stole Christmas",
+     "name": "Jumanji",
      "category": "share",
-     "url": "https://www.strem.io/s/movie/how-the-grinch-stole-christmas-0170016"
+     "url": "https://www.strem.io/s/movie/jumanji-0113497"
+    },
+    {
+     "name": "Adventure",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Adventure"
     },
     {
      "name": "Comedy",
@@ -932,53 +837,182 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Family"
     },
     {
-     "name": "Fantasy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Fantasy"
-    },
-    {
-     "name": "Jim Carrey",
+     "name": "Robin Williams",
      "category": "Cast",
-     "url": "stremio:///search?search=Jim%20Carrey"
+     "url": "stremio:///search?search=Robin%20Williams"
     },
     {
-     "name": "Taylor Momsen",
+     "name": "Kirsten Dunst",
      "category": "Cast",
-     "url": "stremio:///search?search=Taylor%20Momsen"
+     "url": "stremio:///search?search=Kirsten%20Dunst"
     },
     {
-     "name": "Kelley",
+     "name": "Bonnie Hunt",
      "category": "Cast",
-     "url": "stremio:///search?search=Kelley"
+     "url": "stremio:///search?search=Bonnie%20Hunt"
     },
     {
-     "name": "Dr. Seuss",
+     "name": "Jonathan Hensleigh",
      "category": "Writers",
-     "url": "stremio:///search?search=Dr.%20Seuss"
+     "url": "stremio:///search?search=Jonathan%20Hensleigh"
     },
     {
-     "name": "Jeffrey Price",
+     "name": "Greg Taylor",
      "category": "Writers",
-     "url": "stremio:///search?search=Jeffrey%20Price"
+     "url": "stremio:///search?search=Greg%20Taylor"
     },
     {
-     "name": "Peter S. Seaman",
+     "name": "Jim Strain",
      "category": "Writers",
-     "url": "stremio:///search?search=Peter%20S.%20Seaman"
+     "url": "stremio:///search?search=Jim%20Strain"
     },
     {
-     "name": "Ron Howard",
+     "name": "Joe Johnston",
      "category": "Directors",
-     "url": "stremio:///search?search=Ron%20Howard"
+     "url": "stremio:///search?search=Joe%20Johnston"
     }
    ],
    "behaviorHints": {
-    "defaultVideoId": "tt0170016",
+    "defaultVideoId": "tt0113497",
     "hasScheduledVideos": false
    },
    "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0170016.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0113497.jpg"
+  },
+  {
+   "name": "Flow",
+   "awards": "Won 1 Oscar. 63 wins & 79 nominations total",
+   "country": "Latvia, Belgium, France",
+   "description": "Um gato solitário, deslocado por uma grande inundação, encontra refúgio num barco com várias espécies. Juntos, enfrentam os desafios da adaptação a um mundo transformado.",
+   "director": [
+    "Gints Zilbalodis"
+   ],
+   "genre": [
+    "Animation",
+    "Adventure",
+    "Family"
+   ],
+   "imdbRating": "7.8",
+   "released": "2025-02-14T00:00:00.000Z",
+   "writer": [
+    "Gints Zilbalodis",
+    "Matiss Kaza",
+    "Ron Dyens"
+   ],
+   "year": "2025",
+   "runtime": "85 min",
+   "trailers": [
+    {
+     "source": "shsVQvHUTxw",
+     "type": "Trailer"
+    },
+    {
+     "source": "ZgZccxuj2RY",
+     "type": "Trailer"
+    },
+    {
+     "source": "82WW9dVbglI",
+     "type": "Trailer"
+    }
+   ],
+   "cast": [
+    "Gints Zilbalodis",
+    "Thomas Oldman",
+    "Alexander David Bobson"
+   ],
+   "background": "https://images.metahub.space/background/medium/tt4772188/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4772188/img",
+   "id": "tt4772188",
+   "genres": [
+    "Aventura",
+    "Animação",
+    "Família"
+   ],
+   "releaseInfo": "2024",
+   "trailerStreams": [
+    {
+     "title": "Flow",
+     "ytId": "shsVQvHUTxw"
+    },
+    {
+     "title": "Flow",
+     "ytId": "ZgZccxuj2RY"
+    },
+    {
+     "title": "Flow",
+     "ytId": "82WW9dVbglI"
+    }
+   ],
+   "links": [
+    {
+     "name": "7.8",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt4772188"
+    },
+    {
+     "name": "Flow",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/flow-4772188"
+    },
+    {
+     "name": "Animation",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Animation"
+    },
+    {
+     "name": "Adventure",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Adventure"
+    },
+    {
+     "name": "Family",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Family"
+    },
+    {
+     "name": "Gints Zilbalodis",
+     "category": "Cast",
+     "url": "stremio:///search?search=Gints%20Zilbalodis"
+    },
+    {
+     "name": "Thomas Oldman",
+     "category": "Cast",
+     "url": "stremio:///search?search=Thomas%20Oldman"
+    },
+    {
+     "name": "Alexander David Bobson",
+     "category": "Cast",
+     "url": "stremio:///search?search=Alexander%20David%20Bobson"
+    },
+    {
+     "name": "Gints Zilbalodis",
+     "category": "Writers",
+     "url": "stremio:///search?search=Gints%20Zilbalodis"
+    },
+    {
+     "name": "Matiss Kaza",
+     "category": "Writers",
+     "url": "stremio:///search?search=Matiss%20Kaza"
+    },
+    {
+     "name": "Ron Dyens",
+     "category": "Writers",
+     "url": "stremio:///search?search=Ron%20Dyens"
+    },
+    {
+     "name": "Gints Zilbalodis",
+     "category": "Directors",
+     "url": "stremio:///search?search=Gints%20Zilbalodis"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt4772188",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt4772188.jpg"
   }
  ]
 }
