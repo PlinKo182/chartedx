@@ -1013,66 +1013,61 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt1924245.jpg"
   },
   {
-   "name": "Laws of Man",
-   "awards": "2 wins & 3 nominations total",
+   "awards": null,
    "cast": [
-    "Dermot Mulroney",
-    "Harvey Keitel",
-    "Keith Carradine"
+    "Clint Eastwood",
+    "Inger Stevens",
+    "Pat Hingle"
    ],
    "country": "United States",
-   "description": "At the dawn of the Cold War, two U.S. marshals pursue a wanted murderer in the deserts of Nevada.",
+   "description": "Quando um homem inocente sobrevive por pouco a um linchamento perpetrado por uma multidão de justiceiros que procuravam justiça para um rancheiro que tinha sido assassinado, regressa como agente da lei, determinado a levar os justiceiros transgressores à justiça.",
    "director": [
-    "Phil Blattenberger"
+    "Ted Post"
    ],
+   "dvdRelease": "2008-09-16T00:00:00.000Z",
    "genre": [
-    "Crime",
     "Drama",
-    "Thriller"
+    "Western"
    ],
-   "imdbRating": "4.6",
-   "released": "2025-01-10T00:00:00.000Z",
-   "writer": [
-    "Phil Blattenberger"
-   ],
-   "year": "2025",
-   "runtime": "91 min",
+   "imdbRating": "7.0",
+   "name": "Hang 'Em High",
+   "released": "1968-07-31T00:00:00.000Z",
+   "runtime": "115 min",
    "trailers": [
     {
-     "source": "M3Jv6hpaYgA",
+     "source": "FtxTu-NTebg",
      "type": "Trailer"
     }
    ],
-   "background": "https://images.metahub.space/background/medium/tt18469390/img",
-   "logo": "https://images.metahub.space/logo/medium/tt18469390/img",
-   "id": "tt18469390",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
+   "writer": [
+    "Leonard Freeman",
+    "Mel Goldberg"
    ],
-   "releaseInfo": "2025",
+   "year": "1968",
+   "background": "https://images.metahub.space/background/medium/tt0061747/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0061747/img",
+   "id": "tt0061747",
+   "genres": [
+    "Faroeste",
+    "Drama"
+   ],
+   "releaseInfo": "1968",
    "trailerStreams": [
     {
-     "title": "Laws of Man",
-     "ytId": "M3Jv6hpaYgA"
+     "title": "Hang 'Em High",
+     "ytId": "FtxTu-NTebg"
     }
    ],
    "links": [
     {
-     "name": "4.6",
+     "name": "7.0",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt18469390"
+     "url": "https://imdb.com/title/tt0061747"
     },
     {
-     "name": "Laws of Man",
+     "name": "Hang 'Em High",
      "category": "share",
-     "url": "https://www.strem.io/s/movie/laws-of-man-18469390"
-    },
-    {
-     "name": "Crime",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Crime"
+     "url": "https://www.strem.io/s/movie/hang-em-high-0061747"
     },
     {
      "name": "Drama",
@@ -1080,43 +1075,48 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
     },
     {
-     "name": "Thriller",
+     "name": "Western",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Thriller"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Western"
     },
     {
-     "name": "Dermot Mulroney",
+     "name": "Clint Eastwood",
      "category": "Cast",
-     "url": "stremio:///search?search=Dermot%20Mulroney"
+     "url": "stremio:///search?search=Clint%20Eastwood"
     },
     {
-     "name": "Harvey Keitel",
+     "name": "Inger Stevens",
      "category": "Cast",
-     "url": "stremio:///search?search=Harvey%20Keitel"
+     "url": "stremio:///search?search=Inger%20Stevens"
     },
     {
-     "name": "Keith Carradine",
+     "name": "Pat Hingle",
      "category": "Cast",
-     "url": "stremio:///search?search=Keith%20Carradine"
+     "url": "stremio:///search?search=Pat%20Hingle"
     },
     {
-     "name": "Phil Blattenberger",
+     "name": "Leonard Freeman",
      "category": "Writers",
-     "url": "stremio:///search?search=Phil%20Blattenberger"
+     "url": "stremio:///search?search=Leonard%20Freeman"
     },
     {
-     "name": "Phil Blattenberger",
+     "name": "Mel Goldberg",
+     "category": "Writers",
+     "url": "stremio:///search?search=Mel%20Goldberg"
+    },
+    {
+     "name": "Ted Post",
      "category": "Directors",
-     "url": "stremio:///search?search=Phil%20Blattenberger"
+     "url": "stremio:///search?search=Ted%20Post"
     }
    ],
    "behaviorHints": {
-    "defaultVideoId": "tt18469390",
+    "defaultVideoId": "tt0061747",
     "hasScheduledVideos": false
    },
    "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt18469390.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0061747.jpg"
   }
  ]
 }
