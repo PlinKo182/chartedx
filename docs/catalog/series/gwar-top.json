@@ -113,61 +113,56 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt8335218.jpg"
   },
   {
-   "name": "For All Mankind",
+   "awards": "Won 6 Primetime Emmys. 34 wins & 26 nominations total",
    "cast": [
-    "Joel Kinnaman",
-    "Michael Dorman",
-    "Wrenn Schmidt"
+    "Scott Grimes",
+    "Damian Lewis",
+    "Ron Livingston"
    ],
-   "country": "United States",
-   "description": "Imagine um mundo onde a corrida ao espaço nunca terminou. Esta emocionante abordagem “e se” destaca as vidas de alto risco dos astronautas da NASA e suas famílias.",
+   "country": "United Kingdom, United States",
+   "description": "Baseado no best-seller de relatos verídicos de Stephen E. Ambrose, Irmãos de Armas conta-nos a história do 506º Regimento da 101ª Divisão Aero-transportada do Exército Americano. Começando com o seu rigoroso treino na Geórgia em 1942, mostra-nos os feitos desta companhia de elite desde o Dia D até à queda da Alemanha Nazi e à sua rendição. Concebida a partir de horas de entrevistas com sobreviventes, bem como de diários e cartas de soldados.",
+   "director": null,
+   "dvdRelease": "2009-03-17T00:00:00.000Z",
    "genre": [
+    "Action",
     "Drama",
-    "Sci-Fi"
+    "History"
    ],
-   "imdbRating": "8.1",
-   "released": "2019-11-01T00:00:00.000Z",
+   "imdbRating": "9.4",
+   "name": "Band of Brothers",
+   "released": "2001-09-09T00:00:00.000Z",
+   "runtime": "594 min",
+   "trailers": [],
    "writer": [
-    "Ronald D. Moore",
-    "Ben Nedivi",
-    "Matt Wolpert"
+    "Tom Hanks",
+    "Steven Spielberg"
    ],
-   "year": "2019–2027",
-   "status": "Continuing",
-   "director": [],
-   "background": "https://images.metahub.space/background/medium/tt7772588/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7772588/img",
-   "runtime": "59 min",
-   "awards": "Won 2 Primetime Emmys. 3 wins & 21 nominations total",
-   "trailers": [
-    {
-     "source": "HZS9M52Bd_w",
-     "type": "Trailer"
-    }
-   ],
-   "id": "tt7772588",
+   "year": "2001",
+   "status": "Ended",
+   "background": "https://images.metahub.space/background/medium/tt0185906/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0185906/img",
+   "id": "tt0185906",
    "genres": [
     "Drama",
-    "Sci-Fi & Fantasy",
     "War & Politics"
    ],
-   "releaseInfo": "2019",
-   "trailerStreams": [
-    {
-     "title": "For All Mankind",
-     "ytId": "HZS9M52Bd_w"
-    }
-   ],
+   "releaseInfo": "2001",
+   "trailerStreams": [],
    "links": [
     {
-     "name": "8.1",
+     "name": "9.4",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt7772588"
+     "url": "https://imdb.com/title/tt0185906"
     },
     {
-     "name": "For All Mankind",
+     "name": "Band of Brothers",
      "category": "share",
-     "url": "https://www.strem.io/s/series/for-all-mankind-7772588"
+     "url": "https://www.strem.io/s/series/band-of-brothers-0185906"
+    },
+    {
+     "name": "Action",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Action"
     },
     {
      "name": "Drama",
@@ -175,39 +170,34 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
     },
     {
-     "name": "Sci-Fi",
+     "name": "History",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Sci-Fi"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=History"
     },
     {
-     "name": "Joel Kinnaman",
+     "name": "Scott Grimes",
      "category": "Cast",
-     "url": "stremio:///search?search=Joel%20Kinnaman"
+     "url": "stremio:///search?search=Scott%20Grimes"
     },
     {
-     "name": "Michael Dorman",
+     "name": "Damian Lewis",
      "category": "Cast",
-     "url": "stremio:///search?search=Michael%20Dorman"
+     "url": "stremio:///search?search=Damian%20Lewis"
     },
     {
-     "name": "Wrenn Schmidt",
+     "name": "Ron Livingston",
      "category": "Cast",
-     "url": "stremio:///search?search=Wrenn%20Schmidt"
+     "url": "stremio:///search?search=Ron%20Livingston"
     },
     {
-     "name": "Ronald D. Moore",
+     "name": "Tom Hanks",
      "category": "Writers",
-     "url": "stremio:///search?search=Ronald%20D.%20Moore"
+     "url": "stremio:///search?search=Tom%20Hanks"
     },
     {
-     "name": "Ben Nedivi",
+     "name": "Steven Spielberg",
      "category": "Writers",
-     "url": "stremio:///search?search=Ben%20Nedivi"
-    },
-    {
-     "name": "Matt Wolpert",
-     "category": "Writers",
-     "url": "stremio:///search?search=Matt%20Wolpert"
+     "url": "stremio:///search?search=Steven%20Spielberg"
     }
    ],
    "behaviorHints": {
@@ -216,65 +206,7 @@
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt7772588.jpg"
-  },
-  {
-   "id": "tt37433759",
-   "logo": "https://live.metahub.space/logo/medium/tt37433759/img",
-   "background": "https://live.metahub.space/background/medium/tt37433759/img",
-   "name": "TRINITY",
-   "description": "Uma oficial da marinha se envolve com o carismático secretário de defesa, mas descobre que ele pode fazer parte de uma conspiração perigosa.",
-   "genres": [
-    "Drama",
-    "War & Politics",
-    "Crime"
-   ],
-   "releaseInfo": "2026",
-   "status": "Upcoming",
-   "trailers": [],
-   "cast": [
-    "Gugu Mbatha-Raw",
-    "Richard Madden",
-    "Marcia Gay Harden"
-   ],
-   "credits_cast": [
-    {
-     "character": "Commander Katherine Decker",
-     "name": "Gugu Mbatha-Raw",
-     "profile_path": "/sHAnv0kw5JHzWBOP7gAezwqgl8J.jpg",
-     "id": 1216606
-    },
-    {
-     "character": "Secretary of Defense Webb Preston",
-     "name": "Richard Madden",
-     "profile_path": "/9QQFfVZ6PLe3WVmOL56wGNOnbGL.jpg",
-     "id": 512991
-    },
-    {
-     "character": "Margaret Vandenburg",
-     "name": "Marcia Gay Harden",
-     "profile_path": "/5vxcHIHABJxqhweAsTiXVOhT4SE.jpg",
-     "id": 4726
-    },
-    {
-     "character": "Lt. Cmdr. Tom Reyes",
-     "name": "J. D. Pardo",
-     "profile_path": "/uS616imhPsa4kt8veloLGQffx6f.jpg",
-     "id": 81391
-    }
-   ],
-   "credits_crew": [],
-   "director": [],
-   "language": "English",
-   "country": "United States",
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37433759.jpg",
-   "imdbRating": "5.1"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0185906.jpg"
   },
   {
    "name": "Vinland Saga",
@@ -378,195 +310,6 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt10233448.jpg"
   },
   {
-   "awards": "Won 6 Primetime Emmys. 34 wins & 26 nominations total",
-   "cast": [
-    "Scott Grimes",
-    "Damian Lewis",
-    "Ron Livingston"
-   ],
-   "country": "United Kingdom, United States",
-   "description": "Baseado no best-seller de relatos verídicos de Stephen E. Ambrose, Irmãos de Armas conta-nos a história do 506º Regimento da 101ª Divisão Aero-transportada do Exército Americano. Começando com o seu rigoroso treino na Geórgia em 1942, mostra-nos os feitos desta companhia de elite desde o Dia D até à queda da Alemanha Nazi e à sua rendição. Concebida a partir de horas de entrevistas com sobreviventes, bem como de diários e cartas de soldados.",
-   "director": null,
-   "dvdRelease": "2009-03-17T00:00:00.000Z",
-   "genre": [
-    "Action",
-    "Drama",
-    "History"
-   ],
-   "imdbRating": "9.4",
-   "name": "Band of Brothers",
-   "released": "2001-09-09T00:00:00.000Z",
-   "runtime": "594 min",
-   "trailers": [],
-   "writer": [
-    "Tom Hanks",
-    "Steven Spielberg"
-   ],
-   "year": "2001",
-   "status": "Ended",
-   "background": "https://images.metahub.space/background/medium/tt0185906/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0185906/img",
-   "id": "tt0185906",
-   "genres": [
-    "Drama",
-    "War & Politics"
-   ],
-   "releaseInfo": "2001",
-   "trailerStreams": [],
-   "links": [
-    {
-     "name": "9.4",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt0185906"
-    },
-    {
-     "name": "Band of Brothers",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/band-of-brothers-0185906"
-    },
-    {
-     "name": "Action",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Action"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
-    },
-    {
-     "name": "History",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=History"
-    },
-    {
-     "name": "Scott Grimes",
-     "category": "Cast",
-     "url": "stremio:///search?search=Scott%20Grimes"
-    },
-    {
-     "name": "Damian Lewis",
-     "category": "Cast",
-     "url": "stremio:///search?search=Damian%20Lewis"
-    },
-    {
-     "name": "Ron Livingston",
-     "category": "Cast",
-     "url": "stremio:///search?search=Ron%20Livingston"
-    },
-    {
-     "name": "Tom Hanks",
-     "category": "Writers",
-     "url": "stremio:///search?search=Tom%20Hanks"
-    },
-    {
-     "name": "Steven Spielberg",
-     "category": "Writers",
-     "url": "stremio:///search?search=Steven%20Spielberg"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0185906.jpg"
-  },
-  {
-   "name": "The Diplomat",
-   "cast": [
-    "Keri Russell",
-    "Rufus Sewell",
-    "David Gyasi"
-   ],
-   "country": "United Kingdom, United States",
-   "description": "Durante uma crise internacional, uma diplomata dos EUA concilia o seu trabalho como embaixadora no Reino Unido com o seu tenso casamento com um político conceituado.",
-   "genre": [
-    "Drama",
-    "Thriller"
-   ],
-   "imdbRating": "8.1",
-   "released": "2023-04-20T00:00:00.000Z",
-   "writer": [
-    "Debora Cahn"
-   ],
-   "year": "2023–",
-   "trailers": [
-    {
-     "source": "lV6sJlBbhPs",
-     "type": "Trailer"
-    }
-   ],
-   "director": [],
-   "runtime": "49 min",
-   "status": "Continuing",
-   "background": "https://images.metahub.space/background/medium/tt17491088/img",
-   "logo": "https://images.metahub.space/logo/medium/tt17491088/img",
-   "awards": "Nominated for 3 Primetime Emmys. 6 wins & 56 nominations total",
-   "id": "tt17491088",
-   "genres": [
-    "Drama",
-    "War & Politics"
-   ],
-   "releaseInfo": "2023",
-   "trailerStreams": [
-    {
-     "title": "The Diplomat",
-     "ytId": "lV6sJlBbhPs"
-    }
-   ],
-   "links": [
-    {
-     "name": "8.0",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt17491088"
-    },
-    {
-     "name": "The Diplomat",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/the-diplomat-17491088"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
-    },
-    {
-     "name": "Thriller",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Thriller"
-    },
-    {
-     "name": "Keri Russell",
-     "category": "Cast",
-     "url": "stremio:///search?search=Keri%20Russell"
-    },
-    {
-     "name": "Rufus Sewell",
-     "category": "Cast",
-     "url": "stremio:///search?search=Rufus%20Sewell"
-    },
-    {
-     "name": "David Gyasi",
-     "category": "Cast",
-     "url": "stremio:///search?search=David%20Gyasi"
-    },
-    {
-     "name": "Debora Cahn",
-     "category": "Writers",
-     "url": "stremio:///search?search=Debora%20Cahn"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt17491088.jpg"
-  },
-  {
    "id": "tt36940475",
    "logo": "https://live.metahub.space/logo/medium/tt36940475/img",
    "background": "https://live.metahub.space/background/medium/tt36940475/img",
@@ -593,6 +336,264 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt36940475.jpg"
+  },
+  {
+   "name": "Rogue Heroes",
+   "cast": [
+    "Connor Swindells",
+    "Jack O'Connell",
+    "Alfie Allen"
+   ],
+   "country": "United Kingdom",
+   "description": "A narrativa dramatizada de como a maior unidade de Forças Especiais do mundo, o SAS, foi formada em circunstâncias extraordinárias nos dias mais sombrios da Segunda Guerra Mundial.",
+   "genre": [
+    "Action",
+    "Drama",
+    "Thriller"
+   ],
+   "imdbRating": "8.2",
+   "released": "2022-10-30T00:00:00.000Z",
+   "year": "2022–2025",
+   "director": null,
+   "writer": [
+    "Steven Knight"
+   ],
+   "status": "Continuing",
+   "background": "https://images.metahub.space/background/medium/tt10405370/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10405370/img",
+   "runtime": "58 min",
+   "trailers": [
+    {
+     "source": "gTWqFccBsgg",
+     "type": "Trailer"
+    }
+   ],
+   "awards": "Nominated for 1 BAFTA Award2 wins & 9 nominations total",
+   "id": "tt10405370",
+   "genres": [
+    "Drama",
+    "War & Politics",
+    "Action & Adventure"
+   ],
+   "releaseInfo": "2022",
+   "trailerStreams": [
+    {
+     "title": "Rogue Heroes",
+     "ytId": "gTWqFccBsgg"
+    }
+   ],
+   "links": [
+    {
+     "name": "8.2",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt10405370"
+    },
+    {
+     "name": "Rogue Heroes",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/rogue-heroes-10405370"
+    },
+    {
+     "name": "Action",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Action"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
+    },
+    {
+     "name": "Thriller",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Thriller"
+    },
+    {
+     "name": "Connor Swindells",
+     "category": "Cast",
+     "url": "stremio:///search?search=Connor%20Swindells"
+    },
+    {
+     "name": "Jack O'Connell",
+     "category": "Cast",
+     "url": "stremio:///search?search=Jack%20O'Connell"
+    },
+    {
+     "name": "Alfie Allen",
+     "category": "Cast",
+     "url": "stremio:///search?search=Alfie%20Allen"
+    },
+    {
+     "name": "Steven Knight",
+     "category": "Writers",
+     "url": "stremio:///search?search=Steven%20Knight"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt10405370.jpg"
+  },
+  {
+   "id": "tt37433759",
+   "logo": "https://live.metahub.space/logo/medium/tt37433759/img",
+   "background": "https://live.metahub.space/background/medium/tt37433759/img",
+   "name": "TRINITY",
+   "description": "Uma oficial da marinha se envolve com o carismático secretário de defesa, mas descobre que ele pode fazer parte de uma conspiração perigosa.",
+   "genres": [
+    "Drama",
+    "War & Politics",
+    "Crime"
+   ],
+   "releaseInfo": "2026",
+   "status": "Upcoming",
+   "trailers": [],
+   "cast": [
+    "Gugu Mbatha-Raw",
+    "Richard Madden",
+    "Marcia Gay Harden"
+   ],
+   "credits_cast": [
+    {
+     "character": "Commander Katherine Decker",
+     "name": "Gugu Mbatha-Raw",
+     "profile_path": "/sHAnv0kw5JHzWBOP7gAezwqgl8J.jpg",
+     "id": 1216606
+    },
+    {
+     "character": "Secretary of Defense Webb Preston",
+     "name": "Richard Madden",
+     "profile_path": "/9QQFfVZ6PLe3WVmOL56wGNOnbGL.jpg",
+     "id": 512991
+    },
+    {
+     "character": "Margaret Vandenburg",
+     "name": "Marcia Gay Harden",
+     "profile_path": "/5vxcHIHABJxqhweAsTiXVOhT4SE.jpg",
+     "id": 4726
+    },
+    {
+     "character": "Lt. Cmdr. Tom Reyes",
+     "name": "J. D. Pardo",
+     "profile_path": "/uS616imhPsa4kt8veloLGQffx6f.jpg",
+     "id": 81391
+    }
+   ],
+   "credits_crew": [],
+   "director": [],
+   "language": "English",
+   "country": "United States",
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37433759.jpg",
+   "imdbRating": "5.1"
+  },
+  {
+   "name": "SEAL Team",
+   "year": "2017–2024",
+   "genre": [
+    "Action",
+    "Drama",
+    "War"
+   ],
+   "released": "2017-09-27T00:00:00.000Z",
+   "writer": [
+    "Benjamin Cavell"
+   ],
+   "cast": [
+    "David Boreanaz",
+    "Neil Brown Jr.",
+    "A.J. Buckley"
+   ],
+   "imdbRating": "7.9",
+   "description": "SEAL TEAM é um novo drama militar que segue as vidas profissionais e pessoais da unidade de elite da Marinha, enquanto estes treinam, delineiam estratégias e executam as missões mais perigosas e exigentes que o país lhes pode pedir. Jason Hayes é o líder respeitado e intenso da equipa Tier One, cuja vida familiar sofreu as consequências de uma vida intensa no cumprimento do dever. A sua equipa inclui o confidente, Ray, o operador mais antigo com quem ele partilha uma estenografia complexa, e Sonny, um soldado leal e excepcional com um passado complicado que ainda combate tendências autodestrutivas.",
+   "country": "United States",
+   "director": [],
+   "status": "Ended",
+   "runtime": "45 min",
+   "background": "https://images.metahub.space/background/medium/tt6473344/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6473344/img",
+   "awards": "Nominated for 2 Primetime Emmys. 3 nominations total",
+   "trailers": [
+    {
+     "source": "3k9o6y-wjMg",
+     "type": "Trailer"
+    }
+   ],
+   "id": "tt6473344",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "War & Politics"
+   ],
+   "releaseInfo": "2017",
+   "trailerStreams": [
+    {
+     "title": "SEAL Team",
+     "ytId": "3k9o6y-wjMg"
+    }
+   ],
+   "links": [
+    {
+     "name": "7.9",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt6473344"
+    },
+    {
+     "name": "SEAL Team",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/seal-team-6473344"
+    },
+    {
+     "name": "Action",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Action"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
+    },
+    {
+     "name": "War",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=War"
+    },
+    {
+     "name": "David Boreanaz",
+     "category": "Cast",
+     "url": "stremio:///search?search=David%20Boreanaz"
+    },
+    {
+     "name": "Neil Brown Jr.",
+     "category": "Cast",
+     "url": "stremio:///search?search=Neil%20Brown%20Jr."
+    },
+    {
+     "name": "A.J. Buckley",
+     "category": "Cast",
+     "url": "stremio:///search?search=A.J.%20Buckley"
+    },
+    {
+     "name": "Benjamin Cavell",
+     "category": "Writers",
+     "url": "stremio:///search?search=Benjamin%20Cavell"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt6473344.jpg"
   },
   {
    "name": "Halo",
@@ -716,60 +717,167 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt2934286.jpg"
   },
   {
-   "name": "SEAL Team",
-   "year": "2017–2024",
-   "genre": [
-    "Action",
-    "Drama",
-    "War"
-   ],
-   "released": "2017-09-27T00:00:00.000Z",
-   "writer": [
-    "Benjamin Cavell"
-   ],
+   "name": "A Small Light",
    "cast": [
-    "David Boreanaz",
-    "Neil Brown Jr.",
-    "A.J. Buckley"
+    "Bel Powley",
+    "Joe Cole",
+    "Amira Casar"
    ],
-   "imdbRating": "7.9",
-   "description": "SEAL TEAM é um novo drama militar que segue as vidas profissionais e pessoais da unidade de elite da Marinha, enquanto estes treinam, delineiam estratégias e executam as missões mais perigosas e exigentes que o país lhes pode pedir. Jason Hayes é o líder respeitado e intenso da equipa Tier One, cuja vida familiar sofreu as consequências de uma vida intensa no cumprimento do dever. A sua equipa inclui o confidente, Ray, o operador mais antigo com quem ele partilha uma estenografia complexa, e Sonny, um soldado leal e excepcional com um passado complicado que ainda combate tendências autodestrutivas.",
    "country": "United States",
-   "director": [],
-   "status": "Ended",
-   "runtime": "45 min",
-   "background": "https://images.metahub.space/background/medium/tt6473344/img",
-   "logo": "https://images.metahub.space/logo/medium/tt6473344/img",
-   "awards": "Nominated for 2 Primetime Emmys. 3 nominations total",
+   "description": "Baseado numa história real, \"Uma Pequena Luz\" acompanha Miep Gies, uma jovem secretária que escondeu Otto Frank e família dos nazis na II Guerra Mundial. Por quase dois anos, Miep e o marido, Jan, protegeram os Frank e outros. Enquanto isso, Miep conservou o emprego, manteve o casamento e assumiu mais responsabilidade do que alguém pode imaginar. \"Uma Pequena Luz\" é a história menos conhecida de como uma comum secretária mostrou coragem extraordinária num dos momentos mais sombrios da história.",
+   "genre": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "imdbRating": "8.4",
+   "released": "2023-05-01T00:00:00.000Z",
+   "year": "2023",
    "trailers": [
     {
-     "source": "3k9o6y-wjMg",
+     "source": "nsuk8ThvnpM",
      "type": "Trailer"
     }
    ],
-   "id": "tt6473344",
+   "runtime": "50 min",
+   "status": "Ended",
+   "director": [],
+   "writer": [
+    "Tony Phelan",
+    "Joan Rater"
+   ],
+   "background": "https://images.metahub.space/background/medium/tt17921714/img",
+   "logo": "https://images.metahub.space/logo/medium/tt17921714/img",
+   "awards": "Nominated for 1 Primetime Emmy. 8 wins & 17 nominations total",
+   "id": "tt17921714",
    "genres": [
-    "Action & Adventure",
     "Drama",
     "War & Politics"
    ],
-   "releaseInfo": "2017",
+   "releaseInfo": "2023",
    "trailerStreams": [
     {
-     "title": "SEAL Team",
-     "ytId": "3k9o6y-wjMg"
+     "title": "A Small Light",
+     "ytId": "nsuk8ThvnpM"
     }
    ],
    "links": [
     {
-     "name": "7.9",
+     "name": "8.4",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt6473344"
+     "url": "https://imdb.com/title/tt17921714"
     },
     {
-     "name": "SEAL Team",
+     "name": "A Small Light",
      "category": "share",
-     "url": "https://www.strem.io/s/series/seal-team-6473344"
+     "url": "https://www.strem.io/s/series/a-small-light-17921714"
+    },
+    {
+     "name": "Biography",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Biography"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
+    },
+    {
+     "name": "History",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=History"
+    },
+    {
+     "name": "Bel Powley",
+     "category": "Cast",
+     "url": "stremio:///search?search=Bel%20Powley"
+    },
+    {
+     "name": "Joe Cole",
+     "category": "Cast",
+     "url": "stremio:///search?search=Joe%20Cole"
+    },
+    {
+     "name": "Amira Casar",
+     "category": "Cast",
+     "url": "stremio:///search?search=Amira%20Casar"
+    },
+    {
+     "name": "Tony Phelan",
+     "category": "Writers",
+     "url": "stremio:///search?search=Tony%20Phelan"
+    },
+    {
+     "name": "Joan Rater",
+     "category": "Writers",
+     "url": "stremio:///search?search=Joan%20Rater"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt17921714.jpg"
+  },
+  {
+   "name": "Six",
+   "year": "2017–2018",
+   "runtime": "45 min",
+   "genre": [
+    "Action",
+    "Drama",
+    "History"
+   ],
+   "released": "2017-01-18T00:00:00.000Z",
+   "director": null,
+   "writer": [
+    "William Broyles Jr.",
+    "David Broyles"
+   ],
+   "cast": [
+    "Barry Sloane",
+    "Kyle Schmid",
+    "Juan Pablo Raba"
+   ],
+   "imdbRating": "7.3",
+   "description": "Uma equipe de elite dos fuzileiros navais americanos com a missão secreta de assassinar um líder do Talibã no Afeganistão vê seus planos se complicarem quando descobrem que um cidadão americano está trabalhando com o inimigo.",
+   "country": "United States",
+   "awards": "2 wins & 2 nominations total",
+   "dvdRelease": null,
+   "status": "Ended",
+   "background": "https://images.metahub.space/background/medium/tt5541338/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5541338/img",
+   "trailers": [
+    {
+     "source": "W5LGXCi-G3w",
+     "type": "Trailer"
+    }
+   ],
+   "id": "tt5541338",
+   "genres": [
+    "War & Politics",
+    "Drama",
+    "Crime"
+   ],
+   "releaseInfo": "2017",
+   "trailerStreams": [
+    {
+     "title": "Six",
+     "ytId": "W5LGXCi-G3w"
+    }
+   ],
+   "links": [
+    {
+     "name": "7.3",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt5541338"
+    },
+    {
+     "name": "Six",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/six-5541338"
     },
     {
      "name": "Action",
@@ -782,29 +890,34 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
     },
     {
-     "name": "War",
+     "name": "History",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=War"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=History"
     },
     {
-     "name": "David Boreanaz",
+     "name": "Barry Sloane",
      "category": "Cast",
-     "url": "stremio:///search?search=David%20Boreanaz"
+     "url": "stremio:///search?search=Barry%20Sloane"
     },
     {
-     "name": "Neil Brown Jr.",
+     "name": "Kyle Schmid",
      "category": "Cast",
-     "url": "stremio:///search?search=Neil%20Brown%20Jr."
+     "url": "stremio:///search?search=Kyle%20Schmid"
     },
     {
-     "name": "A.J. Buckley",
+     "name": "Juan Pablo Raba",
      "category": "Cast",
-     "url": "stremio:///search?search=A.J.%20Buckley"
+     "url": "stremio:///search?search=Juan%20Pablo%20Raba"
     },
     {
-     "name": "Benjamin Cavell",
+     "name": "William Broyles Jr.",
      "category": "Writers",
-     "url": "stremio:///search?search=Benjamin%20Cavell"
+     "url": "stremio:///search?search=William%20Broyles%20Jr."
+    },
+    {
+     "name": "David Broyles",
+     "category": "Writers",
+     "url": "stremio:///search?search=David%20Broyles"
     }
    ],
    "behaviorHints": {
@@ -813,115 +926,7 @@
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt6473344.jpg"
-  },
-  {
-   "cast": [
-    "Ewan McGregor",
-    "Moses Ingram",
-    "Vivien Lyra Blair"
-   ],
-   "country": "United States, Canada",
-   "description": "Durante o reinado do Império, Obi-Wan Kenobi embarca numa missão crucial.",
-   "genre": [
-    "Action",
-    "Adventure",
-    "Sci-Fi"
-   ],
-   "imdbRating": "7.0",
-   "name": "Obi-Wan Kenobi",
-   "released": "2022-05-27T00:00:00.000Z",
-   "year": "2022",
-   "director": [],
-   "writer": [
-    "Joby Harold"
-   ],
-   "background": "https://images.metahub.space/background/medium/tt8466564/img",
-   "status": "Ended",
-   "logo": "https://images.metahub.space/logo/medium/tt8466564/img",
-   "awards": "Nominated for 5 Primetime Emmys. 6 wins & 30 nominations total",
-   "runtime": "44 min",
-   "trailers": [
-    {
-     "source": "3Yh_6_zItPU",
-     "type": "Trailer"
-    },
-    {
-     "source": "TWTfhyvzTx0",
-     "type": "Trailer"
-    }
-   ],
-   "id": "tt8466564",
-   "genres": [
-    "Sci-Fi & Fantasy",
-    "Action & Adventure",
-    "Drama"
-   ],
-   "releaseInfo": "2022",
-   "trailerStreams": [
-    {
-     "title": "Obi-Wan Kenobi",
-     "ytId": "3Yh_6_zItPU"
-    },
-    {
-     "title": "Obi-Wan Kenobi",
-     "ytId": "TWTfhyvzTx0"
-    }
-   ],
-   "links": [
-    {
-     "name": "7.0",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt8466564"
-    },
-    {
-     "name": "Obi-Wan Kenobi",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/obi-wan-kenobi-8466564"
-    },
-    {
-     "name": "Action",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Action"
-    },
-    {
-     "name": "Adventure",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Adventure"
-    },
-    {
-     "name": "Sci-Fi",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Sci-Fi"
-    },
-    {
-     "name": "Ewan McGregor",
-     "category": "Cast",
-     "url": "stremio:///search?search=Ewan%20McGregor"
-    },
-    {
-     "name": "Moses Ingram",
-     "category": "Cast",
-     "url": "stremio:///search?search=Moses%20Ingram"
-    },
-    {
-     "name": "Vivien Lyra Blair",
-     "category": "Cast",
-     "url": "stremio:///search?search=Vivien%20Lyra%20Blair"
-    },
-    {
-     "name": "Joby Harold",
-     "category": "Writers",
-     "url": "stremio:///search?search=Joby%20Harold"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt8466564.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt5541338.jpg"
   }
  ]
 }

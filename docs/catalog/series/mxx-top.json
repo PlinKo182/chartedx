@@ -200,6 +200,24 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0121955.jpg"
   },
   {
+   "cast": [
+    "Dominic McLaughlin",
+    "Arabella Stanton",
+    "Alastair Stout"
+   ],
+   "id": "tt54175899",
+   "type": "series",
+   "name": "Making Magic",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt54175899.jpg",
+   "description": "Série documental de 8 episódios que oferece aos fãs uma visão exclusiva dos bastidores da produção da série original da HBO, Harry Potter e a Pedra Filosofal.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Documentário"
+   ],
+   "imdbRating": "9.2"
+  },
+  {
    "country": "United States",
    "description": "A Época Dourada Americana foi um período de imensa mudança económica. A história começa em 1882 com a jovem Marian Brook, a filha órfã de um general do Sul, que se muda para a casa das suas tias rigidamente convencionais, em Nova Iorque.",
    "genre": [
@@ -372,21 +390,105 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31938062.jpg"
   },
   {
-   "cast": [
-    "Dominic McLaughlin",
-    "Arabella Stanton",
-    "Alastair Stout"
+   "name": "C.B. Strike",
+   "year": "2017–",
+   "genre": [
+    "Crime",
+    "Drama",
+    "Mystery"
    ],
-   "id": "tt54175899",
-   "type": "series",
-   "name": "Making Magic",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt54175899.jpg",
-   "description": "Série documental de 8 episódios que oferece aos fãs uma visão exclusiva dos bastidores da produção da série original da HBO, Harry Potter e a Pedra Filosofal.",
-   "releaseInfo": "2026",
+   "released": "2018-06-01T00:00:00.000Z",
+   "cast": [
+    "Tom Burke",
+    "Holliday Grainger",
+    "Kerr Logan"
+   ],
+   "imdbRating": "8.0",
+   "description": "A história centra-se em Cormoran Strike, que perdeu parte da perna direita no Afeganistão e regressou da guerra para abrir uma firma de detectives.",
+   "country": "United Kingdom",
+   "runtime": "58 min",
+   "director": [],
+   "writer": [],
+   "status": "Continuing",
+   "background": "https://images.metahub.space/background/medium/tt4276618/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4276618/img",
+   "trailers": [
+    {
+     "source": "tM8TECB9GAk",
+     "type": "Trailer"
+    },
+    {
+     "source": "IVrOvY-APH8",
+     "type": "Trailer"
+    }
+   ],
+   "awards": "1 nomination total",
+   "id": "tt4276618",
    "genres": [
-    "Documentário"
-   ]
+    "Crime",
+    "Drama",
+    "Mistério"
+   ],
+   "releaseInfo": "2017",
+   "trailerStreams": [
+    {
+     "title": "C.B. Strike",
+     "ytId": "tM8TECB9GAk"
+    },
+    {
+     "title": "C.B. Strike",
+     "ytId": "IVrOvY-APH8"
+    }
+   ],
+   "links": [
+    {
+     "name": "7.9",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt4276618"
+    },
+    {
+     "name": "C.B. Strike",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/cb-strike-4276618"
+    },
+    {
+     "name": "Crime",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Crime"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
+    },
+    {
+     "name": "Mystery",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Mystery"
+    },
+    {
+     "name": "Tom Burke",
+     "category": "Cast",
+     "url": "stremio:///search?search=Tom%20Burke"
+    },
+    {
+     "name": "Holliday Grainger",
+     "category": "Cast",
+     "url": "stremio:///search?search=Holliday%20Grainger"
+    },
+    {
+     "name": "Kerr Logan",
+     "category": "Cast",
+     "url": "stremio:///search?search=Kerr%20Logan"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt4276618.jpg"
   },
   {
    "name": "Yellowjackets",
@@ -500,107 +602,6 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt11041332.jpg"
-  },
-  {
-   "name": "C.B. Strike",
-   "year": "2017–",
-   "genre": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "released": "2018-06-01T00:00:00.000Z",
-   "cast": [
-    "Tom Burke",
-    "Holliday Grainger",
-    "Kerr Logan"
-   ],
-   "imdbRating": "8.0",
-   "description": "A história centra-se em Cormoran Strike, que perdeu parte da perna direita no Afeganistão e regressou da guerra para abrir uma firma de detectives.",
-   "country": "United Kingdom",
-   "runtime": "58 min",
-   "director": [],
-   "writer": [],
-   "status": "Continuing",
-   "background": "https://images.metahub.space/background/medium/tt4276618/img",
-   "logo": "https://images.metahub.space/logo/medium/tt4276618/img",
-   "trailers": [
-    {
-     "source": "tM8TECB9GAk",
-     "type": "Trailer"
-    },
-    {
-     "source": "IVrOvY-APH8",
-     "type": "Trailer"
-    }
-   ],
-   "awards": "1 nomination total",
-   "id": "tt4276618",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mistério"
-   ],
-   "releaseInfo": "2017",
-   "trailerStreams": [
-    {
-     "title": "C.B. Strike",
-     "ytId": "tM8TECB9GAk"
-    },
-    {
-     "title": "C.B. Strike",
-     "ytId": "IVrOvY-APH8"
-    }
-   ],
-   "links": [
-    {
-     "name": "7.9",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt4276618"
-    },
-    {
-     "name": "C.B. Strike",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/cb-strike-4276618"
-    },
-    {
-     "name": "Crime",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Crime"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
-    },
-    {
-     "name": "Mystery",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Mystery"
-    },
-    {
-     "name": "Tom Burke",
-     "category": "Cast",
-     "url": "stremio:///search?search=Tom%20Burke"
-    },
-    {
-     "name": "Holliday Grainger",
-     "category": "Cast",
-     "url": "stremio:///search?search=Holliday%20Grainger"
-    },
-    {
-     "name": "Kerr Logan",
-     "category": "Cast",
-     "url": "stremio:///search?search=Kerr%20Logan"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt4276618.jpg"
   },
   {
    "name": "The Institute",
