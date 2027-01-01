@@ -1,69 +1,307 @@
 {
  "metas": [
   {
-   "awards": "1 win & 2 nominations total",
+   "awards": "Won 1 Oscar. 6 wins & 17 nominations total",
    "cast": [
-    "Kevin James",
-    "Rosario Dawson",
-    "Leslie Bibb"
+    "Barbra Streisand",
+    "Amy Irving",
+    "Mandy Patinkin"
    ],
-   "country": "United States, Canada",
-   "description": "Sentindo-se mais confortável junto de um leão, do que de uma mulher, Griffin, o gurado do jardim Zoológico decide deixar este emprego e procurar um com maior glamour. Os animais, em pânico, decidem quebrar o voto de silêncio e revelar o seu maior segredo: eles conseguem falar! Para manter Griffin no Zoo, eles vão ensinar-lhe as regras de acasalamento – ao estilo animal...",
+   "country": "United Kingdom, United States",
+   "description": "Após a morte do seu pai, Yentl só tem uma ambição na vida: ir para a faculdade e estudar. Mas, naquela época, o lugar de uma mulher era em casa, e estudar era coisa para homens. Yentl então arriscava tudo em nome da paixão insaciável pelo estudo: finge que é homem, ingressa na universidade e realiza o seu desejo proibido. Mas, em um lugar onde até a mente mais determinada pode ser traída pelo corpo, por quanto tempo Yentl será capaz de manter seu segredo bem guardado dos seus novos amigos e do rapaz por quem se apaixonou?",
    "director": [
-    "Frank Coraci"
+    "Barbra Streisand"
    ],
-   "dvdRelease": "2011-12-08T00:00:00.000Z",
+   "dvdRelease": "2008-09-16T00:00:00.000Z",
    "genre": [
-    "Comedy",
-    "Family",
-    "Fantasy"
+    "Drama",
+    "Musical",
+    "Romance"
    ],
-   "imdbRating": "5.2",
-   "name": "Zookeeper",
-   "released": "2011-07-08T00:00:00.000Z",
-   "runtime": "102 min",
+   "imdbRating": "6.6",
+   "name": "Yentl",
+   "released": "1984-01-06T00:00:00.000Z",
+   "runtime": "132 min",
    "trailers": [
     {
-     "source": "pNJxxRi7AeE",
+     "source": "v3OeBLaKYnI",
      "type": "Trailer"
     }
    ],
    "writer": [
-    "Nick Bakay",
-    "Rock Reuben",
-    "Kevin James"
+    "Jack Rosenthal",
+    "Barbra Streisand",
+    "Isaac Bashevis Singer"
    ],
-   "year": "2011",
-   "background": "https://images.metahub.space/background/medium/tt1222817/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1222817/img",
-   "id": "tt1222817",
+   "year": "1984",
+   "background": "https://images.metahub.space/background/medium/tt0086619/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0086619/img",
+   "id": "tt0086619",
    "genres": [
-    "Comédia",
-    "Romance",
-    "Família"
+    "Música",
+    "Drama",
+    "Romance"
    ],
-   "releaseInfo": "2011",
+   "releaseInfo": "1983",
    "trailerStreams": [
     {
-     "title": "Zookeeper",
-     "ytId": "pNJxxRi7AeE"
+     "title": "Yentl",
+     "ytId": "v3OeBLaKYnI"
     }
    ],
    "links": [
     {
-     "name": "5.2",
+     "name": "6.6",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt1222817"
+     "url": "https://imdb.com/title/tt0086619"
     },
     {
-     "name": "Zookeeper",
+     "name": "Yentl",
      "category": "share",
-     "url": "https://www.strem.io/s/movie/zookeeper-1222817"
+     "url": "https://www.strem.io/s/movie/yentl-0086619"
     },
     {
-     "name": "Comedy",
+     "name": "Drama",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
+    },
+    {
+     "name": "Musical",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Musical"
+    },
+    {
+     "name": "Romance",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Romance"
+    },
+    {
+     "name": "Barbra Streisand",
+     "category": "Cast",
+     "url": "stremio:///search?search=Barbra%20Streisand"
+    },
+    {
+     "name": "Amy Irving",
+     "category": "Cast",
+     "url": "stremio:///search?search=Amy%20Irving"
+    },
+    {
+     "name": "Mandy Patinkin",
+     "category": "Cast",
+     "url": "stremio:///search?search=Mandy%20Patinkin"
+    },
+    {
+     "name": "Jack Rosenthal",
+     "category": "Writers",
+     "url": "stremio:///search?search=Jack%20Rosenthal"
+    },
+    {
+     "name": "Barbra Streisand",
+     "category": "Writers",
+     "url": "stremio:///search?search=Barbra%20Streisand"
+    },
+    {
+     "name": "Isaac Bashevis Singer",
+     "category": "Writers",
+     "url": "stremio:///search?search=Isaac%20Bashevis%20Singer"
+    },
+    {
+     "name": "Barbra Streisand",
+     "category": "Directors",
+     "url": "stremio:///search?search=Barbra%20Streisand"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt0086619",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0086619.jpg"
+  },
+  {
+   "awards": null,
+   "cast": [
+    "Gene Hackman",
+    "Tommy Lee Jones",
+    "Joanna Cassidy"
+   ],
+   "country": "United States",
+   "description": "O experiente sargento dos Boinas Verdes, Johnny Gallagher, está a escoltar um prisioneiro, o Ranger Aerotransportado Thomas Boyette, de volta aos EUA, mas Boyette foge e Gallagher tem de arriscar a vida e a integridade física para o apanhar.",
+   "director": [
+    "Andrew Davis"
+   ],
+   "dvdRelease": "2008-09-16T00:00:00.000Z",
+   "genre": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "imdbRating": "6.4",
+   "name": "The Package",
+   "released": "1989-08-25T00:00:00.000Z",
+   "runtime": "108 min",
+   "trailers": [
+    {
+     "source": "fuxCToaPa7Y",
+     "type": "Trailer"
+    }
+   ],
+   "writer": [
+    "John Bishop"
+   ],
+   "year": "1989",
+   "background": "https://images.metahub.space/background/medium/tt0098051/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0098051/img",
+   "id": "tt0098051",
+   "genres": [
+    "Thriller",
+    "Ação"
+   ],
+   "releaseInfo": "1989",
+   "trailerStreams": [
+    {
+     "title": "The Package",
+     "ytId": "fuxCToaPa7Y"
+    }
+   ],
+   "links": [
+    {
+     "name": "6.4",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt0098051"
+    },
+    {
+     "name": "The Package",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/the-package-0098051"
+    },
+    {
+     "name": "Action",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
+    },
+    {
+     "name": "Crime",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Crime"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
+    },
+    {
+     "name": "Gene Hackman",
+     "category": "Cast",
+     "url": "stremio:///search?search=Gene%20Hackman"
+    },
+    {
+     "name": "Tommy Lee Jones",
+     "category": "Cast",
+     "url": "stremio:///search?search=Tommy%20Lee%20Jones"
+    },
+    {
+     "name": "Joanna Cassidy",
+     "category": "Cast",
+     "url": "stremio:///search?search=Joanna%20Cassidy"
+    },
+    {
+     "name": "John Bishop",
+     "category": "Writers",
+     "url": "stremio:///search?search=John%20Bishop"
+    },
+    {
+     "name": "Andrew Davis",
+     "category": "Directors",
+     "url": "stremio:///search?search=Andrew%20Davis"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt0098051",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0098051.jpg"
+  },
+  {
+   "name": "The Nutcracker and the Four Realms",
+   "year": "2018",
+   "genre": [
+    "Adventure",
+    "Family",
+    "Fantasy"
+   ],
+   "released": "2018-11-02T00:00:00.000Z",
+   "director": [
+    "Lasse Hallström",
+    "Joe Johnston"
+   ],
+   "writer": [
+    "Ashleigh Powell",
+    "E.T.A. Hoffmann",
+    "Marius Petipa"
+   ],
+   "cast": [
+    "Mackenzie Foy",
+    "Keira Knightley",
+    "Morgan Freeman"
+   ],
+   "imdbRating": "5.6",
+   "description": "Tudo o que Clara quer é uma chave, a qual irá desbloquear uma caixa que contém um presente inestimável. Um fio de ouro, oferecido na festa anual do seu padrinho (Morgan Freeman), leva-a à tão cobiçada chave, que faz com que desapareça subitamente para um mundo paralelo…\r É nessa dimensão misteriosa que Clara encontra um soldado chamado Phillip, um grupo de ratos e os líderes dos três Reinos: a Terra dos Flocos de Neve, a Terra das Flores e a Terra dos Doces. Mas Clara e Phillip têm de enfrentar o sinistro Quarto Reino, habitado pela tirana Mãe Ruiva (Helen Mirren), para recuperarem a chave de Clara e trazerem de volta a harmonia ao mundo.",
+   "country": "United States",
+   "trailers": [
+    {
+     "source": "FacrK2lLbYU",
+     "type": "Trailer"
+    },
+    {
+     "source": "onD-BBZYuKM",
+     "type": "Trailer"
+    }
+   ],
+   "background": "https://images.metahub.space/background/medium/tt5523010/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5523010/img",
+   "affiliates": {
+    "fandango_embed": "<p><a href=\"http://www.qksrv.net/click-7949808-10576760?url=http%3a%2f%2fwww.fandango.com%2fthenutcrackerandthefourrealms_208433%2fmovieoverview%3fwssaffid%3d11840%26wssac%3d123\"><img src=\"https://images.fandango.com/r1.0.555/ImageRenderer/111/168/images/no_image_111x168.jpg/208433/images/masterrepository/fandango/208433/thenutcracker-posterart.jpg\" alt=\"The Nutcracker and the Four Realms\" title=\"The Nutcracker and the Four Realms\" border=\"0\" /></a> Now Playing</p><p><a href=\"http://www.qksrv.net/click-7949808-10576760?url=http%3a%2f%2fwww.fandango.com%2fthenutcrackerandthefourrealms_208433%2fmovieoverview%3fwssaffid%3d11840%26wssac%3d123\">Movie Details</a> <a href=\"http://www.qksrv.net/click-7949808-10576760?url=http%3a%2f%2fwww.fandango.com%2fmovie-trailer%2fthenutcrackerandthefourrealms-trailer%2f208433%3fwssaffid%3d11840%26wssac%3d123\">Play Trailers</a></p><p><a href=\"http://www.qksrv.net/click-7949808-10576760?url=http%3a%2f%2fwww.fandango.com%2fthenutcrackerandthefourrealms_208433%2fmovietimes%3fwssaffid%3d11840%26wssac%3d123\"><img src=\"https://images.fandango.com/r1.0.555//images/global/buy_tickets.gif\" alt=\"Buy Tickets\" title=\"Click here to see showtimes and buy tickets!\" border=\"0\" /></a></p>",
+    "fandango_link": "http://www.qksrv.net/click-7949808-10576760?url=http%3a%2f%2fwww.fandango.com%2fthenutcrackerandthefourrealms_208433%2fmovieoverview%3fwssaffid%3d11840%26wssac%3d123"
+   },
+   "runtime": "99 min",
+   "dvdRelease": "2019-01-29T00:00:00.000Z",
+   "awards": "1 win & 8 nominations total",
+   "id": "tt5523010",
+   "genres": [
+    "Família",
+    "Fantasia",
+    "Aventura"
+   ],
+   "releaseInfo": "2018",
+   "trailerStreams": [
+    {
+     "title": "The Nutcracker and the Four Realms",
+     "ytId": "FacrK2lLbYU"
+    },
+    {
+     "title": "The Nutcracker and the Four Realms",
+     "ytId": "onD-BBZYuKM"
+    }
+   ],
+   "links": [
+    {
+     "name": "5.6",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt5523010"
+    },
+    {
+     "name": "The Nutcracker and the Four Realms",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/the-nutcracker-and-the-four-realms-5523010"
+    },
+    {
+     "name": "Adventure",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Adventure"
     },
     {
      "name": "Family",
@@ -76,120 +314,110 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Fantasy"
     },
     {
-     "name": "Kevin James",
+     "name": "Mackenzie Foy",
      "category": "Cast",
-     "url": "stremio:///search?search=Kevin%20James"
+     "url": "stremio:///search?search=Mackenzie%20Foy"
     },
     {
-     "name": "Rosario Dawson",
+     "name": "Keira Knightley",
      "category": "Cast",
-     "url": "stremio:///search?search=Rosario%20Dawson"
+     "url": "stremio:///search?search=Keira%20Knightley"
     },
     {
-     "name": "Leslie Bibb",
+     "name": "Morgan Freeman",
      "category": "Cast",
-     "url": "stremio:///search?search=Leslie%20Bibb"
+     "url": "stremio:///search?search=Morgan%20Freeman"
     },
     {
-     "name": "Nick Bakay",
+     "name": "Ashleigh Powell",
      "category": "Writers",
-     "url": "stremio:///search?search=Nick%20Bakay"
+     "url": "stremio:///search?search=Ashleigh%20Powell"
     },
     {
-     "name": "Rock Reuben",
+     "name": "E.T.A. Hoffmann",
      "category": "Writers",
-     "url": "stremio:///search?search=Rock%20Reuben"
+     "url": "stremio:///search?search=E.T.A.%20Hoffmann"
     },
     {
-     "name": "Kevin James",
+     "name": "Marius Petipa",
      "category": "Writers",
-     "url": "stremio:///search?search=Kevin%20James"
+     "url": "stremio:///search?search=Marius%20Petipa"
     },
     {
-     "name": "Frank Coraci",
+     "name": "Lasse Hallström",
      "category": "Directors",
-     "url": "stremio:///search?search=Frank%20Coraci"
+     "url": "stremio:///search?search=Lasse%20Hallstr%C3%B6m"
+    },
+    {
+     "name": "Joe Johnston",
+     "category": "Directors",
+     "url": "stremio:///search?search=Joe%20Johnston"
     }
    ],
    "behaviorHints": {
-    "defaultVideoId": "tt1222817",
+    "defaultVideoId": "tt5523010",
     "hasScheduledVideos": false
    },
    "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt1222817.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt5523010.jpg"
   },
   {
-   "name": "A Sudden Case of Christmas",
+   "awards": null,
    "cast": [
-    "Danny DeVito",
-    "Andie MacDowell",
-    "Wilmer Valderrama"
+    "Paul Anderson",
+    "Calum MacNab",
+    "Daniel Mays"
    ],
-   "country": "United Kingdom, Italy",
-   "description": "Claire Randall (Antonella Rose), uma menina de dez anos apaixonada pelo Natal, viaja com seus pais, Jacob (Wilmer Valderrama) e Abbie (Lucy DeVito), para visitar seu avô Lawrence Armanetti (Danny DeVito), proprietário de um hotel nas montanhas Dolomitas, na Itália. Durante a viagem, ela descobre que seus pais pretendem se separar e decide convencer a família a celebrar o Natal antecipadamente, em pleno mês de agosto. Com a ajuda do avô, Claire organiza uma série de atividades e reúne parentes na esperança de recuperar a união familiar. Mas seus planos acabam provocando situações inesperadas, revelando que até os relacionamentos mais antigos podem enfrentar dificuldades.",
+   "country": "United Kingdom",
+   "description": "1984. Acolhido por um líder de gangue local chamado Bex (Paul Anderson), o adolescente Dom (Calum McNab) busca mostrar seu valor no mundo dos hooligans. Mas ele logo descobre o lado sombrio desse estilo de vida.",
    "director": [
-    "Peter Chelsom"
+    "Nick Love"
    ],
+   "dvdRelease": "2010-02-01T00:00:00.000Z",
    "genre": [
     "Comedy",
-    "Family"
+    "Drama",
+    "Mystery"
    ],
-   "imdbRating": "5.2",
-   "released": "2024-11-08T00:00:00.000Z",
-   "writer": [
-    "Federico Sperindei",
-    "Peter Chelsom",
-    "Tinker Lindsay"
-   ],
-   "year": "2024",
-   "runtime": "92 min",
+   "imdbRating": "5.8",
+   "name": "The Firm",
+   "released": "2009-09-18T00:00:00.000Z",
+   "runtime": "90 min",
    "trailers": [
     {
-     "source": "jviC1f1YwzU",
-     "type": "Trailer"
-    },
-    {
-     "source": "KcTCsSUxjPM",
-     "type": "Trailer"
-    },
-    {
-     "source": "BwZR1d1_NIs",
+     "source": "SW_3vg4vdr8",
      "type": "Trailer"
     }
    ],
-   "background": "https://images.metahub.space/background/medium/tt32352172/img",
-   "logo": "https://images.metahub.space/logo/medium/tt32352172/img",
-   "id": "tt32352172",
-   "genres": [
-    "Família",
-    "Comédia"
+   "writer": [
+    "Al Ashton",
+    "Nick Love"
    ],
-   "releaseInfo": "2024",
+   "year": "2009",
+   "background": "https://images.metahub.space/background/medium/tt1313113/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1313113/img",
+   "id": "tt1313113",
+   "genres": [
+    "Drama"
+   ],
+   "releaseInfo": "2009",
    "trailerStreams": [
     {
-     "title": "A Sudden Case of Christmas",
-     "ytId": "jviC1f1YwzU"
-    },
-    {
-     "title": "A Sudden Case of Christmas",
-     "ytId": "KcTCsSUxjPM"
-    },
-    {
-     "title": "A Sudden Case of Christmas",
-     "ytId": "BwZR1d1_NIs"
+     "title": "The Firm",
+     "ytId": "SW_3vg4vdr8"
     }
    ],
    "links": [
     {
-     "name": "5.1",
+     "name": "5.8",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt32352172"
+     "url": "https://imdb.com/title/tt1313113"
     },
     {
-     "name": "A Sudden Case of Christmas",
+     "name": "The Firm",
      "category": "share",
-     "url": "https://www.strem.io/s/movie/a-sudden-case-of-christmas-32352172"
+     "url": "https://www.strem.io/s/movie/the-firm-1313113"
     },
     {
      "name": "Comedy",
@@ -197,115 +425,579 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
     },
     {
-     "name": "Family",
+     "name": "Drama",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Family"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
     },
     {
-     "name": "Danny DeVito",
+     "name": "Mystery",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Mystery"
+    },
+    {
+     "name": "Paul Anderson",
      "category": "Cast",
-     "url": "stremio:///search?search=Danny%20DeVito"
+     "url": "stremio:///search?search=Paul%20Anderson"
     },
     {
-     "name": "Andie MacDowell",
+     "name": "Calum MacNab",
      "category": "Cast",
-     "url": "stremio:///search?search=Andie%20MacDowell"
+     "url": "stremio:///search?search=Calum%20MacNab"
     },
     {
-     "name": "Wilmer Valderrama",
+     "name": "Daniel Mays",
      "category": "Cast",
-     "url": "stremio:///search?search=Wilmer%20Valderrama"
+     "url": "stremio:///search?search=Daniel%20Mays"
     },
     {
-     "name": "Federico Sperindei",
+     "name": "Al Ashton",
      "category": "Writers",
-     "url": "stremio:///search?search=Federico%20Sperindei"
+     "url": "stremio:///search?search=Al%20Ashton"
     },
     {
-     "name": "Peter Chelsom",
+     "name": "Nick Love",
      "category": "Writers",
-     "url": "stremio:///search?search=Peter%20Chelsom"
+     "url": "stremio:///search?search=Nick%20Love"
     },
     {
-     "name": "Tinker Lindsay",
-     "category": "Writers",
-     "url": "stremio:///search?search=Tinker%20Lindsay"
-    },
-    {
-     "name": "Peter Chelsom",
+     "name": "Nick Love",
      "category": "Directors",
-     "url": "stremio:///search?search=Peter%20Chelsom"
+     "url": "stremio:///search?search=Nick%20Love"
     }
    ],
    "behaviorHints": {
-    "defaultVideoId": "tt32352172",
+    "defaultVideoId": "tt1313113",
     "hasScheduledVideos": false
    },
    "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt32352172.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt1313113.jpg"
   },
   {
-   "name": "Twinkle All the Way",
+   "awards": null,
    "cast": [
-    "Sarah Drew",
-    "Ryan McPartlin",
-    "Lesley Ann Warren"
+    "Edward Norton"
    ],
-   "country": "United States",
-   "description": "Two single parents of young daughters grow closer as they contribute to each other's projects: Cadence with the wedding and Henry with his high-profile client Mrs. Sutton and her annual VIP Christmas Eve party.",
+   "country": "USA",
+   "description": "Lionel Essrog, um detetive privado solitário que vive com o Síndrome de Tourette, tenta resolver o homicídio do seu mentor e único amigo, Frank Minna — um mistério que o transporta dos clubes de jazz intoxicados de gin de Harlem para os bairros problemáticos de Brooklyn, e ainda até aos corredores dourados dos maiores investidores de Nova Iorque.",
    "director": [
-    "Brian Herzlinger"
+    "Edward Norton"
    ],
    "genre": [
-    "Comedy",
-    "Romance"
+    "Crime",
+    "Drama"
    ],
-   "imdbRating": "6.2",
-   "released": "2019-11-23T00:00:00.000Z",
-   "runtime": "90 min",
+   "imdbRating": "6.8",
+   "name": "Motherless Brooklyn",
+   "released": null,
+   "runtime": null,
    "writer": [
-    "Megan Henry Herzlinger",
-    "Brian Herzlinger"
+    "Jonathan Lethem (based on the novel by)",
+    "Edward Norton (screenplay)",
+    "Jonathan Lethem (novel)"
    ],
-   "year": "2019",
-   "trailers": [
-    {
-     "source": "wWdXx_Db68w",
-     "type": "Trailer"
-    }
-   ],
-   "dvdRelease": "2019-11-26T00:00:00.000Z",
-   "background": "https://images.metahub.space/background/medium/tt10964168/img",
-   "logo": "https://images.metahub.space/logo/medium/tt10964168/img",
-   "id": "tt10964168",
+   "year": "2015",
+   "affiliates": {
+    "fandango_embed": "<p><a href=\"http://www.qksrv.net/click-7949808-10576760?url=http%3a%2f%2fwww.fandango.com%2fmotherlessbrooklyn_219902%2fmovieoverview%3fwssaffid%3d11840%26wssac%3d123\"><img src=\"https://images.fandango.com/r1.0.780/ImageRenderer/111/168/images/no_image_111x168.jpg/219902/images/masterrepository/fandango/219902/mtrbn_vert_cast_main_dom_2764x4096_master-rev-1.jpg\" alt=\"Motherless Brooklyn\" title=\"Motherless Brooklyn\" border=\"0\" /></a> Now Playing</p><p><a href=\"http://www.qksrv.net/click-7949808-10576760?url=http%3a%2f%2fwww.fandango.com%2fmotherlessbrooklyn_219902%2fmovieoverview%3fwssaffid%3d11840%26wssac%3d123\">Movie Details</a> <a href=\"http://www.qksrv.net/click-7949808-10576760?url=http%3a%2f%2fwww.fandango.com%2fmovie-trailer%2fmotherlessbrooklyn-trailer%2f219902%3fwssaffid%3d11840%26wssac%3d123\">Play Trailers</a></p><p><a href=\"http://www.qksrv.net/click-7949808-10576760?url=http%3a%2f%2fwww.fandango.com%2fmotherlessbrooklyn_219902%2fmovietimes%3fwssaffid%3d11840%26wssac%3d123\"><img src=\"https://images.fandango.com/r1.0.780//images/global/buy_tickets.gif\" alt=\"Buy Tickets\" title=\"Click here to see showtimes and buy tickets!\" border=\"0\" /></a></p>",
+    "fandango_link": "http://www.qksrv.net/click-7949808-10576760?url=http%3a%2f%2fwww.fandango.com%2fmotherlessbrooklyn_219902%2fmovieoverview%3fwssaffid%3d11840%26wssac%3d123"
+   },
+   "logo": "https://images.metahub.space/logo/medium/tt0385887/img",
+   "background": "https://images.metahub.space/background/medium/tt0385887/img",
+   "id": "tt0385887",
    "genres": [
-    "Cinema TV",
-    "Romance",
-    "Família"
+    "Drama",
+    "Thriller"
    ],
    "releaseInfo": "2019",
+   "links": [
+    {
+     "name": "Crime",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Crime"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
+    },
+    {
+     "name": "Edward Norton",
+     "category": "Cast",
+     "url": "stremio:///search?search=Edward%20Norton"
+    },
+    {
+     "name": "Jonathan Lethem (based on the novel by)",
+     "category": "Writers",
+     "url": "stremio:///search?search=Jonathan%20Lethem%20(based%20on%20the%20novel%20by)"
+    },
+    {
+     "name": "Edward Norton (screenplay)",
+     "category": "Writers",
+     "url": "stremio:///search?search=Edward%20Norton%20(screenplay)"
+    },
+    {
+     "name": "Jonathan Lethem (novel)",
+     "category": "Writers",
+     "url": "stremio:///search?search=Jonathan%20Lethem%20(novel)"
+    },
+    {
+     "name": "Edward Norton",
+     "category": "Directors",
+     "url": "stremio:///search?search=Edward%20Norton"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt0385887",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0385887.jpg"
+  },
+  {
+   "awards": "2 wins & 10 nominations total",
+   "cast": [
+    "Dwayne Johnson",
+    "Carla Gugino",
+    "Alexandra Daddario"
+   ],
+   "country": "United States, Canada",
+   "description": "Depois de a famosa falha de San Andreas finalmente ceder, desencadeando um sismo arrasador na Califórnia, um piloto de helicóptero de resgate e salvamento e a sua mulher, de quem já estava afastado há algum tempo, fazem juntos o caminho de Los Angeles a São Francisco para salvar a sua filha. Mas esta viagem é apenas o início. Quando eles pensam que o pior já passou... está, na verdade, a começar.",
+   "director": [
+    "Brad Peyton"
+   ],
+   "dvdRelease": "2016-06-28T00:00:00.000Z",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "imdbRating": "6.1",
+   "name": "San Andreas",
+   "released": "2015-05-29T00:00:00.000Z",
+   "runtime": "114 min",
+   "trailers": [
+    {
+     "source": "F1ZewAPl7L0",
+     "type": "Trailer"
+    },
+    {
+     "source": "SzRbK9qIhBs",
+     "type": "Trailer"
+    },
+    {
+     "source": "23VflsU3kZE",
+     "type": "Trailer"
+    },
+    {
+     "source": "Bz9e0PGSDeU",
+     "type": "Trailer"
+    }
+   ],
+   "writer": [
+    "Carlton Cuse",
+    "Andre Fabrizio",
+    "Jeremy Passmore"
+   ],
+   "year": "2015",
+   "background": "https://images.metahub.space/background/medium/tt2126355/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2126355/img",
+   "id": "tt2126355",
+   "genres": [
+    "Ação",
+    "Drama",
+    "Thriller"
+   ],
+   "releaseInfo": "2015",
    "trailerStreams": [
     {
-     "title": "Twinkle All the Way",
-     "ytId": "wWdXx_Db68w"
+     "title": "San Andreas",
+     "ytId": "F1ZewAPl7L0"
+    },
+    {
+     "title": "San Andreas",
+     "ytId": "SzRbK9qIhBs"
+    },
+    {
+     "title": "San Andreas",
+     "ytId": "23VflsU3kZE"
+    },
+    {
+     "title": "San Andreas",
+     "ytId": "Bz9e0PGSDeU"
     }
    ],
    "links": [
     {
-     "name": "6.3",
+     "name": "6.1",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt10964168"
+     "url": "https://imdb.com/title/tt2126355"
     },
     {
-     "name": "Twinkle All the Way",
+     "name": "San Andreas",
      "category": "share",
-     "url": "https://www.strem.io/s/movie/twinkle-all-the-way-10964168"
+     "url": "https://www.strem.io/s/movie/san-andreas-2126355"
+    },
+    {
+     "name": "Action",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
+    },
+    {
+     "name": "Adventure",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Adventure"
+    },
+    {
+     "name": "Sci-Fi",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Sci-Fi"
+    },
+    {
+     "name": "Dwayne Johnson",
+     "category": "Cast",
+     "url": "stremio:///search?search=Dwayne%20Johnson"
+    },
+    {
+     "name": "Carla Gugino",
+     "category": "Cast",
+     "url": "stremio:///search?search=Carla%20Gugino"
+    },
+    {
+     "name": "Alexandra Daddario",
+     "category": "Cast",
+     "url": "stremio:///search?search=Alexandra%20Daddario"
+    },
+    {
+     "name": "Carlton Cuse",
+     "category": "Writers",
+     "url": "stremio:///search?search=Carlton%20Cuse"
+    },
+    {
+     "name": "Andre Fabrizio",
+     "category": "Writers",
+     "url": "stremio:///search?search=Andre%20Fabrizio"
+    },
+    {
+     "name": "Jeremy Passmore",
+     "category": "Writers",
+     "url": "stremio:///search?search=Jeremy%20Passmore"
+    },
+    {
+     "name": "Brad Peyton",
+     "category": "Directors",
+     "url": "stremio:///search?search=Brad%20Peyton"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt2126355",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt2126355.jpg"
+  },
+  {
+   "awards": "4 wins & 5 nominations total",
+   "cast": [
+    "Crispin Glover",
+    "Keanu Reeves",
+    "Ione Skye"
+   ],
+   "country": "United States",
+   "description": "Baseado em fatos verídicos, um perturbador retrato da alienação juvenil. Mostra um grupo de colegas de escola, todos amigos, que precisam lidar com o fato de que um deles matou outro. Grandes atuações de Crispin Glover, Dennis Hopper e Keanu Reeves.",
+   "director": [
+    "Tim Hunter"
+   ],
+   "dvdRelease": "2016-11-30T00:00:00.000Z",
+   "genre": [
+    "Crime",
+    "Drama"
+   ],
+   "imdbRating": "6.8",
+   "name": "River's Edge",
+   "released": "1987-05-08T00:00:00.000Z",
+   "runtime": "100 min",
+   "trailers": [
+    {
+     "source": "nHfATM4gYeM",
+     "type": "Trailer"
+    },
+    {
+     "source": "e44kb0lDpk4",
+     "type": "Trailer"
+    },
+    {
+     "source": "wiKuO-dABjY",
+     "type": "Trailer"
+    }
+   ],
+   "writer": [
+    "Neal Jimenez"
+   ],
+   "year": "1987",
+   "background": "https://images.metahub.space/background/medium/tt0091860/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0091860/img",
+   "id": "tt0091860",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "releaseInfo": "1986",
+   "trailerStreams": [
+    {
+     "title": "River's Edge",
+     "ytId": "nHfATM4gYeM"
+    },
+    {
+     "title": "River's Edge",
+     "ytId": "e44kb0lDpk4"
+    },
+    {
+     "title": "River's Edge",
+     "ytId": "wiKuO-dABjY"
+    }
+   ],
+   "links": [
+    {
+     "name": "6.8",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt0091860"
+    },
+    {
+     "name": "River's Edge",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/rivers-edge-0091860"
+    },
+    {
+     "name": "Crime",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Crime"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
+    },
+    {
+     "name": "Crispin Glover",
+     "category": "Cast",
+     "url": "stremio:///search?search=Crispin%20Glover"
+    },
+    {
+     "name": "Keanu Reeves",
+     "category": "Cast",
+     "url": "stremio:///search?search=Keanu%20Reeves"
+    },
+    {
+     "name": "Ione Skye",
+     "category": "Cast",
+     "url": "stremio:///search?search=Ione%20Skye"
+    },
+    {
+     "name": "Neal Jimenez",
+     "category": "Writers",
+     "url": "stremio:///search?search=Neal%20Jimenez"
+    },
+    {
+     "name": "Tim Hunter",
+     "category": "Directors",
+     "url": "stremio:///search?search=Tim%20Hunter"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt0091860",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0091860.jpg"
+  },
+  {
+   "awards": "Won 1 Oscar. 11 wins & 20 nominations total",
+   "cast": [
+    "Hugo Weaving",
+    "Guy Pearce",
+    "Terence Stamp"
+   ],
+   "country": "Australia",
+   "description": "As drag queens Anthony (Hugo Weaving) e Adam (Guy Pearce) e a transexual Bernadette (Terence Stamp) são contratadas para realizar um show em Alice Springs, uma cidade remota localizada no deserto australiano. Eles partem de Sydney a bordo de Priscilla, um ônibus, tendo a companhia de Bob (Bill Hunter). Só que no caminho eles descobrem que quem os contratou foi a esposa de Anthony.",
+   "director": [
+    "Stephan Elliott"
+   ],
+   "dvdRelease": "2011-05-03T00:00:00.000Z",
+   "genre": [
+    "Comedy",
+    "Music"
+   ],
+   "imdbRating": "7.5",
+   "name": "The Adventures of Priscilla, Queen of the Desert",
+   "released": "1994-08-10T00:00:00.000Z",
+   "runtime": "103 min",
+   "trailers": [
+    {
+     "source": "VFmwVI-5lfU",
+     "type": "Trailer"
+    },
+    {
+     "source": "wGWWeourHUg",
+     "type": "Trailer"
+    },
+    {
+     "source": "zL3yWiAeL8k",
+     "type": "Trailer"
+    }
+   ],
+   "writer": [
+    "Stephan Elliott"
+   ],
+   "year": "1994",
+   "background": "https://images.metahub.space/background/medium/tt0109045/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0109045/img",
+   "id": "tt0109045",
+   "genres": [
+    "Drama",
+    "Comédia"
+   ],
+   "releaseInfo": "1994",
+   "trailerStreams": [
+    {
+     "title": "The Adventures of Priscilla, Queen of the Desert",
+     "ytId": "VFmwVI-5lfU"
+    },
+    {
+     "title": "The Adventures of Priscilla, Queen of the Desert",
+     "ytId": "wGWWeourHUg"
+    },
+    {
+     "title": "The Adventures of Priscilla, Queen of the Desert",
+     "ytId": "zL3yWiAeL8k"
+    }
+   ],
+   "links": [
+    {
+     "name": "7.5",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt0109045"
+    },
+    {
+     "name": "The Adventures of Priscilla, Queen of the Desert",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/the-adventures-of-priscilla-queen-of-the-desert-0109045"
     },
     {
      "name": "Comedy",
      "category": "Genres",
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
+    },
+    {
+     "name": "Music",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Music"
+    },
+    {
+     "name": "Hugo Weaving",
+     "category": "Cast",
+     "url": "stremio:///search?search=Hugo%20Weaving"
+    },
+    {
+     "name": "Guy Pearce",
+     "category": "Cast",
+     "url": "stremio:///search?search=Guy%20Pearce"
+    },
+    {
+     "name": "Terence Stamp",
+     "category": "Cast",
+     "url": "stremio:///search?search=Terence%20Stamp"
+    },
+    {
+     "name": "Stephan Elliott",
+     "category": "Writers",
+     "url": "stremio:///search?search=Stephan%20Elliott"
+    },
+    {
+     "name": "Stephan Elliott",
+     "category": "Directors",
+     "url": "stremio:///search?search=Stephan%20Elliott"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt0109045",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0109045.jpg"
+  },
+  {
+   "awards": "Nominated for 1 BAFTA Award. 5 wins & 12 nominations total",
+   "cast": [
+    "Kenneth Branagh",
+    "Emma Thompson",
+    "Keanu Reeves"
+   ],
+   "country": "United Kingdom, United States",
+   "description": "O príncipe Dom Pedro de Aragão regressa vitorioso de uma batalha na companhia do irmão bastardo Dom João, de Benedito e de Cláudio, um jovem florentino que ganhou honras pelo valor mostrado no campo de batalha. São recebidos com regozijo por Leonato, que vive com a filha Hero e a sobrinha Beatriz numa villa paradisíaca da Sicília rural. Ali, amores e desamores são tecidos ao sabor de uma teia de intrigas.",
+   "director": [
+    "Kenneth Branagh"
+   ],
+   "dvdRelease": "2012-07-27T00:00:00.000Z",
+   "genre": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "imdbRating": "7.3",
+   "name": "Much Ado About Nothing",
+   "released": "1993-07-02T00:00:00.000Z",
+   "runtime": "111 min",
+   "trailers": [
+    {
+     "source": "rbSN4Lv_N4g",
+     "type": "Trailer"
+    }
+   ],
+   "writer": [
+    "William Shakespeare",
+    "Kenneth Branagh"
+   ],
+   "year": "1993",
+   "background": "https://images.metahub.space/background/medium/tt0107616/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0107616/img",
+   "id": "tt0107616",
+   "genres": [
+    "Drama",
+    "Comédia",
+    "Romance"
+   ],
+   "releaseInfo": "1993",
+   "trailerStreams": [
+    {
+     "title": "Much Ado About Nothing",
+     "ytId": "rbSN4Lv_N4g"
+    }
+   ],
+   "links": [
+    {
+     "name": "7.3",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt0107616"
+    },
+    {
+     "name": "Much Ado About Nothing",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/much-ado-about-nothing-0107616"
+    },
+    {
+     "name": "Comedy",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
     },
     {
      "name": "Romance",
@@ -313,102 +1005,109 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Romance"
     },
     {
-     "name": "Sarah Drew",
+     "name": "Kenneth Branagh",
      "category": "Cast",
-     "url": "stremio:///search?search=Sarah%20Drew"
+     "url": "stremio:///search?search=Kenneth%20Branagh"
     },
     {
-     "name": "Ryan McPartlin",
+     "name": "Emma Thompson",
      "category": "Cast",
-     "url": "stremio:///search?search=Ryan%20McPartlin"
+     "url": "stremio:///search?search=Emma%20Thompson"
     },
     {
-     "name": "Lesley Ann Warren",
+     "name": "Keanu Reeves",
      "category": "Cast",
-     "url": "stremio:///search?search=Lesley%20Ann%20Warren"
+     "url": "stremio:///search?search=Keanu%20Reeves"
     },
     {
-     "name": "Megan Henry Herzlinger",
+     "name": "William Shakespeare",
      "category": "Writers",
-     "url": "stremio:///search?search=Megan%20Henry%20Herzlinger"
+     "url": "stremio:///search?search=William%20Shakespeare"
     },
     {
-     "name": "Brian Herzlinger",
+     "name": "Kenneth Branagh",
      "category": "Writers",
-     "url": "stremio:///search?search=Brian%20Herzlinger"
+     "url": "stremio:///search?search=Kenneth%20Branagh"
     },
     {
-     "name": "Brian Herzlinger",
+     "name": "Kenneth Branagh",
      "category": "Directors",
-     "url": "stremio:///search?search=Brian%20Herzlinger"
+     "url": "stremio:///search?search=Kenneth%20Branagh"
     }
    ],
    "behaviorHints": {
-    "defaultVideoId": "tt10964168",
+    "defaultVideoId": "tt0107616",
     "hasScheduledVideos": false
    },
    "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt10964168.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0107616.jpg"
   },
   {
-   "name": "Significant Other",
+   "name": "Bones and All",
+   "awards": "4 wins & 75 nominations total",
    "cast": [
-    "Maika Monroe",
-    "Jake Lacy",
-    "Matthew Yang King"
+    "Timothée Chalamet",
+    "Taylor Russell",
+    "Mark Rylance"
    ],
-   "country": "United States",
-   "description": "Um casal numa caminhada remota sente não estar só. Conforme o medo se instala, descobrem não poder confiar em ninguém, nem um no outro.",
+   "country": "United Kingdom, Italy, United States",
+   "description": "Maren, uma jovem mulher que aprende a sobreviver à margem da sociedade, encontra o seu primeiro amor, Lee, um intenso marginal à deriva. Os dois juntam-se numa odisseia de mil quilómetros que os leva por estradas secundárias, caminhos secretos e alçapões da América de Ronald Reagan. Apesar dos seus melhores esforços, todos os caminhos os levam de volta a passados sombrios e à grande questão final que irá determinar se o amor sobrevive à sua diferença.",
    "director": [
-    "Dan Berk",
-    "Robert Olsen"
+    "Luca Guadagnino"
    ],
-   "dvdRelease": "2022-10-07T00:00:00.000Z",
    "genre": [
     "Drama",
     "Horror",
-    "Mystery"
+    "Romance"
    ],
-   "imdbRating": "5.7",
-   "released": "2022-10-07T00:00:00.000Z",
+   "imdbRating": "6.8",
+   "released": "2022-11-23T00:00:00.000Z",
+   "runtime": "131 min",
    "writer": [
-    "Dan Berk",
-    "Robert Olsen"
+    "David Kajganich",
+    "Camille DeAngelis"
    ],
    "year": "2022",
    "trailers": [
     {
-     "source": "A2ArvtpGtKU",
+     "source": "0Nu7Z9AxGNg",
+     "type": "Trailer"
+    },
+    {
+     "source": "pjMt1MIk2EA",
      "type": "Trailer"
     }
    ],
-   "background": "https://images.metahub.space/background/medium/tt15353964/img",
-   "logo": "https://images.metahub.space/logo/medium/tt15353964/img",
-   "runtime": "85 min",
-   "id": "tt15353964",
+   "background": "https://images.metahub.space/background/medium/tt10168670/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10168670/img",
+   "id": "tt10168670",
    "genres": [
-    "Ficção científica",
-    "Mistério",
-    "Terror"
+    "Terror",
+    "Romance",
+    "Drama"
    ],
    "releaseInfo": "2022",
    "trailerStreams": [
     {
-     "title": "Significant Other",
-     "ytId": "A2ArvtpGtKU"
+     "title": "Bones and All",
+     "ytId": "0Nu7Z9AxGNg"
+    },
+    {
+     "title": "Bones and All",
+     "ytId": "pjMt1MIk2EA"
     }
    ],
    "links": [
     {
-     "name": "5.7",
+     "name": "6.8",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt15353964"
+     "url": "https://imdb.com/title/tt10168670"
     },
     {
-     "name": "Significant Other",
+     "name": "Bones and All",
      "category": "share",
-     "url": "https://www.strem.io/s/movie/significant-other-15353964"
+     "url": "https://www.strem.io/s/movie/bones-and-all-10168670"
     },
     {
      "name": "Drama",
@@ -421,740 +1120,48 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Horror"
     },
     {
-     "name": "Mystery",
+     "name": "Romance",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Mystery"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Romance"
     },
     {
-     "name": "Maika Monroe",
+     "name": "Timothée Chalamet",
      "category": "Cast",
-     "url": "stremio:///search?search=Maika%20Monroe"
+     "url": "stremio:///search?search=Timoth%C3%A9e%20Chalamet"
     },
     {
-     "name": "Jake Lacy",
+     "name": "Taylor Russell",
      "category": "Cast",
-     "url": "stremio:///search?search=Jake%20Lacy"
+     "url": "stremio:///search?search=Taylor%20Russell"
     },
     {
-     "name": "Matthew Yang King",
+     "name": "Mark Rylance",
      "category": "Cast",
-     "url": "stremio:///search?search=Matthew%20Yang%20King"
+     "url": "stremio:///search?search=Mark%20Rylance"
     },
     {
-     "name": "Dan Berk",
+     "name": "David Kajganich",
      "category": "Writers",
-     "url": "stremio:///search?search=Dan%20Berk"
+     "url": "stremio:///search?search=David%20Kajganich"
     },
     {
-     "name": "Robert Olsen",
+     "name": "Camille DeAngelis",
      "category": "Writers",
-     "url": "stremio:///search?search=Robert%20Olsen"
+     "url": "stremio:///search?search=Camille%20DeAngelis"
     },
     {
-     "name": "Dan Berk",
+     "name": "Luca Guadagnino",
      "category": "Directors",
-     "url": "stremio:///search?search=Dan%20Berk"
-    },
-    {
-     "name": "Robert Olsen",
-     "category": "Directors",
-     "url": "stremio:///search?search=Robert%20Olsen"
+     "url": "stremio:///search?search=Luca%20Guadagnino"
     }
    ],
    "behaviorHints": {
-    "defaultVideoId": "tt15353964",
+    "defaultVideoId": "tt10168670",
     "hasScheduledVideos": false
    },
    "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt15353964.jpg"
-  },
-  {
-   "name": "13 Hours",
-   "year": "2016",
-   "runtime": "144 min",
-   "genre": [
-    "Action",
-    "Drama",
-    "History"
-   ],
-   "released": "2016-01-15T00:00:00.000Z",
-   "director": [
-    "Michael Bay"
-   ],
-   "writer": [
-    "Chuck Hogan",
-    "Mitchell Zuckoff"
-   ],
-   "cast": [
-    "John Krasinski",
-    "Pablo Schreiber",
-    "James Badge Dale"
-   ],
-   "imdbRating": "7.3",
-   "description": "Uma equipa de seis operacionais de segurança americanos lutou para expulsar os atacantes e proteger os americanos sediados no local. Estes homens foram muito além dos seus deveres, realizando extraordinários atos de coragem e heroísmo, para evitar uma tragédia em larga escala. Esta é a história, nunca antes contada, do que verdadeiramente aconteceu durante as 13 horas de ataque.",
-   "country": "Malta, United States",
-   "awards": "Nominated for 1 Oscar. 5 nominations total",
-   "dvdRelease": "2016-05-24T00:00:00.000Z",
-   "trailers": [
-    {
-     "source": "Wpsqh73gB78",
-     "type": "Trailer"
-    },
-    {
-     "source": "4CJBuUwd0Os",
-     "type": "Trailer"
-    }
-   ],
-   "background": "https://images.metahub.space/background/medium/tt4172430/img",
-   "logo": "https://images.metahub.space/logo/medium/tt4172430/img",
-   "id": "tt4172430",
-   "genres": [
-    "Ação",
-    "Guerra",
-    "Thriller"
-   ],
-   "releaseInfo": "2016",
-   "trailerStreams": [
-    {
-     "title": "13 Hours",
-     "ytId": "Wpsqh73gB78"
-    },
-    {
-     "title": "13 Hours",
-     "ytId": "4CJBuUwd0Os"
-    }
-   ],
-   "links": [
-    {
-     "name": "7.3",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt4172430"
-    },
-    {
-     "name": "13 Hours",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/13-hours-4172430"
-    },
-    {
-     "name": "Action",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
-    },
-    {
-     "name": "History",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=History"
-    },
-    {
-     "name": "John Krasinski",
-     "category": "Cast",
-     "url": "stremio:///search?search=John%20Krasinski"
-    },
-    {
-     "name": "Pablo Schreiber",
-     "category": "Cast",
-     "url": "stremio:///search?search=Pablo%20Schreiber"
-    },
-    {
-     "name": "James Badge Dale",
-     "category": "Cast",
-     "url": "stremio:///search?search=James%20Badge%20Dale"
-    },
-    {
-     "name": "Chuck Hogan",
-     "category": "Writers",
-     "url": "stremio:///search?search=Chuck%20Hogan"
-    },
-    {
-     "name": "Mitchell Zuckoff",
-     "category": "Writers",
-     "url": "stremio:///search?search=Mitchell%20Zuckoff"
-    },
-    {
-     "name": "Michael Bay",
-     "category": "Directors",
-     "url": "stremio:///search?search=Michael%20Bay"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt4172430",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt4172430.jpg"
-  },
-  {
-   "awards": "Nominated for 1 Oscar. 1 win & 2 nominations total",
-   "cast": [
-    "Tom Cruise",
-    "Nicole Kidman",
-    "Robert Duvall"
-   ],
-   "country": "United States",
-   "description": "Cole Trickle é um jovem piloto de stock car que tem muito talento, mas nenhuma idéia de como canalizar este dom para obter vitórias. Porém, as coisas mudam quando Tim Daland incumbe Harry Hogge, um veterano piloto de stock car, a construir um carro e contratar Cole para dirigi-lo. A partir de então Harry precisa passar para Cole sua filosofia de vitória e ensiná-lo como transformar seu talento cru em sucesso.",
-   "director": [
-    "Tony Scott"
-   ],
-   "dvdRelease": "2011-01-01T00:00:00.000Z",
-   "genre": [
-    "Action",
-    "Drama",
-    "Sport"
-   ],
-   "imdbRating": "6.2",
-   "name": "Days of Thunder",
-   "released": "1990-06-27T00:00:00.000Z",
-   "runtime": "107 min",
-   "trailers": [
-    {
-     "source": "RU2tNPd8zJA",
-     "type": "Trailer"
-    },
-    {
-     "source": "zyTrK5tqJg0",
-     "type": "Trailer"
-    }
-   ],
-   "writer": [
-    "Robert Towne",
-    "Tom Cruise"
-   ],
-   "year": "1990",
-   "background": "https://images.metahub.space/background/medium/tt0099371/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0099371/img",
-   "id": "tt0099371",
-   "genres": [
-    "Aventura",
-    "Ação",
-    "Drama"
-   ],
-   "releaseInfo": "1990",
-   "trailerStreams": [
-    {
-     "title": "Days of Thunder",
-     "ytId": "RU2tNPd8zJA"
-    },
-    {
-     "title": "Days of Thunder",
-     "ytId": "zyTrK5tqJg0"
-    }
-   ],
-   "links": [
-    {
-     "name": "6.2",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt0099371"
-    },
-    {
-     "name": "Days of Thunder",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/days-of-thunder-0099371"
-    },
-    {
-     "name": "Action",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
-    },
-    {
-     "name": "Sport",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Sport"
-    },
-    {
-     "name": "Tom Cruise",
-     "category": "Cast",
-     "url": "stremio:///search?search=Tom%20Cruise"
-    },
-    {
-     "name": "Nicole Kidman",
-     "category": "Cast",
-     "url": "stremio:///search?search=Nicole%20Kidman"
-    },
-    {
-     "name": "Robert Duvall",
-     "category": "Cast",
-     "url": "stremio:///search?search=Robert%20Duvall"
-    },
-    {
-     "name": "Robert Towne",
-     "category": "Writers",
-     "url": "stremio:///search?search=Robert%20Towne"
-    },
-    {
-     "name": "Tom Cruise",
-     "category": "Writers",
-     "url": "stremio:///search?search=Tom%20Cruise"
-    },
-    {
-     "name": "Tony Scott",
-     "category": "Directors",
-     "url": "stremio:///search?search=Tony%20Scott"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt0099371",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0099371.jpg"
-  },
-  {
-   "name": "EPiC: Elvis Presley in Concert",
-   "awards": "1 nomination total",
-   "cast": [
-    "Elvis Presley",
-    "James Burton",
-    "Glen D. Hardin"
-   ],
-   "country": "Australia, United States",
-   "description": "Experiencia o Elvis como nunca antes. Com imagens há muito perdidas, descobertas pelo nomeado ao Oscar da Academia, Baz Luhrmann.",
-   "director": [
-    "Baz Luhrmann"
-   ],
-   "genre": [
-    "Documentary",
-    "Music"
-   ],
-   "imdbRating": "8.0",
-   "released": "2026-02-27T00:00:00.000Z",
-   "year": "2026",
-   "runtime": "98 min",
-   "trailers": [
-    {
-     "source": "2s_dCvUgOBI",
-     "type": "Trailer"
-    },
-    {
-     "source": "xsD6nCbQDcA",
-     "type": "Trailer"
-    }
-   ],
-   "writer": [],
-   "background": "https://images.metahub.space/background/medium/tt35003538/img",
-   "logo": "https://images.metahub.space/logo/medium/tt35003538/img",
-   "id": "tt35003538",
-   "genres": [
-    "Música",
-    "Documentário"
-   ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "EPiC: Elvis Presley in Concert",
-     "ytId": "2s_dCvUgOBI"
-    },
-    {
-     "title": "EPiC: Elvis Presley in Concert",
-     "ytId": "xsD6nCbQDcA"
-    }
-   ],
-   "links": [
-    {
-     "name": "8.2",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt35003538"
-    },
-    {
-     "name": "EPiC: Elvis Presley in Concert",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/epic-elvis-presley-in-concert-35003538"
-    },
-    {
-     "name": "Documentary",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Documentary"
-    },
-    {
-     "name": "Music",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Music"
-    },
-    {
-     "name": "Elvis Presley",
-     "category": "Cast",
-     "url": "stremio:///search?search=Elvis%20Presley"
-    },
-    {
-     "name": "James Burton",
-     "category": "Cast",
-     "url": "stremio:///search?search=James%20Burton"
-    },
-    {
-     "name": "Glen D. Hardin",
-     "category": "Cast",
-     "url": "stremio:///search?search=Glen%20D.%20Hardin"
-    },
-    {
-     "name": "Baz Luhrmann",
-     "category": "Directors",
-     "url": "stremio:///search?search=Baz%20Luhrmann"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt35003538",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt35003538.jpg"
-  },
-  {
-   "name": "Hoppers",
-   "cast": [
-    "Piper Curda",
-    "Bobby Moynihan",
-    "Jon Hamm"
-   ],
-   "country": "United States",
-   "description": "Os cientistas descobriram como fazer a consciência humana \"saltar\" para o interior de animais robóticos sofisticados, permitindo às pessoas comunicar com os animais enquanto animais! Esta aventura apresenta Mabel, uma amante de animais, que aproveita uma oportunidade para usar a tecnologia, e desvenda mistérios do mundo animal que ultrapassam tudo o que poderia imaginar.",
-   "director": [
-    "Daniel Chong"
-   ],
-   "genre": [
-    "Animation",
-    "Adventure",
-    "Comedy"
-   ],
-   "imdbRating": "7.2",
-   "released": "2026-03-06T00:00:00.000Z",
-   "writer": [
-    "Daniel Chong",
-    "Jesse Andrews",
-    "Jordan Harrison"
-   ],
-   "year": "2026",
-   "runtime": "104 min",
-   "trailers": [
-    {
-     "source": "PypDSyIRRSs",
-     "type": "Trailer"
-    },
-    {
-     "source": "hJnAHzo4-KI",
-     "type": "Trailer"
-    }
-   ],
-   "background": "https://images.metahub.space/background/medium/tt26443616/img",
-   "logo": "https://images.metahub.space/logo/medium/tt26443616/img",
-   "awards": "1 nomination total",
-   "id": "tt26443616",
-   "genres": [
-    "Animação",
-    "Aventura",
-    "Comédia"
-   ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "Hoppers",
-     "ytId": "PypDSyIRRSs"
-    },
-    {
-     "title": "Hoppers",
-     "ytId": "hJnAHzo4-KI"
-    }
-   ],
-   "links": [
-    {
-     "name": "7.2",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt26443616"
-    },
-    {
-     "name": "Hoppers",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/hoppers-26443616"
-    },
-    {
-     "name": "Animation",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Animation"
-    },
-    {
-     "name": "Adventure",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Adventure"
-    },
-    {
-     "name": "Comedy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
-    },
-    {
-     "name": "Piper Curda",
-     "category": "Cast",
-     "url": "stremio:///search?search=Piper%20Curda"
-    },
-    {
-     "name": "Bobby Moynihan",
-     "category": "Cast",
-     "url": "stremio:///search?search=Bobby%20Moynihan"
-    },
-    {
-     "name": "Jon Hamm",
-     "category": "Cast",
-     "url": "stremio:///search?search=Jon%20Hamm"
-    },
-    {
-     "name": "Daniel Chong",
-     "category": "Writers",
-     "url": "stremio:///search?search=Daniel%20Chong"
-    },
-    {
-     "name": "Jesse Andrews",
-     "category": "Writers",
-     "url": "stremio:///search?search=Jesse%20Andrews"
-    },
-    {
-     "name": "Jordan Harrison",
-     "category": "Writers",
-     "url": "stremio:///search?search=Jordan%20Harrison"
-    },
-    {
-     "name": "Daniel Chong",
-     "category": "Directors",
-     "url": "stremio:///search?search=Daniel%20Chong"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt26443616",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt26443616.jpg"
-  },
-  {
-   "name": "Way of the Warrior Kid",
-   "awards": "1 nomination total",
-   "cast": [
-    "Chris Pratt",
-    "Linda Cardellini",
-    "Jude Hill"
-   ],
-   "country": "United States",
-   "description": "Jake é um SEAL que, enquanto lesionado, se torna mentor do seu tímido sobrinho Marc. Usando os princípios do treino militar, Jake ensina Marc a ser um Pequeno Guerreiro, quando ele entra na secundária.",
-   "director": [
-    "McG"
-   ],
-   "genre": [
-    "Action",
-    "Adventure",
-    "Comedy"
-   ],
-   "imdbRating": "6.4",
-   "released": "2026-11-25T00:00:00.000Z",
-   "writer": [
-    "Will Staples",
-    "Jocko Willink"
-   ],
-   "year": "2026",
-   "runtime": "106 min",
-   "trailers": [
-    {
-     "source": "R1ECMLrwDYQ",
-     "type": "Trailer"
-    }
-   ],
-   "logo": "https://images.metahub.space/logo/medium/tt32213169/img",
-   "background": "https://images.metahub.space/background/medium/tt32213169/img",
-   "id": "tt32213169",
-   "genres": [
-    "Drama"
-   ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "Way of the Warrior Kid",
-     "ytId": "R1ECMLrwDYQ"
-    }
-   ],
-   "links": [
-    {
-     "name": "Way of the Warrior Kid",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/way-of-the-warrior-kid-32213169"
-    },
-    {
-     "name": "Action",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
-    },
-    {
-     "name": "Adventure",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Adventure"
-    },
-    {
-     "name": "Comedy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
-    },
-    {
-     "name": "Chris Pratt",
-     "category": "Cast",
-     "url": "stremio:///search?search=Chris%20Pratt"
-    },
-    {
-     "name": "Linda Cardellini",
-     "category": "Cast",
-     "url": "stremio:///search?search=Linda%20Cardellini"
-    },
-    {
-     "name": "Jude Hill",
-     "category": "Cast",
-     "url": "stremio:///search?search=Jude%20Hill"
-    },
-    {
-     "name": "Will Staples",
-     "category": "Writers",
-     "url": "stremio:///search?search=Will%20Staples"
-    },
-    {
-     "name": "Jocko Willink",
-     "category": "Writers",
-     "url": "stremio:///search?search=Jocko%20Willink"
-    },
-    {
-     "name": "McG",
-     "category": "Directors",
-     "url": "stremio:///search?search=McG"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt32213169",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt32213169.jpg"
-  },
-  {
-   "name": "Perfect Days",
-   "awards": "Nominated for 1 Oscar. 14 wins & 51 nominations total",
-   "cast": [
-    "Kôji Yakusho",
-    "Tokio Emoto",
-    "Arisa Nakano"
-   ],
-   "country": "Japan, Germany",
-   "description": "Neste delicado drama do quotidiano, Wim Wenders narra a história de Hirayama, um japonês que aparenta encontrar a felicidade numa vida simples enquanto empregado de limpeza de casas de banho em Tóquio. Para além da sua rotina meticulosa, Hirayama nutre uma paixão pela música, pelos livros e pela fotografia de árvores. Através de uma série de encontros inesperados, são revelados detalhes do seu passado que desencadeiam uma reflexão profundamente poética e comovente sobre a capacidade de encontrar beleza no mundo que nos rodeia.",
-   "director": [
-    "Wim Wenders"
-   ],
-   "genre": [
-    "Drama"
-   ],
-   "imdbRating": "7.9",
-   "released": "2023-12-21T00:00:00.000Z",
-   "writer": [
-    "Wim Wenders",
-    "Takuma Takasaki"
-   ],
-   "year": "2023",
-   "runtime": "124 min",
-   "trailers": [
-    {
-     "source": "Iv8YO5BXCAQ",
-     "type": "Trailer"
-    },
-    {
-     "source": "QzZBbX5A1FA",
-     "type": "Trailer"
-    },
-    {
-     "source": "HTgWYojq-z8",
-     "type": "Trailer"
-    }
-   ],
-   "background": "https://images.metahub.space/background/medium/tt27503384/img",
-   "logo": "https://images.metahub.space/logo/medium/tt27503384/img",
-   "id": "tt27503384",
-   "genres": [
-    "Drama"
-   ],
-   "releaseInfo": "2023",
-   "trailerStreams": [
-    {
-     "title": "Perfect Days",
-     "ytId": "Iv8YO5BXCAQ"
-    },
-    {
-     "title": "Perfect Days",
-     "ytId": "QzZBbX5A1FA"
-    },
-    {
-     "title": "Perfect Days",
-     "ytId": "HTgWYojq-z8"
-    }
-   ],
-   "links": [
-    {
-     "name": "7.9",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt27503384"
-    },
-    {
-     "name": "Perfect Days",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/perfect-days-27503384"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
-    },
-    {
-     "name": "Kôji Yakusho",
-     "category": "Cast",
-     "url": "stremio:///search?search=K%C3%B4ji%20Yakusho"
-    },
-    {
-     "name": "Tokio Emoto",
-     "category": "Cast",
-     "url": "stremio:///search?search=Tokio%20Emoto"
-    },
-    {
-     "name": "Arisa Nakano",
-     "category": "Cast",
-     "url": "stremio:///search?search=Arisa%20Nakano"
-    },
-    {
-     "name": "Wim Wenders",
-     "category": "Writers",
-     "url": "stremio:///search?search=Wim%20Wenders"
-    },
-    {
-     "name": "Takuma Takasaki",
-     "category": "Writers",
-     "url": "stremio:///search?search=Takuma%20Takasaki"
-    },
-    {
-     "name": "Wim Wenders",
-     "category": "Directors",
-     "url": "stremio:///search?search=Wim%20Wenders"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt27503384",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt27503384.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt10168670.jpg"
   }
  ]
 }

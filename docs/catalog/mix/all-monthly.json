@@ -355,63 +355,58 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt1160419.jpg"
   },
   {
-   "name": "MobLand",
-   "imdbRating": "8.4",
+   "name": "Harry Potter",
    "cast": [
-    "Tom Hardy",
-    "Pierce Brosnan",
-    "Paddy Considine"
+    "Arabella Stanton",
+    "Dominic McLaughlin",
+    "Alastair Stout"
    ],
-   "country": "United Kingdom, United States",
-   "description": "O poder está em jogo quando duas famílias criminosas em guerra se confrontam numa batalha que ameaça derrubar impérios e arruinar vidas.",
-   "director": null,
+   "country": "United States, United Kingdom",
+   "description": "Não há nada de especial em Harry Potter — pelo menos é o que diz sempre a sua tia Petúnia. No seu 11º aniversário, uma carta de admissão para a Escola de Magia e Feitiçaria de Hogwarts abre as portas para um mundo secreto de diversão, amizade e magia para Harry. Mas esta nova aventura traz consigo um grande risco, pois Harry é obrigado a enfrentar um perigoso inimigo do seu passado.",
    "genre": [
-    "Crime",
-    "Drama"
+    "Adventure",
+    "Drama",
+    "Fantasy"
    ],
-   "released": "2025-03-30T00:00:00.000Z",
+   "imdbRating": "8.1",
+   "released": "2026-12-25T00:00:00.000Z",
    "writer": [
-    "Ronan Bennett"
+    "Francesca Gardiner"
    ],
-   "year": "2025–",
+   "year": "2026–",
+   "runtime": null,
+   "status": "Upcoming",
+   "director": [],
+   "background": "https://images.metahub.space/background/medium/tt13918446/img",
+   "logo": "https://images.metahub.space/logo/medium/tt13918446/img",
    "trailers": [
     {
-     "source": "qKGgw7Ob5f4",
+     "source": "SJVmeJaS44s",
      "type": "Trailer"
     }
    ],
-   "runtime": "47 min",
-   "status": "Continuing",
-   "background": "https://images.metahub.space/background/medium/tt31510819/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31510819/img",
-   "awards": "Nominated for 1 BAFTA Award. 8 nominations total",
-   "id": "tt31510819",
+   "id": "tt13918446",
    "genres": [
-    "Crime",
-    "Drama"
+    "Sci-Fi & Fantasy",
+    "Action & Adventure"
    ],
-   "releaseInfo": "2025",
+   "releaseInfo": "2026",
    "trailerStreams": [
     {
-     "title": "MobLand",
-     "ytId": "qKGgw7Ob5f4"
+     "title": "Harry Potter",
+     "ytId": "SJVmeJaS44s"
     }
    ],
    "links": [
     {
-     "name": "8.3",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt31510819"
-    },
-    {
-     "name": "MobLand",
+     "name": "Harry Potter",
      "category": "share",
-     "url": "https://www.strem.io/s/series/mobland-31510819"
+     "url": "https://www.strem.io/s/series/harry-potter-13918446"
     },
     {
-     "name": "Crime",
+     "name": "Adventure",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Crime"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Adventure"
     },
     {
      "name": "Drama",
@@ -419,24 +414,29 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
     },
     {
-     "name": "Tom Hardy",
-     "category": "Cast",
-     "url": "stremio:///search?search=Tom%20Hardy"
+     "name": "Fantasy",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Fantasy"
     },
     {
-     "name": "Pierce Brosnan",
+     "name": "Arabella Stanton",
      "category": "Cast",
-     "url": "stremio:///search?search=Pierce%20Brosnan"
+     "url": "stremio:///search?search=Arabella%20Stanton"
     },
     {
-     "name": "Paddy Considine",
+     "name": "Dominic McLaughlin",
      "category": "Cast",
-     "url": "stremio:///search?search=Paddy%20Considine"
+     "url": "stremio:///search?search=Dominic%20McLaughlin"
     },
     {
-     "name": "Ronan Bennett",
+     "name": "Alastair Stout",
+     "category": "Cast",
+     "url": "stremio:///search?search=Alastair%20Stout"
+    },
+    {
+     "name": "Francesca Gardiner",
      "category": "Writers",
-     "url": "stremio:///search?search=Ronan%20Bennett"
+     "url": "stremio:///search?search=Francesca%20Gardiner"
     }
    ],
    "behaviorHints": {
@@ -445,7 +445,7 @@
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31510819.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt13918446.jpg"
   },
   {
    "name": "Project Hail Mary",
@@ -597,58 +597,63 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt12042730.jpg"
   },
   {
-   "name": "Harry Potter",
+   "name": "MobLand",
+   "imdbRating": "8.4",
    "cast": [
-    "Arabella Stanton",
-    "Dominic McLaughlin",
-    "Alastair Stout"
+    "Tom Hardy",
+    "Pierce Brosnan",
+    "Paddy Considine"
    ],
-   "country": "United States, United Kingdom",
-   "description": "Não há nada de especial em Harry Potter — pelo menos é o que diz sempre a sua tia Petúnia. No seu 11º aniversário, uma carta de admissão para a Escola de Magia e Feitiçaria de Hogwarts abre as portas para um mundo secreto de diversão, amizade e magia para Harry. Mas esta nova aventura traz consigo um grande risco, pois Harry é obrigado a enfrentar um perigoso inimigo do seu passado.",
+   "country": "United Kingdom, United States",
+   "description": "O poder está em jogo quando duas famílias criminosas em guerra se confrontam numa batalha que ameaça derrubar impérios e arruinar vidas.",
+   "director": null,
    "genre": [
-    "Adventure",
-    "Drama",
-    "Fantasy"
+    "Crime",
+    "Drama"
    ],
-   "imdbRating": "8.1",
-   "released": "2026-12-25T00:00:00.000Z",
+   "released": "2025-03-30T00:00:00.000Z",
    "writer": [
-    "Francesca Gardiner"
+    "Ronan Bennett"
    ],
-   "year": "2026–",
-   "runtime": null,
-   "status": "Upcoming",
-   "director": [],
-   "background": "https://images.metahub.space/background/medium/tt13918446/img",
-   "logo": "https://images.metahub.space/logo/medium/tt13918446/img",
+   "year": "2025–",
    "trailers": [
     {
-     "source": "SJVmeJaS44s",
+     "source": "qKGgw7Ob5f4",
      "type": "Trailer"
     }
    ],
-   "id": "tt13918446",
+   "runtime": "47 min",
+   "status": "Continuing",
+   "background": "https://images.metahub.space/background/medium/tt31510819/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31510819/img",
+   "awards": "Nominated for 1 BAFTA Award. 8 nominations total",
+   "id": "tt31510819",
    "genres": [
-    "Sci-Fi & Fantasy",
-    "Action & Adventure"
+    "Crime",
+    "Drama"
    ],
-   "releaseInfo": "2026",
+   "releaseInfo": "2025",
    "trailerStreams": [
     {
-     "title": "Harry Potter",
-     "ytId": "SJVmeJaS44s"
+     "title": "MobLand",
+     "ytId": "qKGgw7Ob5f4"
     }
    ],
    "links": [
     {
-     "name": "Harry Potter",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/harry-potter-13918446"
+     "name": "8.3",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt31510819"
     },
     {
-     "name": "Adventure",
+     "name": "MobLand",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/mobland-31510819"
+    },
+    {
+     "name": "Crime",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Adventure"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Crime"
     },
     {
      "name": "Drama",
@@ -656,29 +661,24 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
     },
     {
-     "name": "Fantasy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Fantasy"
-    },
-    {
-     "name": "Arabella Stanton",
+     "name": "Tom Hardy",
      "category": "Cast",
-     "url": "stremio:///search?search=Arabella%20Stanton"
+     "url": "stremio:///search?search=Tom%20Hardy"
     },
     {
-     "name": "Dominic McLaughlin",
+     "name": "Pierce Brosnan",
      "category": "Cast",
-     "url": "stremio:///search?search=Dominic%20McLaughlin"
+     "url": "stremio:///search?search=Pierce%20Brosnan"
     },
     {
-     "name": "Alastair Stout",
+     "name": "Paddy Considine",
      "category": "Cast",
-     "url": "stremio:///search?search=Alastair%20Stout"
+     "url": "stremio:///search?search=Paddy%20Considine"
     },
     {
-     "name": "Francesca Gardiner",
+     "name": "Ronan Bennett",
      "category": "Writers",
-     "url": "stremio:///search?search=Francesca%20Gardiner"
+     "url": "stremio:///search?search=Ronan%20Bennett"
     }
    ],
    "behaviorHints": {
@@ -687,7 +687,7 @@
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt13918446.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt31510819.jpg"
   },
   {
    "name": "The Dog Stars",
@@ -878,131 +878,118 @@
    "imdbRating": "6.6"
   },
   {
-   "name": "Nuremberg",
-   "awards": "4 wins & 20 nominations total",
+   "name": "The Further Mis-Adventures of Cliff Booth",
    "cast": [
-    "Rami Malek",
-    "Russell Crowe",
-    "Michael Shannon"
+    "Brad Pitt",
+    "Elizabeth Debicki",
+    "Scott Caan"
    ],
-   "country": "United States, Hungary",
-   "description": "O psiquiatra americano Douglas Kelley, encarregado de determinar se os prisioneiros nazis estão aptos para serem julgados pelos seus crimes de guerra, vê-se envolvido numa complexa batalha de inteligência com o braço direito de Hitler, Hermann Göring.",
+   "country": "United States",
+   "description": "O ano é 1977. A cidade de Los Angeles está muito mudada, mas Cliff Booth continua a conhecer como ninguém os meandros da indústria cinematográfica. Oito anos depois dos acontecimentos relatados em “Era Uma Vez em... Hollywood” resolve, tão discretamente quanto possível, os problemas que os estúdios preferem manter longe dos olhares do público. Quando é chamado a intervir num caso que envolve um agente de talentos, uma estrela de televisão e dois misteriosos irmãos criminosos, vê-se a reavaliar não só as suas lealdades, mas também os seus próprios instintos.",
    "director": [
-    "James Vanderbilt"
+    "David Fincher"
    ],
    "genre": [
-    "Biography",
-    "Drama",
-    "History"
+    "Action",
+    "Comedy",
+    "Crime"
    ],
    "imdbRating": "7.3",
-   "released": "2025-11-07T00:00:00.000Z",
+   "released": "2026-12-23T00:00:00.000Z",
    "writer": [
-    "James Vanderbilt",
-    "Jack El-Hai"
+    "Quentin Tarantino"
    ],
-   "year": "2025",
-   "runtime": "149 min",
+   "year": "2026",
+   "runtime": "141 min",
    "trailers": [
     {
-     "source": "YWlCCVnZ4bo",
+     "source": "fJH-wfSXnWg",
      "type": "Trailer"
     },
     {
-     "source": "kl2V5l7H9mw",
-     "type": "Trailer"
-    },
-    {
-     "source": "WvAy9C-bipY",
+     "source": "RjEZaUBbUvU",
      "type": "Trailer"
     }
    ],
-   "background": "https://images.metahub.space/background/medium/tt29567915/img",
-   "logo": "https://images.metahub.space/logo/medium/tt29567915/img",
-   "id": "tt29567915",
+   "background": "https://images.metahub.space/background/medium/tt36408401/img",
+   "logo": "https://images.metahub.space/logo/medium/tt36408401/img",
+   "awards": "2 wins & 5 nominations total",
+   "id": "tt36408401",
    "genres": [
-    "História",
+    "Thriller",
+    "Comédia",
     "Drama"
    ],
-   "releaseInfo": "2025",
+   "releaseInfo": "2026",
    "trailerStreams": [
     {
-     "title": "Nuremberg",
-     "ytId": "YWlCCVnZ4bo"
+     "title": "The Further Mis-Adventures of Cliff Booth",
+     "ytId": "fJH-wfSXnWg"
     },
     {
-     "title": "Nuremberg",
-     "ytId": "kl2V5l7H9mw"
-    },
-    {
-     "title": "Nuremberg",
-     "ytId": "WvAy9C-bipY"
+     "title": "The Further Mis-Adventures of Cliff Booth",
+     "ytId": "RjEZaUBbUvU"
     }
    ],
    "links": [
     {
-     "name": "7.3",
+     "name": "7.7",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt29567915"
+     "url": "https://imdb.com/title/tt36408401"
     },
     {
-     "name": "Nuremberg",
+     "name": "The Further Mis-Adventures of Cliff Booth",
      "category": "share",
-     "url": "https://www.strem.io/s/movie/nuremberg-29567915"
+     "url": "https://www.strem.io/s/movie/the-further-mis-adventures-of-cliff-booth-36408401"
     },
     {
-     "name": "Biography",
+     "name": "Action",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Biography"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
     },
     {
-     "name": "Drama",
+     "name": "Comedy",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
     },
     {
-     "name": "History",
+     "name": "Crime",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=History"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Crime"
     },
     {
-     "name": "Rami Malek",
+     "name": "Brad Pitt",
      "category": "Cast",
-     "url": "stremio:///search?search=Rami%20Malek"
+     "url": "stremio:///search?search=Brad%20Pitt"
     },
     {
-     "name": "Russell Crowe",
+     "name": "Elizabeth Debicki",
      "category": "Cast",
-     "url": "stremio:///search?search=Russell%20Crowe"
+     "url": "stremio:///search?search=Elizabeth%20Debicki"
     },
     {
-     "name": "Michael Shannon",
+     "name": "Scott Caan",
      "category": "Cast",
-     "url": "stremio:///search?search=Michael%20Shannon"
+     "url": "stremio:///search?search=Scott%20Caan"
     },
     {
-     "name": "James Vanderbilt",
+     "name": "Quentin Tarantino",
      "category": "Writers",
-     "url": "stremio:///search?search=James%20Vanderbilt"
+     "url": "stremio:///search?search=Quentin%20Tarantino"
     },
     {
-     "name": "Jack El-Hai",
-     "category": "Writers",
-     "url": "stremio:///search?search=Jack%20El-Hai"
-    },
-    {
-     "name": "James Vanderbilt",
+     "name": "David Fincher",
      "category": "Directors",
-     "url": "stremio:///search?search=James%20Vanderbilt"
+     "url": "stremio:///search?search=David%20Fincher"
     }
    ],
    "behaviorHints": {
-    "defaultVideoId": "tt29567915",
+    "defaultVideoId": "tt36408401",
     "hasScheduledVideos": false
    },
    "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt29567915.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt36408401.jpg"
   },
   {
    "id": "tt37433759",
