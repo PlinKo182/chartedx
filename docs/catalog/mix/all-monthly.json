@@ -992,62 +992,118 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt36408401.jpg"
   },
   {
-   "id": "tt37433759",
-   "logo": "https://live.metahub.space/logo/medium/tt37433759/img",
-   "background": "https://live.metahub.space/background/medium/tt37433759/img",
-   "name": "TRINITY",
-   "description": "Uma oficial da marinha se envolve com o carismático secretário de defesa, mas descobre que ele pode fazer parte de uma conspiração perigosa.",
-   "genres": [
-    "Drama",
-    "War & Politics",
-    "Crime"
-   ],
-   "releaseInfo": "2026",
-   "status": "Upcoming",
-   "trailers": [],
    "cast": [
-    "Gugu Mbatha-Raw",
-    "Richard Madden",
-    "Marcia Gay Harden"
+    "Morfydd Clark",
+    "Ismael Cruz Cordova",
+    "Robert Aramayo"
    ],
-   "credits_cast": [
+   "country": "United States, New Zealand, Canada",
+   "description": "Situado na Segunda Era da Terra-média, milhares de anos antes dos eventos de O Hobbit e O Senhor dos Anéis, a série segue um elenco de personagens que enfrentam o ressurgimento do mal na Terra-média.",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "imdbRating": "6.8",
+   "name": "The Lord of the Rings: The Rings of Power",
+   "released": "2022-09-01T00:00:00.000Z",
+   "writer": [
+    "Patrick McKay",
+    "John D. Payne"
+   ],
+   "year": "2022–",
+   "status": "Continuing",
+   "director": [],
+   "background": "https://images.metahub.space/background/medium/tt7631058/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7631058/img",
+   "awards": "Nominated for 7 Primetime Emmys. 23 wins & 67 nominations total",
+   "runtime": "69 min",
+   "trailers": [
     {
-     "character": "Commander Katherine Decker",
-     "name": "Gugu Mbatha-Raw",
-     "profile_path": "/sHAnv0kw5JHzWBOP7gAezwqgl8J.jpg",
-     "id": 1216606
+     "source": "x8UAUAuKNcU",
+     "type": "Trailer"
     },
     {
-     "character": "Secretary of Defense Webb Preston",
-     "name": "Richard Madden",
-     "profile_path": "/9QQFfVZ6PLe3WVmOL56wGNOnbGL.jpg",
-     "id": 512991
-    },
-    {
-     "character": "Margaret Vandenburg",
-     "name": "Marcia Gay Harden",
-     "profile_path": "/5vxcHIHABJxqhweAsTiXVOhT4SE.jpg",
-     "id": 4726
-    },
-    {
-     "character": "Lt. Cmdr. Tom Reyes",
-     "name": "J. D. Pardo",
-     "profile_path": "/uS616imhPsa4kt8veloLGQffx6f.jpg",
-     "id": 81391
+     "source": "uYnQDsaxHZU",
+     "type": "Trailer"
     }
    ],
-   "credits_crew": [],
-   "director": [],
-   "language": "English",
-   "country": "United States",
+   "id": "tt7631058",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "releaseInfo": "2022",
+   "trailerStreams": [
+    {
+     "title": "The Lord of the Rings: The Rings of Power",
+     "ytId": "x8UAUAuKNcU"
+    },
+    {
+     "title": "The Lord of the Rings: The Rings of Power",
+     "ytId": "uYnQDsaxHZU"
+    }
+   ],
+   "links": [
+    {
+     "name": "6.8",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt7631058"
+    },
+    {
+     "name": "The Lord of the Rings: The Rings of Power",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/the-lord-of-the-rings-the-rings-of-power-7631058"
+    },
+    {
+     "name": "Action",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Action"
+    },
+    {
+     "name": "Adventure",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Adventure"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
+    },
+    {
+     "name": "Morfydd Clark",
+     "category": "Cast",
+     "url": "stremio:///search?search=Morfydd%20Clark"
+    },
+    {
+     "name": "Ismael Cruz Cordova",
+     "category": "Cast",
+     "url": "stremio:///search?search=Ismael%20Cruz%20Cordova"
+    },
+    {
+     "name": "Robert Aramayo",
+     "category": "Cast",
+     "url": "stremio:///search?search=Robert%20Aramayo"
+    },
+    {
+     "name": "Patrick McKay",
+     "category": "Writers",
+     "url": "stremio:///search?search=Patrick%20McKay"
+    },
+    {
+     "name": "John D. Payne",
+     "category": "Writers",
+     "url": "stremio:///search?search=John%20D.%20Payne"
+    }
+   ],
    "behaviorHints": {
     "defaultVideoId": null,
     "hasScheduledVideos": true
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37433759.jpg",
-   "imdbRating": "5.1"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt7631058.jpg"
   }
  ]
 }

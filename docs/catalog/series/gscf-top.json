@@ -208,66 +208,60 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt7631058.jpg"
   },
   {
-   "awards": "Nominated for 2 Primetime Emmys. 8 nominations total",
+   "name": "From",
    "cast": [
-    "Ellen Muth",
-    "Callum Blue",
-    "Jasmine Guy"
+    "Harold Perrineau",
+    "Catalina Sandino Moreno",
+    "David Alpay"
    ],
-   "country": "Canada, United States",
-   "description": "George informa Delores que encontrou um trabalho melhor e esta organiza-lhe uma festa de despedida. Mason recolhe a alma dum casal gay. Daisy é chamada para ajudar a alma de um jovem pintor que não consegue passar para o nível seguinte.",
-   "director": null,
-   "dvdRelease": null,
+   "country": "United States",
+   "description": "Uma cidade pesadelo no centro dos Estados Unidos prende todos aqueles que lá entram. Os seus residentes lutam para manter uma sensação de normalidade e procurar uma saída, mas também têm de sobreviver às ameaças da floresta à sua volta, incluindo as criaturas aterradoras que saem com o pôr do sol.",
    "genre": [
-    "Comedy",
     "Drama",
-    "Fantasy"
+    "Horror",
+    "Mystery"
    ],
-   "imdbRating": "8.1",
-   "name": "Dead Like Me",
-   "released": "2003-06-27T00:00:00.000Z",
-   "runtime": "56S min",
-   "status": "Ended",
+   "imdbRating": "7.7",
+   "released": "2022-02-20T00:00:00.000Z",
    "writer": [
-    "Bryan Fuller"
+    "John Griffin"
    ],
-   "year": "2003–2004",
-   "background": "https://images.metahub.space/background/medium/tt0348913/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0348913/img",
+   "year": "2022–",
+   "status": "Continuing",
+   "director": [],
+   "background": "https://images.metahub.space/background/medium/tt9813792/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9813792/img",
+   "awards": "3 wins & 35 nominations total",
+   "runtime": "51 min",
    "trailers": [
     {
-     "source": "cNHDFf1YLlc",
+     "source": "pDHqAj4eJcM",
      "type": "Trailer"
     }
    ],
-   "id": "tt0348913",
+   "id": "tt9813792",
    "genres": [
-    "Sci-Fi & Fantasy",
+    "Mistério",
     "Drama",
-    "Comédia"
+    "Sci-Fi & Fantasy"
    ],
-   "releaseInfo": "2003",
+   "releaseInfo": "2022",
    "trailerStreams": [
     {
-     "title": "Dead Like Me",
-     "ytId": "cNHDFf1YLlc"
+     "title": "From",
+     "ytId": "pDHqAj4eJcM"
     }
    ],
    "links": [
     {
-     "name": "8.1",
+     "name": "7.8",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt0348913"
+     "url": "https://imdb.com/title/tt9813792"
     },
     {
-     "name": "Dead Like Me",
+     "name": "From",
      "category": "share",
-     "url": "https://www.strem.io/s/series/dead-like-me-0348913"
-    },
-    {
-     "name": "Comedy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Comedy"
+     "url": "https://www.strem.io/s/series/from-9813792"
     },
     {
      "name": "Drama",
@@ -275,29 +269,34 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
     },
     {
-     "name": "Fantasy",
+     "name": "Horror",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Fantasy"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Horror"
     },
     {
-     "name": "Ellen Muth",
+     "name": "Mystery",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Mystery"
+    },
+    {
+     "name": "Harold Perrineau",
      "category": "Cast",
-     "url": "stremio:///search?search=Ellen%20Muth"
+     "url": "stremio:///search?search=Harold%20Perrineau"
     },
     {
-     "name": "Callum Blue",
+     "name": "Catalina Sandino Moreno",
      "category": "Cast",
-     "url": "stremio:///search?search=Callum%20Blue"
+     "url": "stremio:///search?search=Catalina%20Sandino%20Moreno"
     },
     {
-     "name": "Jasmine Guy",
+     "name": "David Alpay",
      "category": "Cast",
-     "url": "stremio:///search?search=Jasmine%20Guy"
+     "url": "stremio:///search?search=David%20Alpay"
     },
     {
-     "name": "Bryan Fuller",
+     "name": "John Griffin",
      "category": "Writers",
-     "url": "stremio:///search?search=Bryan%20Fuller"
+     "url": "stremio:///search?search=John%20Griffin"
     }
    ],
    "behaviorHints": {
@@ -306,7 +305,219 @@
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0348913.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt9813792.jpg"
+  },
+  {
+   "name": "The Handmaid's Tale",
+   "year": "2017–2025",
+   "runtime": "51 min",
+   "genre": [
+    "Drama",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "released": "2017-04-26T00:00:00.000Z",
+   "director": null,
+   "writer": [
+    "Bruce Miller"
+   ],
+   "cast": [
+    "Elisabeth Moss",
+    "Yvonne Strahovski",
+    "Ann Dowd"
+   ],
+   "imdbRating": "8.3",
+   "description": "Face a uma taxa de natalidade em queda, um regime fundamentalista começou a tratar as mulheres como propriedade. Offred é uma das poucas mulheres férteis que restam, ela é uma Serva, uma das castas de mulheres submetidas à escravatura sexual numa tentativa de repovoar o mundo.",
+   "country": "United States",
+   "awards": "Won 15 Primetime Emmys. 98 wins & 298 nominations total",
+   "dvdRelease": null,
+   "status": "Ended",
+   "background": "https://images.metahub.space/background/medium/tt5834204/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5834204/img",
+   "trailers": [
+    {
+     "source": "81PyH5TH-NQ",
+     "type": "Trailer"
+    }
+   ],
+   "id": "tt5834204",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy",
+    "Action & Adventure"
+   ],
+   "releaseInfo": "2017",
+   "trailerStreams": [
+    {
+     "title": "The Handmaid's Tale",
+     "ytId": "81PyH5TH-NQ"
+    }
+   ],
+   "links": [
+    {
+     "name": "8.3",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt5834204"
+    },
+    {
+     "name": "The Handmaid's Tale",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/the-handmaids-tale-5834204"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
+    },
+    {
+     "name": "Sci-Fi",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Sci-Fi"
+    },
+    {
+     "name": "Thriller",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Thriller"
+    },
+    {
+     "name": "Elisabeth Moss",
+     "category": "Cast",
+     "url": "stremio:///search?search=Elisabeth%20Moss"
+    },
+    {
+     "name": "Yvonne Strahovski",
+     "category": "Cast",
+     "url": "stremio:///search?search=Yvonne%20Strahovski"
+    },
+    {
+     "name": "Ann Dowd",
+     "category": "Cast",
+     "url": "stremio:///search?search=Ann%20Dowd"
+    },
+    {
+     "name": "Bruce Miller",
+     "category": "Writers",
+     "url": "stremio:///search?search=Bruce%20Miller"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt5834204.jpg"
+  },
+  {
+   "name": "Lanterns",
+   "cast": [
+    "Aaron Pierre",
+    "Kyle Chandler",
+    "Kelly Macdonald"
+   ],
+   "country": "United States",
+   "description": "Dois polícias intergalácticos, o recruta novato John Stewart e o lendário Lanterna Verde Hal Jordan, vêem-se envolvidos num mistério sombrio que se passa na Terra enquanto investigam um assassinato no coração dos Estados Unidos.",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Crime"
+   ],
+   "imdbRating": "7.7",
+   "released": "2026-08-16T00:00:00.000Z",
+   "year": "2026–",
+   "runtime": "53 min",
+   "status": "Continuing",
+   "trailers": [
+    {
+     "source": "7UIBOsuUwc4",
+     "type": "Trailer"
+    }
+   ],
+   "director": [],
+   "writer": [
+    "Tom King",
+    "Damon Lindelof",
+    "Chris Mundy"
+   ],
+   "background": "https://images.metahub.space/background/medium/tt26545992/img",
+   "logo": "https://images.metahub.space/logo/medium/tt26545992/img",
+   "id": "tt26545992",
+   "genres": [
+    "Drama",
+    "Mistério",
+    "Sci-Fi & Fantasy"
+   ],
+   "releaseInfo": "2026",
+   "trailerStreams": [
+    {
+     "title": "Lanterns",
+     "ytId": "7UIBOsuUwc4"
+    }
+   ],
+   "links": [
+    {
+     "name": "8.4",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt26545992"
+    },
+    {
+     "name": "Lanterns",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/lanterns-26545992"
+    },
+    {
+     "name": "Action",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Action"
+    },
+    {
+     "name": "Adventure",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Adventure"
+    },
+    {
+     "name": "Crime",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Crime"
+    },
+    {
+     "name": "Aaron Pierre",
+     "category": "Cast",
+     "url": "stremio:///search?search=Aaron%20Pierre"
+    },
+    {
+     "name": "Kyle Chandler",
+     "category": "Cast",
+     "url": "stremio:///search?search=Kyle%20Chandler"
+    },
+    {
+     "name": "Kelly Macdonald",
+     "category": "Cast",
+     "url": "stremio:///search?search=Kelly%20Macdonald"
+    },
+    {
+     "name": "Tom King",
+     "category": "Writers",
+     "url": "stremio:///search?search=Tom%20King"
+    },
+    {
+     "name": "Damon Lindelof",
+     "category": "Writers",
+     "url": "stremio:///search?search=Damon%20Lindelof"
+    },
+    {
+     "name": "Chris Mundy",
+     "category": "Writers",
+     "url": "stremio:///search?search=Chris%20Mundy"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt26545992.jpg"
   },
   {
    "awards": "15 wins & 44 nominations total",
@@ -416,201 +627,6 @@
    "type": "series",
    "posterShape": "poster",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt2250192.jpg"
-  },
-  {
-   "id": "tt14375500",
-   "logo": "https://live.metahub.space/logo/medium/tt14375500/img",
-   "background": "https://live.metahub.space/background/medium/tt14375500/img",
-   "name": "The Protected: The Return",
-   "description": "Dez anos se passaram desde que a família Castillo Rey teve um final feliz. Mas a vida continua e o passar do tempo, o destino e um acontecimento desconhecido que descobriremos nesta nova etapa, os separam. Agora, uma séria ameaça paira sobre eles, que os confrontará com uma nova missão.",
-   "genres": [
-    "Sci-Fi & Fantasy",
-    "Comédia",
-    "Drama"
-   ],
-   "releaseInfo": "2021",
-   "status": "Ended",
-   "runtime": "50 min",
-   "trailers": [],
-   "cast": [
-    "Antonio Garrido",
-    "Ana Fernández",
-    "Luis Fernández"
-   ],
-   "credits_cast": [
-    {
-     "character": "Mario Montero",
-     "name": "Antonio Garrido",
-     "profile_path": "/mWIMF5dYKq81cKnXvty7pFtHvf.jpg",
-     "id": 84775
-    },
-    {
-     "character": "Sandra Olaiz Benedetti",
-     "name": "Ana Fernández",
-     "profile_path": "/kO9RMBpLcY6pZbFC4LEsx9MfncU.jpg",
-     "id": 1331653
-    },
-    {
-     "character": "Culebra Izquierdo",
-     "name": "Luis Fernández",
-     "profile_path": "/sqY7Tf9rlTR6zMZ7h5P9uGIfARF.jpg",
-     "id": 1443418
-    },
-    {
-     "character": "Lucas López Gallego",
-     "name": "Mario Marzo",
-     "profile_path": "/pZlnYBgSYH3TPuGM8jrcajUAA63.jpg",
-     "id": 1262749
-    },
-    {
-     "character": "Lucía Sánchez Hernández",
-     "name": "Maggie García",
-     "profile_path": "/rDHTtPSI80kKpjGjFbOFv8UbL9M.jpg",
-     "id": 3053482
-    },
-    {
-     "character": "Carlitos Montero Hornillos",
-     "name": "Daniel Avilés",
-     "profile_path": "/m4xTRjmykQ0dHKoKv7QzdDE14p8.jpg",
-     "id": 1279110
-    },
-    {
-     "character": "Dora Izquierdo Olaiz",
-     "name": "Cosette Silguero",
-     "profile_path": "/9PW6oswKGNzHMNsCFZoeQKoLxz2.jpg",
-     "id": 3056391
-    },
-    {
-     "character": "Rosa Ruano",
-     "name": "Gracia Olayo",
-     "profile_path": "/afwsR8W7sH4ixDui2baAFnehIiM.jpg",
-     "id": 982296
-    },
-    {
-     "character": "Borja Ruano Ruano",
-     "name": "Javier Mendo",
-     "profile_path": "/1gHAvo2e6i5flW5QPbIFTATqjrF.jpg",
-     "id": 1942490
-    },
-    {
-     "character": "Antonio Ruano",
-     "name": "Óscar Ladoire",
-     "profile_path": "/wJtzFwQMQnEu4krHcnDxiUkkiDG.jpg",
-     "id": 37559
-    }
-   ],
-   "credits_crew": [],
-   "director": [],
-   "imdbRating": "6.6",
-   "language": "Spanish",
-   "country": "Spain",
-   "awards": "1 nomination total",
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt14375500.jpg"
-  },
-  {
-   "name": "Legacies",
-   "cast": [
-    "Danielle Rose Russell",
-    "Aria Shahghasemi",
-    "Jenny Boyd"
-   ],
-   "country": "United States",
-   "description": "Continuando a tradição de The Vampire Diaries e The Originals, a história da próxima geração de seres sobrenaturais na Escola Salvatore para Jovens e Super-dotados. A filha de Klaus Mikaelson, Hope Mikaelson, de 17 anos; as gémeas de Alaric Saltzman, Lizzie e Josie Saltzman; e outros jovens adultos amadurecem da maneira mais anti-convencional possível, nutridos para serem os seus melhores eus ... apesar dos seus piores impulsos. As jovens bruxas, vampiros e lobisomens irão tornar-se os heróis que eles querem ser - ou os vilões que nasceram para ser?",
-   "genre": [
-    "Adventure",
-    "Drama",
-    "Fantasy"
-   ],
-   "imdbRating": "7.1",
-   "released": "2018-10-25T00:00:00.000Z",
-   "runtime": "42 min",
-   "year": "2018–2022",
-   "status": "Ended",
-   "director": [],
-   "writer": [
-    "Julie Plec"
-   ],
-   "background": "https://images.metahub.space/background/medium/tt8103070/img",
-   "logo": "https://images.metahub.space/logo/medium/tt8103070/img",
-   "awards": "3 nominations total",
-   "trailers": [
-    {
-     "source": "xHHM5VTATJo",
-     "type": "Trailer"
-    }
-   ],
-   "id": "tt8103070",
-   "genres": [
-    "Sci-Fi & Fantasy",
-    "Drama"
-   ],
-   "releaseInfo": "2018",
-   "trailerStreams": [
-    {
-     "title": "Legacies",
-     "ytId": "xHHM5VTATJo"
-    }
-   ],
-   "links": [
-    {
-     "name": "7.2",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt8103070"
-    },
-    {
-     "name": "Legacies",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/legacies-8103070"
-    },
-    {
-     "name": "Adventure",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Adventure"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
-    },
-    {
-     "name": "Fantasy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Fantasy"
-    },
-    {
-     "name": "Danielle Rose Russell",
-     "category": "Cast",
-     "url": "stremio:///search?search=Danielle%20Rose%20Russell"
-    },
-    {
-     "name": "Aria Shahghasemi",
-     "category": "Cast",
-     "url": "stremio:///search?search=Aria%20Shahghasemi"
-    },
-    {
-     "name": "Jenny Boyd",
-     "category": "Cast",
-     "url": "stremio:///search?search=Jenny%20Boyd"
-    },
-    {
-     "name": "Julie Plec",
-     "category": "Writers",
-     "url": "stremio:///search?search=Julie%20Plec"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt8103070.jpg"
   },
   {
    "name": "Re: Zero - Starting Life in Another World",
@@ -731,75 +747,285 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt5607616.jpg"
   },
   {
-   "awards": "42 wins & 88 nominations total",
+   "name": "A Knight of the Seven Kingdoms",
    "cast": [
-    "Jessie James Grelle",
-    "Bryce Papenbrook",
-    "Trina Nishimura"
+    "Peter Claffey",
+    "Dexter Sol Ansell",
+    "Daniel Ings"
    ],
-   "country": "Japan",
-   "description": "Há cem anos, gigantes grotescos, conhecidos por Titãs, apareceram e consumiram quase toda a humanidade. Os sobreviventes refugiaram-se em cidades protegidas por muros de 50 metros de altura. Hoje, a ameaça dos Titãs não passa de uma memória distante e um rapaz chamado Eren deseja explorar o mundo para lá das muralhas. Mas o sonho transforma-se em pesadelo quando os Titãs regressam e a humanidade encontra-se, mais uma vez, à beira da extinção.",
-   "director": null,
-   "dvdRelease": null,
+   "country": "United States",
+   "description": "Um século antes dos acontecimentos de Game of Thrones, havia Sor Duncan, o Alto, e o seu escudeiro, Egg.",
    "genre": [
-    "Animation",
-    "Action",
-    "Adventure"
+    "Adventure",
+    "Drama",
+    "Fantasy"
    ],
-   "imdbRating": "9.1",
-   "name": "Attack on Titan",
-   "released": "2013-09-28T00:00:00.000Z",
-   "runtime": "25 min",
-   "status": "Ended",
+   "imdbRating": "8.6",
+   "released": "2026-01-18T00:00:00.000Z",
+   "year": "2026–",
+   "runtime": "33 min",
+   "status": "Continuing",
+   "director": [],
    "writer": [
-    "Yasuko Kobayashi",
-    "Hiroshi Seko"
+    "George R.R. Martin",
+    "Ira Parker"
    ],
-   "year": "2013–2023",
-   "background": "https://images.metahub.space/background/medium/tt2560140/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2560140/img",
+   "background": "https://images.metahub.space/background/medium/tt27497448/img",
+   "logo": "https://images.metahub.space/logo/medium/tt27497448/img",
    "trailers": [
     {
-     "source": "HJaUvV9Hwgs",
+     "source": "sItUCKJQLTU",
      "type": "Trailer"
     },
     {
-     "source": "luYOt2-c2TI",
+     "source": "UPFRItMOgPo",
      "type": "Trailer"
     }
    ],
-   "id": "tt2560140",
+   "awards": "Nominated for 1 Primetime Emmy. 13 nominations total",
+   "id": "tt27497448",
    "genres": [
-    "Animação",
+    "Drama",
     "Sci-Fi & Fantasy",
     "Action & Adventure"
    ],
-   "releaseInfo": "2013",
+   "releaseInfo": "2026",
    "trailerStreams": [
     {
-     "title": "Attack on Titan",
-     "ytId": "HJaUvV9Hwgs"
+     "title": "A Knight of the Seven Kingdoms",
+     "ytId": "sItUCKJQLTU"
     },
     {
-     "title": "Attack on Titan",
-     "ytId": "luYOt2-c2TI"
+     "title": "A Knight of the Seven Kingdoms",
+     "ytId": "UPFRItMOgPo"
     }
    ],
    "links": [
     {
-     "name": "9.1",
+     "name": "8.6",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt2560140"
+     "url": "https://imdb.com/title/tt27497448"
     },
     {
-     "name": "Attack on Titan",
+     "name": "A Knight of the Seven Kingdoms",
      "category": "share",
-     "url": "https://www.strem.io/s/series/attack-on-titan-2560140"
+     "url": "https://www.strem.io/s/series/a-knight-of-the-seven-kingdoms-27497448"
     },
     {
-     "name": "Animation",
+     "name": "Adventure",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Animation"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Adventure"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
+    },
+    {
+     "name": "Fantasy",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Fantasy"
+    },
+    {
+     "name": "Peter Claffey",
+     "category": "Cast",
+     "url": "stremio:///search?search=Peter%20Claffey"
+    },
+    {
+     "name": "Dexter Sol Ansell",
+     "category": "Cast",
+     "url": "stremio:///search?search=Dexter%20Sol%20Ansell"
+    },
+    {
+     "name": "Daniel Ings",
+     "category": "Cast",
+     "url": "stremio:///search?search=Daniel%20Ings"
+    },
+    {
+     "name": "George R.R. Martin",
+     "category": "Writers",
+     "url": "stremio:///search?search=George%20R.R.%20Martin"
+    },
+    {
+     "name": "Ira Parker",
+     "category": "Writers",
+     "url": "stremio:///search?search=Ira%20Parker"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt27497448.jpg"
+  },
+  {
+   "id": "tt14375500",
+   "logo": "https://live.metahub.space/logo/medium/tt14375500/img",
+   "background": "https://live.metahub.space/background/medium/tt14375500/img",
+   "name": "The Protected: The Return",
+   "description": "Dez anos se passaram desde que a família Castillo Rey teve um final feliz. Mas a vida continua e o passar do tempo, o destino e um acontecimento desconhecido que descobriremos nesta nova etapa, os separam. Agora, uma séria ameaça paira sobre eles, que os confrontará com uma nova missão.",
+   "genres": [
+    "Sci-Fi & Fantasy",
+    "Comédia",
+    "Drama"
+   ],
+   "releaseInfo": "2021",
+   "status": "Ended",
+   "runtime": "50 min",
+   "trailers": [],
+   "cast": [
+    "Antonio Garrido",
+    "Ana Fernández",
+    "Luis Fernández"
+   ],
+   "credits_cast": [
+    {
+     "character": "Mario Montero",
+     "name": "Antonio Garrido",
+     "profile_path": "/mWIMF5dYKq81cKnXvty7pFtHvf.jpg",
+     "id": 84775
+    },
+    {
+     "character": "Sandra Olaiz Benedetti",
+     "name": "Ana Fernández",
+     "profile_path": "/kO9RMBpLcY6pZbFC4LEsx9MfncU.jpg",
+     "id": 1331653
+    },
+    {
+     "character": "Culebra Izquierdo",
+     "name": "Luis Fernández",
+     "profile_path": "/sqY7Tf9rlTR6zMZ7h5P9uGIfARF.jpg",
+     "id": 1443418
+    },
+    {
+     "character": "Lucas López Gallego",
+     "name": "Mario Marzo",
+     "profile_path": "/pZlnYBgSYH3TPuGM8jrcajUAA63.jpg",
+     "id": 1262749
+    },
+    {
+     "character": "Lucía Sánchez Hernández",
+     "name": "Maggie García",
+     "profile_path": "/rDHTtPSI80kKpjGjFbOFv8UbL9M.jpg",
+     "id": 3053482
+    },
+    {
+     "character": "Carlitos Montero Hornillos",
+     "name": "Daniel Avilés",
+     "profile_path": "/m4xTRjmykQ0dHKoKv7QzdDE14p8.jpg",
+     "id": 1279110
+    },
+    {
+     "character": "Dora Izquierdo Olaiz",
+     "name": "Cosette Silguero",
+     "profile_path": "/9PW6oswKGNzHMNsCFZoeQKoLxz2.jpg",
+     "id": 3056391
+    },
+    {
+     "character": "Rosa Ruano",
+     "name": "Gracia Olayo",
+     "profile_path": "/afwsR8W7sH4ixDui2baAFnehIiM.jpg",
+     "id": 982296
+    },
+    {
+     "character": "Borja Ruano Ruano",
+     "name": "Javier Mendo",
+     "profile_path": "/1gHAvo2e6i5flW5QPbIFTATqjrF.jpg",
+     "id": 1942490
+    },
+    {
+     "character": "Antonio Ruano",
+     "name": "Óscar Ladoire",
+     "profile_path": "/wJtzFwQMQnEu4krHcnDxiUkkiDG.jpg",
+     "id": 37559
+    }
+   ],
+   "credits_crew": [],
+   "director": [],
+   "imdbRating": "6.6",
+   "language": "Spanish",
+   "country": "Spain",
+   "awards": "1 nomination total",
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt14375500.jpg"
+  },
+  {
+   "cast": [
+    "Pedro Pascal",
+    "Chris Bartlett",
+    "Katee Sackhoff"
+   ],
+   "country": "United States",
+   "description": "Depois da queda do Império Galáctico, a desordem espalhou-se pela galáxia. Um combatente solitário faz o seu caminho pelos territórios exteriores, ganhando a vida como caçador de recompensas.",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "imdbRating": "8.6",
+   "name": "The Mandalorian",
+   "released": "2019-11-12T00:00:00.000Z",
+   "runtime": "40 min",
+   "writer": [
+    "Jon Favreau"
+   ],
+   "year": "2019–2023",
+   "status": "Ended",
+   "director": [],
+   "background": "https://images.metahub.space/background/medium/tt8111088/img",
+   "logo": "https://images.metahub.space/logo/medium/tt8111088/img",
+   "awards": "Won 15 Primetime Emmys. 62 wins & 158 nominations total",
+   "trailers": [
+    {
+     "source": "2RVnrBLOBcI",
+     "type": "Trailer"
+    },
+    {
+     "source": "XmI7WKrAtqs",
+     "type": "Trailer"
+    },
+    {
+     "source": "aOC8E8z_ifw",
+     "type": "Trailer"
+    }
+   ],
+   "id": "tt8111088",
+   "genres": [
+    "Sci-Fi & Fantasy",
+    "Action & Adventure"
+   ],
+   "releaseInfo": "2019",
+   "trailerStreams": [
+    {
+     "title": "The Mandalorian",
+     "ytId": "2RVnrBLOBcI"
+    },
+    {
+     "title": "The Mandalorian",
+     "ytId": "XmI7WKrAtqs"
+    },
+    {
+     "title": "The Mandalorian",
+     "ytId": "aOC8E8z_ifw"
+    }
+   ],
+   "links": [
+    {
+     "name": "8.6",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt8111088"
+    },
+    {
+     "name": "The Mandalorian",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/the-mandalorian-8111088"
     },
     {
      "name": "Action",
@@ -812,29 +1038,29 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Adventure"
     },
     {
-     "name": "Jessie James Grelle",
-     "category": "Cast",
-     "url": "stremio:///search?search=Jessie%20James%20Grelle"
+     "name": "Fantasy",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Fantasy"
     },
     {
-     "name": "Bryce Papenbrook",
+     "name": "Pedro Pascal",
      "category": "Cast",
-     "url": "stremio:///search?search=Bryce%20Papenbrook"
+     "url": "stremio:///search?search=Pedro%20Pascal"
     },
     {
-     "name": "Trina Nishimura",
+     "name": "Chris Bartlett",
      "category": "Cast",
-     "url": "stremio:///search?search=Trina%20Nishimura"
+     "url": "stremio:///search?search=Chris%20Bartlett"
     },
     {
-     "name": "Yasuko Kobayashi",
+     "name": "Katee Sackhoff",
+     "category": "Cast",
+     "url": "stremio:///search?search=Katee%20Sackhoff"
+    },
+    {
+     "name": "Jon Favreau",
      "category": "Writers",
-     "url": "stremio:///search?search=Yasuko%20Kobayashi"
-    },
-    {
-     "name": "Hiroshi Seko",
-     "category": "Writers",
-     "url": "stremio:///search?search=Hiroshi%20Seko"
+     "url": "stremio:///search?search=Jon%20Favreau"
     }
    ],
    "behaviorHints": {
@@ -843,220 +1069,7 @@
    },
    "type": "series",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt2560140.jpg"
-  },
-  {
-   "awards": "Won 17 Primetime Emmys. 132 wins & 413 nominations total",
-   "cast": [
-    "Lady Gaga",
-    "Kathy Bates",
-    "Angela Bassett"
-   ],
-   "country": "United States",
-   "description": "É uma série de televisão norte-americana de terror-drama. Descrita como uma série antológica, cada temporada é concebida como uma mini-série independente, seguindo um conjunto de personagens e ambientes distintos e com enredo único por temporada.",
-   "director": null,
-   "dvdRelease": null,
-   "genre": [
-    "Drama",
-    "Horror",
-    "Sci-Fi"
-   ],
-   "imdbRating": "7.9",
-   "name": "American Horror Story",
-   "released": "2011-10-05T00:00:00.000Z",
-   "runtime": "44 min",
-   "status": "Continuing",
-   "writer": [
-    "Brad Falchuk",
-    "Ryan Murphy",
-    "Halley Feiffer"
-   ],
-   "year": "2011–",
-   "background": "https://images.metahub.space/background/medium/tt1844624/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1844624/img",
-   "trailers": [
-    {
-     "source": "nLJR2twdK00",
-     "type": "Trailer"
-    }
-   ],
-   "id": "tt1844624",
-   "genres": [
-    "Drama",
-    "Mistério",
-    "Sci-Fi & Fantasy"
-   ],
-   "releaseInfo": "2011",
-   "trailerStreams": [
-    {
-     "title": "American Horror Story",
-     "ytId": "nLJR2twdK00"
-    }
-   ],
-   "links": [
-    {
-     "name": "7.9",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt1844624"
-    },
-    {
-     "name": "American Horror Story",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/american-horror-story-1844624"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
-    },
-    {
-     "name": "Horror",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Horror"
-    },
-    {
-     "name": "Sci-Fi",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Sci-Fi"
-    },
-    {
-     "name": "Lady Gaga",
-     "category": "Cast",
-     "url": "stremio:///search?search=Lady%20Gaga"
-    },
-    {
-     "name": "Kathy Bates",
-     "category": "Cast",
-     "url": "stremio:///search?search=Kathy%20Bates"
-    },
-    {
-     "name": "Angela Bassett",
-     "category": "Cast",
-     "url": "stremio:///search?search=Angela%20Bassett"
-    },
-    {
-     "name": "Brad Falchuk",
-     "category": "Writers",
-     "url": "stremio:///search?search=Brad%20Falchuk"
-    },
-    {
-     "name": "Ryan Murphy",
-     "category": "Writers",
-     "url": "stremio:///search?search=Ryan%20Murphy"
-    },
-    {
-     "name": "Halley Feiffer",
-     "category": "Writers",
-     "url": "stremio:///search?search=Halley%20Feiffer"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt1844624.jpg"
-  },
-  {
-   "name": "Severance",
-   "cast": [
-    "Adam Scott",
-    "Britt Lower",
-    "Zach Cherry"
-   ],
-   "country": "United States",
-   "description": "Mark lidera uma equipa de funcionários de escritório cujas memórias foram cirurgicamente divididas entre os seus empregos e as suas vidas pessoais. Quando um misterioso colega aparece fora do trabalho, inicia uma jornada para descobrir a verdade sobre os seus empregos.",
-   "genre": [
-    "Drama",
-    "Mystery",
-    "Sci-Fi"
-   ],
-   "imdbRating": "8.6",
-   "released": "2022-02-18T00:00:00.000Z",
-   "year": "2022–",
-   "director": [],
-   "writer": [
-    "Dan Erickson"
-   ],
-   "status": "Continuing",
-   "background": "https://images.metahub.space/background/medium/tt11280740/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11280740/img",
-   "awards": "Won 10 Primetime Emmys. 51 wins & 201 nominations total",
-   "runtime": "49 min",
-   "trailers": [
-    {
-     "source": "xEQP4VVuyrY",
-     "type": "Trailer"
-    }
-   ],
-   "id": "tt11280740",
-   "genres": [
-    "Drama",
-    "Mistério",
-    "Sci-Fi & Fantasy"
-   ],
-   "releaseInfo": "2022",
-   "trailerStreams": [
-    {
-     "title": "Severance",
-     "ytId": "xEQP4VVuyrY"
-    }
-   ],
-   "links": [
-    {
-     "name": "8.6",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt11280740"
-    },
-    {
-     "name": "Severance",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/severance-11280740"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
-    },
-    {
-     "name": "Mystery",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Mystery"
-    },
-    {
-     "name": "Sci-Fi",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Sci-Fi"
-    },
-    {
-     "name": "Adam Scott",
-     "category": "Cast",
-     "url": "stremio:///search?search=Adam%20Scott"
-    },
-    {
-     "name": "Britt Lower",
-     "category": "Cast",
-     "url": "stremio:///search?search=Britt%20Lower"
-    },
-    {
-     "name": "Zach Cherry",
-     "category": "Cast",
-     "url": "stremio:///search?search=Zach%20Cherry"
-    },
-    {
-     "name": "Dan Erickson",
-     "category": "Writers",
-     "url": "stremio:///search?search=Dan%20Erickson"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt11280740.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt8111088.jpg"
   }
  ]
 }
