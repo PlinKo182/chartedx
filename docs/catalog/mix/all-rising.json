@@ -1,78 +1,168 @@
 {
  "metas": [
   {
-   "awards": "Won 1 Oscar. 18 wins & 14 nominations total",
    "cast": [
-    "Keir Dullea",
-    "Gary Lockwood",
-    "William Sylvester"
+    "Charlotte Vega",
+    "Adain Bradley",
+    "Bill Sage"
    ],
-   "country": "United Kingdom, United States",
-   "description": "Quando um artefacto misterioso é descoberto na Lua, é enviada uma nave espacial tripulada por dois cientistas e um supercomputador para Júpiter, com o objectivo de descobrir as suas origens.",
+   "country": "Germany, United States, United Kingdom, Serbia",
+   "description": "Os nova-iorquinos Jes, Darius, Milla, Adam, Gary e Luis são um grupo de bons amigos que empreendem uma caminhada nas Montanhas Apalaches. Ansiosos para começar e maravilhados com a beleza que os rodeia, depressa se esquecem que a estalajadeira local lhes dissera para \"não saírem dos trilhos\". Ao sair do caminho marcado, Darius conduz os amigos a uma armadilha mortal, sujeitando o grupo às ações de “A Fundação”, um cruel e secreto culto que existe na montanha. Quando os amigos são julgados pela morte de um dos membros do culto, Jes é levada a fazer uma escolha que lhe alterará a vida para salvar os seus amigos. Este aterrador thriller de tirar o fôlego explora o medo humano mais básico de ser caçado.",
    "director": [
-    "Stanley Kubrick"
+    "Mike P. Nelson"
    ],
-   "dvdRelease": "2014-02-06T00:00:00.000Z",
    "genre": [
-    "Adventure",
-    "Sci-Fi"
+    "Horror",
+    "Thriller"
    ],
-   "imdbRating": "8.3",
-   "name": "2001: A Space Odyssey",
-   "released": "1968-05-12T00:00:00.000Z",
-   "runtime": "149 min",
+   "imdbRating": "5.6",
+   "name": "Wrong Turn",
+   "released": "2021-02-26T00:00:00.000Z",
+   "writer": [
+    "Alan B. McElroy"
+   ],
+   "year": "2021",
    "trailers": [
     {
-     "source": "kR2r-A9H3Kg",
-     "type": "Trailer"
-    },
-    {
-     "source": "oR_e9y-bka0",
-     "type": "Trailer"
-    },
-    {
-     "source": "F-CmZP-imSI",
+     "source": "rDdGpjjtq-o",
      "type": "Trailer"
     }
    ],
-   "writer": [
-    "Stanley Kubrick",
-    "Arthur C. Clarke"
-   ],
-   "year": "1968",
-   "background": "https://images.metahub.space/background/medium/tt0062622/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0062622/img",
-   "id": "tt0062622",
+   "background": "https://images.metahub.space/background/medium/tt9110170/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9110170/img",
+   "runtime": "110 min",
+   "awards": "1 nomination total",
+   "id": "tt9110170",
    "genres": [
-    "Ficção científica",
-    "Mistério",
-    "Aventura"
+    "Terror",
+    "Thriller"
    ],
-   "releaseInfo": "1968",
+   "releaseInfo": "2021",
    "trailerStreams": [
     {
-     "title": "2001: A Space Odyssey",
-     "ytId": "kR2r-A9H3Kg"
-    },
-    {
-     "title": "2001: A Space Odyssey",
-     "ytId": "oR_e9y-bka0"
-    },
-    {
-     "title": "2001: A Space Odyssey",
-     "ytId": "F-CmZP-imSI"
+     "title": "Wrong Turn",
+     "ytId": "rDdGpjjtq-o"
     }
    ],
    "links": [
     {
-     "name": "8.3",
+     "name": "5.6",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt0062622"
+     "url": "https://imdb.com/title/tt9110170"
     },
     {
-     "name": "2001: A Space Odyssey",
+     "name": "Wrong Turn",
      "category": "share",
-     "url": "https://www.strem.io/s/movie/2001-a-space-odyssey-0062622"
+     "url": "https://www.strem.io/s/movie/wrong-turn-9110170"
+    },
+    {
+     "name": "Horror",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Horror"
+    },
+    {
+     "name": "Thriller",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Thriller"
+    },
+    {
+     "name": "Charlotte Vega",
+     "category": "Cast",
+     "url": "stremio:///search?search=Charlotte%20Vega"
+    },
+    {
+     "name": "Adain Bradley",
+     "category": "Cast",
+     "url": "stremio:///search?search=Adain%20Bradley"
+    },
+    {
+     "name": "Bill Sage",
+     "category": "Cast",
+     "url": "stremio:///search?search=Bill%20Sage"
+    },
+    {
+     "name": "Alan B. McElroy",
+     "category": "Writers",
+     "url": "stremio:///search?search=Alan%20B.%20McElroy"
+    },
+    {
+     "name": "Mike P. Nelson",
+     "category": "Directors",
+     "url": "stremio:///search?search=Mike%20P.%20Nelson"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt9110170",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt9110170.jpg"
+  },
+  {
+   "name": "Isle of Dogs",
+   "year": "2018",
+   "genre": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "released": "2018-04-13T00:00:00.000Z",
+   "director": [
+    "Wes Anderson"
+   ],
+   "writer": [
+    "Wes Anderson",
+    "Kunichi Nomura",
+    "Roman Coppola"
+   ],
+   "cast": [
+    "Bryan Cranston",
+    "Koyu Rankin",
+    "Edward Norton"
+   ],
+   "imdbRating": "7.8",
+   "description": "Ilha dos Cães conta a história de Atari, um miúdo de 12 anos sob a tutela de Kobayashi, o corrupto presidente da câmara. Quando, por decreto executivo, todos os animais de estimação caninos da cidade de Megasaki são exilados para uma vasta lixeira chamada Ilha do Lixo, Atari parte sozinho num turboélice miniatura e atravessa o rio à procura do seu cão de guarda, Spots. Nessa ilha, com a ajuda de uma matilha de rafeiros, começa uma jornada épica que irá decidir o destino e o futuro de toda a cidade.",
+   "country": "United States, United Kingdom, Germany, Japan",
+   "trailers": [
+    {
+     "source": "dt__kig8PVU",
+     "type": "Trailer"
+    }
+   ],
+   "runtime": "101 min",
+   "awards": "Nominated for 2 Oscars. 34 wins & 95 nominations total",
+   "background": "https://images.metahub.space/background/medium/tt5104604/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5104604/img",
+   "dvdRelease": "2018-06-27T00:00:00.000Z",
+   "id": "tt5104604",
+   "genres": [
+    "Aventura",
+    "Comédia",
+    "Animação"
+   ],
+   "releaseInfo": "2018",
+   "trailerStreams": [
+    {
+     "title": "Isle of Dogs",
+     "ytId": "dt__kig8PVU"
+    }
+   ],
+   "links": [
+    {
+     "name": "7.8",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt5104604"
+    },
+    {
+     "name": "Isle of Dogs",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/isle-of-dogs-5104604"
+    },
+    {
+     "name": "Animation",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Animation"
     },
     {
      "name": "Adventure",
@@ -80,48 +170,675 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Adventure"
     },
     {
-     "name": "Sci-Fi",
+     "name": "Comedy",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Sci-Fi"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
     },
     {
-     "name": "Keir Dullea",
+     "name": "Bryan Cranston",
      "category": "Cast",
-     "url": "stremio:///search?search=Keir%20Dullea"
+     "url": "stremio:///search?search=Bryan%20Cranston"
     },
     {
-     "name": "Gary Lockwood",
+     "name": "Koyu Rankin",
      "category": "Cast",
-     "url": "stremio:///search?search=Gary%20Lockwood"
+     "url": "stremio:///search?search=Koyu%20Rankin"
     },
     {
-     "name": "William Sylvester",
+     "name": "Edward Norton",
      "category": "Cast",
-     "url": "stremio:///search?search=William%20Sylvester"
+     "url": "stremio:///search?search=Edward%20Norton"
     },
     {
-     "name": "Stanley Kubrick",
+     "name": "Wes Anderson",
      "category": "Writers",
-     "url": "stremio:///search?search=Stanley%20Kubrick"
+     "url": "stremio:///search?search=Wes%20Anderson"
     },
     {
-     "name": "Arthur C. Clarke",
+     "name": "Kunichi Nomura",
      "category": "Writers",
-     "url": "stremio:///search?search=Arthur%20C.%20Clarke"
+     "url": "stremio:///search?search=Kunichi%20Nomura"
     },
     {
-     "name": "Stanley Kubrick",
+     "name": "Roman Coppola",
+     "category": "Writers",
+     "url": "stremio:///search?search=Roman%20Coppola"
+    },
+    {
+     "name": "Wes Anderson",
      "category": "Directors",
-     "url": "stremio:///search?search=Stanley%20Kubrick"
+     "url": "stremio:///search?search=Wes%20Anderson"
     }
    ],
    "behaviorHints": {
-    "defaultVideoId": "tt0062622",
+    "defaultVideoId": "tt5104604",
     "hasScheduledVideos": false
    },
    "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0062622.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt5104604.jpg"
+  },
+  {
+   "awards": "17 wins & 58 nominations total",
+   "cast": [
+    "Zooey Deschanel",
+    "Joseph Gordon-Levitt",
+    "Geoffrey Arend"
+   ],
+   "country": "United States",
+   "description": "Um jovem escritor de cartões comemorativos procura desesperadamente a rapariga dos seus sonhos e a sua nova colega de trabalho, Summer Finn, que pode ser \"a tal\". Mas os 500 dias do seu invulgar relacionamento revelam que o caminho para a felicidade pode ser imprevisível... e inacreditavelmente divertido!",
+   "director": [
+    "Marc Webb"
+   ],
+   "dvdRelease": "2013-03-01T00:00:00.000Z",
+   "genre": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "imdbRating": "7.6",
+   "name": "500 Days of Summer",
+   "released": "2009-08-07T00:00:00.000Z",
+   "runtime": "95 min",
+   "trailers": [
+    {
+     "source": "oBxR8cEt2xM",
+     "type": "Trailer"
+    },
+    {
+     "source": "PsD0NpFSADM",
+     "type": "Trailer"
+    },
+    {
+     "source": "ILCB_f0IIyI",
+     "type": "Trailer"
+    }
+   ],
+   "writer": [
+    "Scott Neustadter",
+    "Michael H. Weber"
+   ],
+   "year": "2009",
+   "background": "https://images.metahub.space/background/medium/tt1022603/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1022603/img",
+   "id": "tt1022603",
+   "genres": [
+    "Comédia",
+    "Drama",
+    "Romance"
+   ],
+   "releaseInfo": "2009",
+   "trailerStreams": [
+    {
+     "title": "500 Days of Summer",
+     "ytId": "oBxR8cEt2xM"
+    },
+    {
+     "title": "500 Days of Summer",
+     "ytId": "PsD0NpFSADM"
+    },
+    {
+     "title": "500 Days of Summer",
+     "ytId": "ILCB_f0IIyI"
+    }
+   ],
+   "links": [
+    {
+     "name": "7.6",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt1022603"
+    },
+    {
+     "name": "500 Days of Summer",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/500-days-of-summer-1022603"
+    },
+    {
+     "name": "Comedy",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
+    },
+    {
+     "name": "Romance",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Romance"
+    },
+    {
+     "name": "Zooey Deschanel",
+     "category": "Cast",
+     "url": "stremio:///search?search=Zooey%20Deschanel"
+    },
+    {
+     "name": "Joseph Gordon-Levitt",
+     "category": "Cast",
+     "url": "stremio:///search?search=Joseph%20Gordon-Levitt"
+    },
+    {
+     "name": "Geoffrey Arend",
+     "category": "Cast",
+     "url": "stremio:///search?search=Geoffrey%20Arend"
+    },
+    {
+     "name": "Scott Neustadter",
+     "category": "Writers",
+     "url": "stremio:///search?search=Scott%20Neustadter"
+    },
+    {
+     "name": "Michael H. Weber",
+     "category": "Writers",
+     "url": "stremio:///search?search=Michael%20H.%20Weber"
+    },
+    {
+     "name": "Marc Webb",
+     "category": "Directors",
+     "url": "stremio:///search?search=Marc%20Webb"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt1022603",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt1022603.jpg"
+  },
+  {
+   "name": "Promising Young Woman",
+   "cast": [
+    "Carey Mulligan",
+    "Bo Burnham",
+    "Alison Brie"
+   ],
+   "description": "Todos pensavam que Cassie era uma miúda com potencial... Até um misterioso acontecimento ter subitamente arruinado o seu futuro. Nada na vida da Cassie é o que parece ser: ela é perversamente inteligente, tentadoramente astuta, e está a viver uma vida dupla e secreta durante a noite. E agora, um encontro inesperado está prestes a dar a Cassie a oportunidade de corrigir os erros do passado nesta história emocionante e extremamente cativante.",
+   "director": [
+    "Emerald Fennell"
+   ],
+   "genre": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "imdbRating": "7.5",
+   "released": "2020-12-25T00:00:00.000Z",
+   "writer": [
+    "Emerald Fennell"
+   ],
+   "year": "2020",
+   "trailers": [
+    {
+     "source": "we5yV7Gc9rY",
+     "type": "Trailer"
+    },
+    {
+     "source": "7i5kiFDunk8",
+     "type": "Trailer"
+    }
+   ],
+   "country": "United Kingdom, United States",
+   "runtime": "114 min",
+   "background": "https://images.metahub.space/background/medium/tt9620292/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9620292/img",
+   "awards": "Won 1 Oscar. 117 wins & 196 nominations total",
+   "dvdRelease": "2021-01-15T00:00:00.000Z",
+   "id": "tt9620292",
+   "genres": [
+    "Thriller",
+    "Crime",
+    "Drama"
+   ],
+   "releaseInfo": "2020",
+   "trailerStreams": [
+    {
+     "title": "Promising Young Woman",
+     "ytId": "we5yV7Gc9rY"
+    },
+    {
+     "title": "Promising Young Woman",
+     "ytId": "7i5kiFDunk8"
+    }
+   ],
+   "links": [
+    {
+     "name": "7.5",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt9620292"
+    },
+    {
+     "name": "Promising Young Woman",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/promising-young-woman-9620292"
+    },
+    {
+     "name": "Crime",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Crime"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
+    },
+    {
+     "name": "Mystery",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Mystery"
+    },
+    {
+     "name": "Carey Mulligan",
+     "category": "Cast",
+     "url": "stremio:///search?search=Carey%20Mulligan"
+    },
+    {
+     "name": "Bo Burnham",
+     "category": "Cast",
+     "url": "stremio:///search?search=Bo%20Burnham"
+    },
+    {
+     "name": "Alison Brie",
+     "category": "Cast",
+     "url": "stremio:///search?search=Alison%20Brie"
+    },
+    {
+     "name": "Emerald Fennell",
+     "category": "Writers",
+     "url": "stremio:///search?search=Emerald%20Fennell"
+    },
+    {
+     "name": "Emerald Fennell",
+     "category": "Directors",
+     "url": "stremio:///search?search=Emerald%20Fennell"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt9620292",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt9620292.jpg"
+  },
+  {
+   "name": "The Handmaiden",
+   "trailers": [
+    {
+     "source": "wYsdzNIcJNc",
+     "type": "Trailer"
+    },
+    {
+     "source": "whldChqCsYk",
+     "type": "Trailer"
+    },
+    {
+     "source": "NoyWKl0e8FI",
+     "type": "Trailer"
+    },
+    {
+     "source": "6sVYumzrKvs",
+     "type": "Trailer"
+    }
+   ],
+   "year": "2017",
+   "runtime": "145 min",
+   "genre": [
+    "Drama",
+    "Romance",
+    "Thriller"
+   ],
+   "released": "2017-09-02T00:00:00.000Z",
+   "director": [
+    "Park Chan-wook"
+   ],
+   "writer": [
+    "Chung Seo-kyung",
+    "Sarah Waters",
+    "Park Chan-wook"
+   ],
+   "cast": [
+    "Kim Min-hee",
+    "Ha Jung-woo",
+    "Cho Jin-woong"
+   ],
+   "imdbRating": "8.1",
+   "description": "Na Coreia da década de 1930, durante o período da ocupação japonesa, uma rapariga, Sookee, é contratada como criada de uma herdeira japonesa, Hideko, que leva uma vida isolada numa enorme propriedade rural ao lado de um tio dominador, Kouzuki. Mas a criada guarda um segredo: ela é uma ladra recrutada por um impostor, que se faz passar por um conde japonês, para o ajudar a seduzir a senhora e convencê-la a casar com ele em segredo, roubar-lhe a fortuna e trancá-la num manicómio. O plano parece decorrer sem sobressaltos até Sookee e Hideko descobrirem emoções inesperadas.",
+   "country": "South Korea",
+   "awards": "Won 1 BAFTA Award. 72 wins & 108 nominations total",
+   "dvdRelease": "2017-01-30T00:00:00.000Z",
+   "background": "https://images.metahub.space/background/medium/tt4016934/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4016934/img",
+   "id": "tt4016934",
+   "genres": [
+    "Thriller",
+    "Drama",
+    "Romance"
+   ],
+   "releaseInfo": "2016",
+   "trailerStreams": [
+    {
+     "title": "The Handmaiden",
+     "ytId": "wYsdzNIcJNc"
+    },
+    {
+     "title": "The Handmaiden",
+     "ytId": "whldChqCsYk"
+    },
+    {
+     "title": "The Handmaiden",
+     "ytId": "NoyWKl0e8FI"
+    },
+    {
+     "title": "The Handmaiden",
+     "ytId": "6sVYumzrKvs"
+    }
+   ],
+   "links": [
+    {
+     "name": "8.1",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt4016934"
+    },
+    {
+     "name": "The Handmaiden",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/the-handmaiden-4016934"
+    },
+    {
+     "name": "Drama",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
+    },
+    {
+     "name": "Romance",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Romance"
+    },
+    {
+     "name": "Thriller",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Thriller"
+    },
+    {
+     "name": "Kim Min-hee",
+     "category": "Cast",
+     "url": "stremio:///search?search=Kim%20Min-hee"
+    },
+    {
+     "name": "Ha Jung-woo",
+     "category": "Cast",
+     "url": "stremio:///search?search=Ha%20Jung-woo"
+    },
+    {
+     "name": "Cho Jin-woong",
+     "category": "Cast",
+     "url": "stremio:///search?search=Cho%20Jin-woong"
+    },
+    {
+     "name": "Chung Seo-kyung",
+     "category": "Writers",
+     "url": "stremio:///search?search=Chung%20Seo-kyung"
+    },
+    {
+     "name": "Sarah Waters",
+     "category": "Writers",
+     "url": "stremio:///search?search=Sarah%20Waters"
+    },
+    {
+     "name": "Park Chan-wook",
+     "category": "Writers",
+     "url": "stremio:///search?search=Park%20Chan-wook"
+    },
+    {
+     "name": "Park Chan-wook",
+     "category": "Directors",
+     "url": "stremio:///search?search=Park%20Chan-wook"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt4016934",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt4016934.jpg"
+  },
+  {
+   "name": "The Legend of Vox Machina",
+   "cast": [
+    "Laura Bailey",
+    "Taliesin Jaffe",
+    "Ashley Johnson"
+   ],
+   "country": "United States",
+   "description": "São barulhentos, são uma turma heterogénea, são desajustados que se tornaram mercenários à venda. A Vox Machina está mais interessada em dinheiro fácil e cerveja barata do que em proteger o reino. Mas quando o reino é ameaçado pelo mal, este grupo turbulento percebe que são os únicos capazes de restaurar a justiça.",
+   "genre": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "imdbRating": "8.4",
+   "released": "2022-01-28T00:00:00.000Z",
+   "year": "2022–",
+   "director": [],
+   "writer": [
+    "Chris Prynoski",
+    "Critical Role"
+   ],
+   "status": "Continuing",
+   "background": "https://images.metahub.space/background/medium/tt11247158/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11247158/img",
+   "awards": "1 win & 4 nominations total",
+   "runtime": "26 min",
+   "trailers": [
+    {
+     "source": "JvwxQSc-3os",
+     "type": "Trailer"
+    }
+   ],
+   "id": "tt11247158",
+   "genres": [
+    "Animação",
+    "Sci-Fi & Fantasy",
+    "Action & Adventure"
+   ],
+   "releaseInfo": "2022",
+   "trailerStreams": [
+    {
+     "title": "The Legend of Vox Machina",
+     "ytId": "JvwxQSc-3os"
+    }
+   ],
+   "links": [
+    {
+     "name": "8.4",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt11247158"
+    },
+    {
+     "name": "The Legend of Vox Machina",
+     "category": "share",
+     "url": "https://www.strem.io/s/series/the-legend-of-vox-machina-11247158"
+    },
+    {
+     "name": "Animation",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Animation"
+    },
+    {
+     "name": "Action",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Action"
+    },
+    {
+     "name": "Adventure",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Adventure"
+    },
+    {
+     "name": "Laura Bailey",
+     "category": "Cast",
+     "url": "stremio:///search?search=Laura%20Bailey"
+    },
+    {
+     "name": "Taliesin Jaffe",
+     "category": "Cast",
+     "url": "stremio:///search?search=Taliesin%20Jaffe"
+    },
+    {
+     "name": "Ashley Johnson",
+     "category": "Cast",
+     "url": "stremio:///search?search=Ashley%20Johnson"
+    },
+    {
+     "name": "Chris Prynoski",
+     "category": "Writers",
+     "url": "stremio:///search?search=Chris%20Prynoski"
+    },
+    {
+     "name": "Critical Role",
+     "category": "Writers",
+     "url": "stremio:///search?search=Critical%20Role"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": null,
+    "hasScheduledVideos": true
+   },
+   "type": "series",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt11247158.jpg"
+  },
+  {
+   "name": "Free Guy",
+   "cast": [
+    "Ryan Reynolds",
+    "Jodie Comer",
+    "Taika Waititi"
+   ],
+   "country": "United States, Canada",
+   "description": "Um homem descobre que é realmente uma personagem de um jogo de vídeo. Guy (Ryan Reynolds) trabalha como caixa de banco, um tipo alegre e solitário cujo o dia nunca é aborrecido. Mesmo que seja usado como refém durante um assalto a um banco, continua a sorrir. Mas um dia apercebe-se de que a Cidade Livre não é bem a cidade que ele pensava que era. Guy está prestes a descobrir que é de facto uma personagem não jogável num jogo de vídeo brutal. Agora que sabe que é uma personagem de videojogo, Guy, acompanhado por Molotov Girl (Jodie Comer), decide enfrentar todos os vilões que assolam a cidade.",
+   "director": [
+    "Shawn Levy"
+   ],
+   "genre": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "imdbRating": "7.1",
+   "released": "2021-08-13T00:00:00.000Z",
+   "writer": [
+    "Matt Lieberman",
+    "Zak Penn"
+   ],
+   "year": "2021",
+   "trailers": [
+    {
+     "source": "cttnRmcr_ME",
+     "type": "Trailer"
+    },
+    {
+     "source": "JORN2hkXLyM",
+     "type": "Trailer"
+    },
+    {
+     "source": "X2m-08cOAbc",
+     "type": "Trailer"
+    }
+   ],
+   "background": "https://images.metahub.space/background/medium/tt6264654/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6264654/img",
+   "runtime": "115 min",
+   "awards": "Nominated for 1 Oscar. 6 wins & 30 nominations total",
+   "dvdRelease": "2021-09-27T00:00:00.000Z",
+   "id": "tt6264654",
+   "genres": [
+    "Comédia",
+    "Aventura",
+    "Ficção científica"
+   ],
+   "releaseInfo": "2021",
+   "trailerStreams": [
+    {
+     "title": "Free Guy",
+     "ytId": "cttnRmcr_ME"
+    },
+    {
+     "title": "Free Guy",
+     "ytId": "JORN2hkXLyM"
+    },
+    {
+     "title": "Free Guy",
+     "ytId": "X2m-08cOAbc"
+    }
+   ],
+   "links": [
+    {
+     "name": "7.1",
+     "category": "imdb",
+     "url": "https://imdb.com/title/tt6264654"
+    },
+    {
+     "name": "Free Guy",
+     "category": "share",
+     "url": "https://www.strem.io/s/movie/free-guy-6264654"
+    },
+    {
+     "name": "Action",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
+    },
+    {
+     "name": "Adventure",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Adventure"
+    },
+    {
+     "name": "Comedy",
+     "category": "Genres",
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
+    },
+    {
+     "name": "Ryan Reynolds",
+     "category": "Cast",
+     "url": "stremio:///search?search=Ryan%20Reynolds"
+    },
+    {
+     "name": "Jodie Comer",
+     "category": "Cast",
+     "url": "stremio:///search?search=Jodie%20Comer"
+    },
+    {
+     "name": "Taika Waititi",
+     "category": "Cast",
+     "url": "stremio:///search?search=Taika%20Waititi"
+    },
+    {
+     "name": "Matt Lieberman",
+     "category": "Writers",
+     "url": "stremio:///search?search=Matt%20Lieberman"
+    },
+    {
+     "name": "Zak Penn",
+     "category": "Writers",
+     "url": "stremio:///search?search=Zak%20Penn"
+    },
+    {
+     "name": "Shawn Levy",
+     "category": "Directors",
+     "url": "stremio:///search?search=Shawn%20Levy"
+    }
+   ],
+   "behaviorHints": {
+    "defaultVideoId": "tt6264654",
+    "hasScheduledVideos": false
+   },
+   "type": "movie",
+   "posterShape": "poster",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt6264654.jpg"
   },
   {
    "name": "Heretic",
@@ -374,315 +1091,83 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt2404435.jpg"
   },
   {
+   "awards": "Won 1 Oscar. 18 wins & 14 nominations total",
    "cast": [
-    "Holliday Grainger",
-    "Lia Williams",
-    "Ben Miles"
+    "Keir Dullea",
+    "Gary Lockwood",
+    "William Sylvester"
    ],
-   "country": "United Kingdom",
-   "description": "Quando um soldado britânico é acusado de um crime, a jovem e obstinada inspetora a cargo do caso começa a desvendar uma conspiração de várias camadas.",
-   "genre": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "imdbRating": "8.0",
-   "name": "The Capture",
-   "released": "2020-07-15T00:00:00.000Z",
-   "year": "2019–2026",
-   "status": "Continuing",
-   "director": [],
-   "writer": [
-    "Ben Chanan"
-   ],
-   "background": "https://images.metahub.space/background/medium/tt8201186/img",
-   "logo": "https://images.metahub.space/logo/medium/tt8201186/img",
-   "runtime": "59 min",
-   "awards": "Nominated for 1 BAFTA Award. 8 nominations total",
-   "trailers": [
-    {
-     "source": "b-D2I5tE898",
-     "type": "Trailer"
-    },
-    {
-     "source": "YSSmitzvmUU",
-     "type": "Trailer"
-    }
-   ],
-   "id": "tt8201186",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mistério"
-   ],
-   "releaseInfo": "2019",
-   "trailerStreams": [
-    {
-     "title": "The Capture",
-     "ytId": "b-D2I5tE898"
-    },
-    {
-     "title": "The Capture",
-     "ytId": "YSSmitzvmUU"
-    }
-   ],
-   "links": [
-    {
-     "name": "8.0",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt8201186"
-    },
-    {
-     "name": "The Capture",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/the-capture-8201186"
-    },
-    {
-     "name": "Crime",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Crime"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
-    },
-    {
-     "name": "Mystery",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Mystery"
-    },
-    {
-     "name": "Holliday Grainger",
-     "category": "Cast",
-     "url": "stremio:///search?search=Holliday%20Grainger"
-    },
-    {
-     "name": "Lia Williams",
-     "category": "Cast",
-     "url": "stremio:///search?search=Lia%20Williams"
-    },
-    {
-     "name": "Ben Miles",
-     "category": "Cast",
-     "url": "stremio:///search?search=Ben%20Miles"
-    },
-    {
-     "name": "Ben Chanan",
-     "category": "Writers",
-     "url": "stremio:///search?search=Ben%20Chanan"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt8201186.jpg"
-  },
-  {
-   "awards": "8 wins & 24 nominations total",
-   "cast": [
-    "Jack Black",
-    "Mike White",
-    "Joan Cusack"
-   ],
-   "country": "Germany, United States",
-   "description": "Dewey Finn é um músico que acaba de ser demitido de sua banda. Cheio de dívidas para pagar e sem ter o que fazer, ele aceita dar aulas como professor substituto em uma escola particular de discilipla rígida. Logo Dewey se torna um exemplo para seus alunos, sendo que alguns deles se juntam ao professor para montar uma banda local, sem o conhecimento de seus pais.",
+   "country": "United Kingdom, United States",
+   "description": "Quando um artefacto misterioso é descoberto na Lua, é enviada uma nave espacial tripulada por dois cientistas e um supercomputador para Júpiter, com o objectivo de descobrir as suas origens.",
    "director": [
-    "Richard Linklater"
+    "Stanley Kubrick"
    ],
-   "dvdRelease": "2013-08-01T00:00:00.000Z",
+   "dvdRelease": "2014-02-06T00:00:00.000Z",
    "genre": [
-    "Comedy",
-    "Music"
-   ],
-   "imdbRating": "7.2",
-   "name": "School of Rock",
-   "released": "2003-10-03T00:00:00.000Z",
-   "runtime": "110 min",
-   "trailers": [
-    {
-     "source": "KdzWQT0wLCY",
-     "type": "Trailer"
-    }
-   ],
-   "writer": [
-    "Mike White"
-   ],
-   "year": "2003",
-   "background": "https://images.metahub.space/background/medium/tt0332379/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0332379/img",
-   "id": "tt0332379",
-   "genres": [
-    "Comédia",
-    "Família",
-    "Música"
-   ],
-   "releaseInfo": "2003",
-   "trailerStreams": [
-    {
-     "title": "School of Rock",
-     "ytId": "KdzWQT0wLCY"
-    }
-   ],
-   "links": [
-    {
-     "name": "7.2",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt0332379"
-    },
-    {
-     "name": "School of Rock",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/school-of-rock-0332379"
-    },
-    {
-     "name": "Comedy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
-    },
-    {
-     "name": "Music",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Music"
-    },
-    {
-     "name": "Jack Black",
-     "category": "Cast",
-     "url": "stremio:///search?search=Jack%20Black"
-    },
-    {
-     "name": "Mike White",
-     "category": "Cast",
-     "url": "stremio:///search?search=Mike%20White"
-    },
-    {
-     "name": "Joan Cusack",
-     "category": "Cast",
-     "url": "stremio:///search?search=Joan%20Cusack"
-    },
-    {
-     "name": "Mike White",
-     "category": "Writers",
-     "url": "stremio:///search?search=Mike%20White"
-    },
-    {
-     "name": "Richard Linklater",
-     "category": "Directors",
-     "url": "stremio:///search?search=Richard%20Linklater"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt0332379",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0332379.jpg"
-  },
-  {
-   "awards": "Nominated for 2 Oscars. 13 wins & 22 nominations total",
-   "cast": [
-    "Harrison Ford",
-    "Rutger Hauer",
-    "Sean Young"
-   ],
-   "country": "United States, United Kingdom, Hong Kong",
-   "description": "Uma visão do futuro marcada pelo pessimismo, sobre a cidade de Los Angeles, algures no século XXI. Apesar da proclamada filiação em Metropolis de Fritz Lang, Blade Runner é exemplar da transformação da configuração da cidade no cinema e influenciou nitidamente filmes como Batman, Batman Returns e Dick Tracy. Um filme emblemático do fim da cidade racional substituída.",
-   "director": [
-    "Ridley Scott"
-   ],
-   "dvdRelease": "2013-06-09T00:00:00.000Z",
-   "genre": [
-    "Action",
-    "Drama",
+    "Adventure",
     "Sci-Fi"
    ],
-   "imdbRating": "8.1",
-   "name": "Blade Runner",
-   "released": "1982-06-25T00:00:00.000Z",
-   "runtime": "118 min",
+   "imdbRating": "8.3",
+   "name": "2001: A Space Odyssey",
+   "released": "1968-05-12T00:00:00.000Z",
+   "runtime": "149 min",
    "trailers": [
     {
-     "source": "qoEyZoOTtss",
+     "source": "kR2r-A9H3Kg",
      "type": "Trailer"
     },
     {
-     "source": "W_9rhPDLHWk",
+     "source": "oR_e9y-bka0",
      "type": "Trailer"
     },
     {
-     "source": "6Ilbh612RUc",
-     "type": "Trailer"
-    },
-    {
-     "source": "eogpIG53Cis",
-     "type": "Trailer"
-    },
-    {
-     "source": "iYhJ7Mf2Oxs",
+     "source": "F-CmZP-imSI",
      "type": "Trailer"
     }
    ],
    "writer": [
-    "Hampton Fancher",
-    "David Webb Peoples",
-    "Philip K. Dick"
+    "Stanley Kubrick",
+    "Arthur C. Clarke"
    ],
-   "year": "1982",
-   "background": "https://images.metahub.space/background/medium/tt0083658/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0083658/img",
-   "id": "tt0083658",
+   "year": "1968",
+   "background": "https://images.metahub.space/background/medium/tt0062622/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0062622/img",
+   "id": "tt0062622",
    "genres": [
     "Ficção científica",
-    "Drama",
-    "Thriller"
+    "Mistério",
+    "Aventura"
    ],
-   "releaseInfo": "1982",
+   "releaseInfo": "1968",
    "trailerStreams": [
     {
-     "title": "Blade Runner",
-     "ytId": "qoEyZoOTtss"
+     "title": "2001: A Space Odyssey",
+     "ytId": "kR2r-A9H3Kg"
     },
     {
-     "title": "Blade Runner",
-     "ytId": "W_9rhPDLHWk"
+     "title": "2001: A Space Odyssey",
+     "ytId": "oR_e9y-bka0"
     },
     {
-     "title": "Blade Runner",
-     "ytId": "6Ilbh612RUc"
-    },
-    {
-     "title": "Blade Runner",
-     "ytId": "eogpIG53Cis"
-    },
-    {
-     "title": "Blade Runner",
-     "ytId": "iYhJ7Mf2Oxs"
+     "title": "2001: A Space Odyssey",
+     "ytId": "F-CmZP-imSI"
     }
    ],
    "links": [
     {
-     "name": "8.1",
+     "name": "8.3",
      "category": "imdb",
-     "url": "https://imdb.com/title/tt0083658"
+     "url": "https://imdb.com/title/tt0062622"
     },
     {
-     "name": "Blade Runner",
+     "name": "2001: A Space Odyssey",
      "category": "share",
-     "url": "https://www.strem.io/s/movie/blade-runner-0083658"
+     "url": "https://www.strem.io/s/movie/2001-a-space-odyssey-0062622"
     },
     {
-     "name": "Action",
+     "name": "Adventure",
      "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Drama"
+     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Adventure"
     },
     {
      "name": "Sci-Fi",
@@ -690,416 +1175,43 @@
      "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Sci-Fi"
     },
     {
-     "name": "Harrison Ford",
+     "name": "Keir Dullea",
      "category": "Cast",
-     "url": "stremio:///search?search=Harrison%20Ford"
+     "url": "stremio:///search?search=Keir%20Dullea"
     },
     {
-     "name": "Rutger Hauer",
+     "name": "Gary Lockwood",
      "category": "Cast",
-     "url": "stremio:///search?search=Rutger%20Hauer"
+     "url": "stremio:///search?search=Gary%20Lockwood"
     },
     {
-     "name": "Sean Young",
+     "name": "William Sylvester",
      "category": "Cast",
-     "url": "stremio:///search?search=Sean%20Young"
+     "url": "stremio:///search?search=William%20Sylvester"
     },
     {
-     "name": "Hampton Fancher",
+     "name": "Stanley Kubrick",
      "category": "Writers",
-     "url": "stremio:///search?search=Hampton%20Fancher"
+     "url": "stremio:///search?search=Stanley%20Kubrick"
     },
     {
-     "name": "David Webb Peoples",
+     "name": "Arthur C. Clarke",
      "category": "Writers",
-     "url": "stremio:///search?search=David%20Webb%20Peoples"
+     "url": "stremio:///search?search=Arthur%20C.%20Clarke"
     },
     {
-     "name": "Philip K. Dick",
-     "category": "Writers",
-     "url": "stremio:///search?search=Philip%20K.%20Dick"
-    },
-    {
-     "name": "Ridley Scott",
+     "name": "Stanley Kubrick",
      "category": "Directors",
-     "url": "stremio:///search?search=Ridley%20Scott"
+     "url": "stremio:///search?search=Stanley%20Kubrick"
     }
    ],
    "behaviorHints": {
-    "defaultVideoId": "tt0083658",
+    "defaultVideoId": "tt0062622",
     "hasScheduledVideos": false
    },
    "type": "movie",
    "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0083658.jpg"
-  },
-  {
-   "name": "Succession",
-   "year": "2018–2023",
-   "released": "2018-06-03T00:00:00.000Z",
-   "cast": [
-    "Nicholas Braun",
-    "Brian Cox",
-    "Kieran Culkin"
-   ],
-   "imdbRating": "8.8",
-   "description": "A família Roy — Logan Roy e os seus quatro filhos — controla um dos maiores conglomerados de média e entretenimento do mundo. Succession conta a história de Logan Roy e dos seus quatro filhos herdeiros quando o patriarca decide afastar-se da empresa.",
-   "status": "Ended",
-   "director": [],
-   "genre": [
-    "Comedy",
-    "Drama"
-   ],
-   "writer": [
-    "Jesse Armstrong"
-   ],
-   "country": "United States",
-   "runtime": "61 min",
-   "background": "https://images.metahub.space/background/medium/tt7660850/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7660850/img",
-   "awards": "Won 19 Primetime Emmys. 142 wins & 265 nominations total",
-   "trailers": [
-    {
-     "source": "ZO-XX1UpsqY",
-     "type": "Trailer"
-    },
-    {
-     "source": "OzYxJV_rmE8",
-     "type": "Trailer"
-    }
-   ],
-   "id": "tt7660850",
-   "genres": [
-    "Drama",
-    "Comédia"
-   ],
-   "releaseInfo": "2018",
-   "trailerStreams": [
-    {
-     "title": "Succession",
-     "ytId": "ZO-XX1UpsqY"
-    },
-    {
-     "title": "Succession",
-     "ytId": "OzYxJV_rmE8"
-    }
-   ],
-   "links": [
-    {
-     "name": "8.8",
-     "category": "imdb",
-     "url": "https://imdb.com/title/tt7660850"
-    },
-    {
-     "name": "Succession",
-     "category": "share",
-     "url": "https://www.strem.io/s/series/succession-7660850"
-    },
-    {
-     "name": "Comedy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Comedy"
-    },
-    {
-     "name": "Drama",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/series/top?genre=Drama"
-    },
-    {
-     "name": "Nicholas Braun",
-     "category": "Cast",
-     "url": "stremio:///search?search=Nicholas%20Braun"
-    },
-    {
-     "name": "Brian Cox",
-     "category": "Cast",
-     "url": "stremio:///search?search=Brian%20Cox"
-    },
-    {
-     "name": "Kieran Culkin",
-     "category": "Cast",
-     "url": "stremio:///search?search=Kieran%20Culkin"
-    },
-    {
-     "name": "Jesse Armstrong",
-     "category": "Writers",
-     "url": "stremio:///search?search=Jesse%20Armstrong"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt7660850.jpg"
-  },
-  {
-   "name": "The Man with the Bag",
-   "cast": [
-    "Alan Ritchson",
-    "Arnold Schwarzenegger",
-    "Awkwafina"
-   ],
-   "country": "United States",
-   "description": "Depois de o saco mágico do Pai Natal ser roubado, ele recorre à sua lista de crianças malcriadas para encontrar Vance, um ladrão, que o ajudará a recuperá-lo. Juntamente com a sua filha, o próprio Pai Natal e um grupo de inadaptados, Vance terá de realizar o maior roubo da sua vida para salvar o Natal.",
-   "director": [
-    "Adam Shankman"
-   ],
-   "genre": [
-    "Action",
-    "Comedy",
-    "Family"
-   ],
-   "imdbRating": "5.6",
-   "released": "2026-12-02T00:00:00.000Z",
-   "writer": [
-    "Allan Rice"
-   ],
-   "year": "2026",
-   "runtime": "113 min",
-   "trailers": [
-    {
-     "source": "PEVkJHLq4rQ",
-     "type": "Trailer"
-    }
-   ],
-   "logo": "https://images.metahub.space/logo/medium/tt16995302/img",
-   "background": "https://images.metahub.space/background/medium/tt16995302/img",
-   "id": "tt16995302",
-   "genres": [
-    "Família",
-    "Comédia",
-    "Ação"
-   ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "The Man with the Bag",
-     "ytId": "PEVkJHLq4rQ"
-    }
-   ],
-   "links": [
-    {
-     "name": "The Man with the Bag",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/the-man-with-the-bag-16995302"
-    },
-    {
-     "name": "Action",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
-    },
-    {
-     "name": "Comedy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
-    },
-    {
-     "name": "Family",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Family"
-    },
-    {
-     "name": "Alan Ritchson",
-     "category": "Cast",
-     "url": "stremio:///search?search=Alan%20Ritchson"
-    },
-    {
-     "name": "Arnold Schwarzenegger",
-     "category": "Cast",
-     "url": "stremio:///search?search=Arnold%20Schwarzenegger"
-    },
-    {
-     "name": "Awkwafina",
-     "category": "Cast",
-     "url": "stremio:///search?search=Awkwafina"
-    },
-    {
-     "name": "Allan Rice",
-     "category": "Writers",
-     "url": "stremio:///search?search=Allan%20Rice"
-    },
-    {
-     "name": "Adam Shankman",
-     "category": "Directors",
-     "url": "stremio:///search?search=Adam%20Shankman"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt16995302",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt16995302.jpg"
-  },
-  {
-   "name": "Bad Day",
-   "cast": [
-    "Cameron Diaz",
-    "Sherry Cola",
-    "Mark Duplass"
-   ],
-   "description": "Nesta comédia protagonizada por Cameron Diaz, Joy é uma mãe solteira que luta para cumprir uma pequena promessa que fez à filha... num dos piores dias da sua vida.",
-   "director": [
-    "Jake Szymanski"
-   ],
-   "genre": [
-    "Action",
-    "Comedy"
-   ],
-   "imdbRating": "5.7",
-   "released": "2026-12-11T00:00:00.000Z",
-   "writer": [
-    "Laura Solon"
-   ],
-   "year": "2026",
-   "runtime": "100 min",
-   "trailers": [
-    {
-     "source": "zHSYXDLH4io",
-     "type": "Trailer"
-    }
-   ],
-   "logo": "https://images.metahub.space/logo/medium/tt37593192/img",
-   "background": "https://images.metahub.space/background/medium/tt37593192/img",
-   "id": "tt37593192",
-   "genres": [
-    "Comédia"
-   ],
-   "releaseInfo": "2026",
-   "trailerStreams": [
-    {
-     "title": "Bad Day",
-     "ytId": "zHSYXDLH4io"
-    }
-   ],
-   "links": [
-    {
-     "name": "Bad Day",
-     "category": "share",
-     "url": "https://www.strem.io/s/movie/bad-day-37593192"
-    },
-    {
-     "name": "Action",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Action"
-    },
-    {
-     "name": "Comedy",
-     "category": "Genres",
-     "url": "stremio:///discover/https%3A%2F%2Fv3-cinemeta.strem.io%2Fmanifest.json/movie/top?genre=Comedy"
-    },
-    {
-     "name": "Cameron Diaz",
-     "category": "Cast",
-     "url": "stremio:///search?search=Cameron%20Diaz"
-    },
-    {
-     "name": "Sherry Cola",
-     "category": "Cast",
-     "url": "stremio:///search?search=Sherry%20Cola"
-    },
-    {
-     "name": "Mark Duplass",
-     "category": "Cast",
-     "url": "stremio:///search?search=Mark%20Duplass"
-    },
-    {
-     "name": "Laura Solon",
-     "category": "Writers",
-     "url": "stremio:///search?search=Laura%20Solon"
-    },
-    {
-     "name": "Jake Szymanski",
-     "category": "Directors",
-     "url": "stremio:///search?search=Jake%20Szymanski"
-    }
-   ],
-   "behaviorHints": {
-    "defaultVideoId": "tt37593192",
-    "hasScheduledVideos": false
-   },
-   "type": "movie",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37593192.jpg"
-  },
-  {
-   "id": "tt37960158",
-   "logo": "https://live.metahub.space/logo/medium/tt37960158/img",
-   "background": "https://live.metahub.space/background/medium/tt37960158/img",
-   "name": "Lisbon Noir",
-   "description": "Um diplomata espanhol cai do topo do Aqueduto. A polícia investiga com a ajuda de uma inspectora espanhola. Rapidamente se percebe que há um serial killer em Lisboa, inspirado no lendário \"Assassino do Aqueduto\" do séc. XIX: Diogo Alves. Quando a polícia parece próxima de resolver o caso, um volte-face revela que o psicopata continua à solta, desta vez movido por uma vingança pessoal.",
-   "genres": [
-    "Drama",
-    "Crime"
-   ],
-   "releaseInfo": "2026",
-   "status": "Continuing",
-   "runtime": "45 min",
-   "trailers": [],
-   "cast": [
-    "Pêpê Rapazote",
-    "Beatriz Godinho",
-    "Cleo Diára"
-   ],
-   "credits_cast": [
-    {
-     "character": "Daniel",
-     "name": "Pêpê Rapazote",
-     "profile_path": "/rJfKE5zEJbMvlWM74fgCNTz75nu.jpg",
-     "id": 1150468
-    },
-    {
-     "character": "Laura",
-     "name": "Beatriz Godinho",
-     "profile_path": "/vmEddIC9tiPl1YdcBjE3nl5KTm3.jpg",
-     "id": 1878436
-    },
-    {
-     "character": "Marisa",
-     "name": "Cleo Diára",
-     "profile_path": "/jT6eiDn2zu0EJC2fqi7GyvAzKF9.jpg",
-     "id": 1872185
-    },
-    {
-     "character": "Fernando",
-     "name": "Luís Filipe Eusébio",
-     "profile_path": "/oA4pQ1vG3AP1vhfg2j2oUTKSY3a.jpg",
-     "id": 2605378
-    },
-    {
-     "character": "",
-     "name": "Teresa Tavares",
-     "profile_path": "/btgvIC5TeKDuQBaevcgyE6q9bTH.jpg",
-     "id": 1018915
-    },
-    {
-     "character": "",
-     "name": "Paulo Pires",
-     "profile_path": "/9WyDjqH0UcKBA03NTDPl7HOx6hP.jpg",
-     "id": 118764
-    },
-    {
-     "character": "Nour",
-     "name": "Mina El Hammani",
-     "profile_path": "/bTOSFO0sYJYyHHIShmmheeYmprP.jpg",
-     "id": 2025253
-    }
-   ],
-   "credits_crew": [],
-   "director": [],
-   "imdbRating": "6.3",
-   "language": "Portuguese",
-   "country": "Portugal",
-   "behaviorHints": {
-    "defaultVideoId": null,
-    "hasScheduledVideos": true
-   },
-   "type": "series",
-   "posterShape": "poster",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt37960158.jpg"
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0062622.jpg"
   }
  ]
 }
